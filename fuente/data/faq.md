@@ -1,0 +1,12 @@
+# FAQ oficial (rulespal.com/barrage/faq, publisher/diseñador) — manda sobre el libro
+- Un jugador solo 1 base y 1 central de su color por cuenca; conductos varios en la misma cuenca. Se puede construir la presa superior antes que la inferior.
+- Construcción gratuita por contrato/bonus: sin ingenieros/tech/maquinaria, NO gira la rueda, rojo cuesta 3, sí cobra ingresos que destape. "Libre"=desocupado; elevación en presa propia no a tope. Conducto "de valor N o menos" = hasta N, opcional.
+- No se puede pasar con ingenieros; Banco = acción normal. Tech sin ingenieros: opcional (se puede pasar). Construcción solo legal si de verdad se coloca la pieza.
+- La tech puede reutilizarse en la misma ronda cuando vuelve al segmento abierto. Maquinaria ganada va al tablero, no a la rueda. Revisar segmento abierto tras cada giro.
+- Recompensa de contrato imposible de colocar: se pierde, el contrato se cumple igual. Recompensas opcionales salvo energía (siempre obligatoria, de cualquier fuente).
+- Agua de ingresos/contratos/techs: opcional (algo, todo o nada, repartible). Gestión del agua: al menos 1 gota. Ronda 5: el agua de contratos/gestión sí se coloca y fluye; solo no hay gotas automáticas de cabeceras.
+- Producción: solo presa propia o neutral con conducto de cualquiera a la central (cualquier hueco del grupo de centrales); una presa por producción; orden: movimiento de agua (sigue hasta la siguiente presa con hueco; si no, sale del mapa y vuelve a suministro), energía, contratos. Conducto ajeno: 1 crédito/gota pagado ANTES de producir (no con dinero del contrato) y 1 PV al dueño. Bonos de central: por acción, no por gota, apilan (+3 con 2ª y 4ª), solo en producciones reales por presa-conducto-central (no tech/contratos/Wind Farm).
+- Orden del flujo de cabeceras indiferente. Gota con flecha ↓ en gestión fluye al instante.
+- Empate energía turno: cada grupo empatado invierte su orden relativo previo. Contrato inicial cuenta en el límite de 3.
+- Objetivos: empate = suma de puestos compartidos / n, redondeo arriba; 3º recibe 5. "Menos estructuras en una zona": se cuenta el mínimo de las 3 zonas (0 si alguna vacía); hace falta ≥1 pieza para puntuar. Bases conectadas: cada base propia cuenta 1 si conducto propio la une con central propia (máx 5). 12 cuencas (10 + 2 de solo centrales, parciales).
+- Cuenca dividida: presa superior e inferior son embalses separados (la de arriba capta primero).

@@ -1,0 +1,9260 @@
+[
+{
+"path": "",
+"guid": "afc863",
+"name": "Custom_Assetbundle",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "c8edca",
+"name": "Custom_Assetbundle",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "393bf7",
+"name": "Custom_Assetbundle",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "12c65e",
+"name": "Custom_Assetbundle",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "bd69bd",
+"name": "Chinese_Checkers_Piece",
+"nick": "Flex Table Control",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "f938a2",
+"name": "Custom_Assetbundle",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "9f95fd",
+"name": "Custom_Assetbundle",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "35b95f",
+"name": "Custom_Assetbundle",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "5af8f2",
+"name": "Custom_Assetbundle",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "2ad37c",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "7c4658",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "2e7dc8",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "d6d529",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "961c4a",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "dd367b",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "81ede6",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "b77adc",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "3320cb",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "8fb505",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "a53b17",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "aee106",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "6d7aba",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "9795db",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "6699da",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "c2f644",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "a187ed",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "f4fe31",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "09a9eb",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "1a4076",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "cfbe71",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "189670",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "4fc69e",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "cb5ac8",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "53adb3",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "f922c2",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "7c39b5",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "b2e298",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "6241c3",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "15344c",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "1a229b",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "1e04ab",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "Germany",
+"tags": [
+"CompanyBoard"
+]
+},
+{
+"path": "",
+"guid": "f855e0",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "Italy",
+"tags": [
+"CompanyBoard"
+]
+},
+{
+"path": "",
+"guid": "ed9235",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "Netherlands",
+"tags": [
+"CompanyBoard"
+]
+},
+{
+"path": "",
+"guid": "62ec6b",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "Japan",
+"tags": [
+"CompanyBoard"
+]
+},
+{
+"path": "",
+"guid": "dc9fba",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "d6d7a9",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "f1cfa0",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "Brazil",
+"tags": [
+"CompanyBoard"
+]
+},
+{
+"path": "",
+"guid": "d01c90",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "6ce3ee",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "809acb",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "b0016d",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "691e1c",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "b73c77",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "4bcc62",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "c8f2d5",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "601dcc",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "030420",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "7084c1",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "16f8cf",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "73f357",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "b89a55",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "2045dc",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "622168",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "483d36",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "1a0eed",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "a926b9",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "ae2504",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "167a70",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "169691",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "b755f1",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "c768d3",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "1c9b87",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "USA",
+"tags": [
+"CompanyBoard"
+]
+},
+{
+"path": "",
+"guid": "caefb4",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "bcf2f9",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "a08e32",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "65c100",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "ab8186",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "France",
+"tags": [
+"CompanyBoard"
+]
+},
+{
+"path": "",
+"guid": "86c74b",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "12eceb",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "5ded9a",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "9ba76d",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "ccd2f3",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "2cba86",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "ff4d68",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "7246fd",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "43ae1e",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "482432",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "bf5dc6",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "9c8c92",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "375a05",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "d59c01",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "b8e0ec",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "044374",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "1ba99a",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "b69e47",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "aaeabe",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "ac48e8",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "071b8e",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "1b9869",
+"name": "Custom_Model",
+"nick": "Base / \u2022 Brazilian Bases can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "ca3a9a",
+"name": "Custom_Model",
+"nick": "Base / \u2022 Brazilian Bases can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "5124a4",
+"name": "Custom_Model",
+"nick": "Elevation / \u2022 Brazilian Elevations can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "f45d68",
+"name": "Custom_Model",
+"nick": "Elevation / \u2022 Brazilian Elevations can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "3a6f44",
+"name": "Custom_Model",
+"nick": "Conduit / \u2022 Brazilian Conduits can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "8278b6",
+"name": "Custom_Model",
+"nick": "Conduit / \u2022 Brazilian Conduits can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "c164ff",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "a390dd",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "db07b9",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "7f4653",
+"name": "Custom_Model",
+"nick": "Base / \u2022 Brazilian Bases can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "829d8c",
+"name": "Custom_Model",
+"nick": "Elevation / \u2022 Brazilian Elevations can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "dc39bc",
+"name": "Custom_Model",
+"nick": "Conduit / \u2022 Brazilian Conduits can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "3a22fb",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "6cc2c7",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "f972c3",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "f7e5bd",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "108792",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "9f0b90",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "980b70",
+"name": "Custom_Model",
+"nick": "Base / \u2022 Brazilian Bases can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "1864a8",
+"name": "Custom_Model",
+"nick": "Elevation / \u2022 Brazilian Elevations can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "3996da",
+"name": "Custom_Model",
+"nick": "Conduit / \u2022 Brazilian Conduits can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "db91e9",
+"name": "Custom_Model",
+"nick": "Elevation / \u2022 Japanese Elevations may be built directly on the map (like Bases), but may not be built on top of other Elevations.",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "3dba06",
+"name": "Custom_Model",
+"nick": "Elevation / \u2022 Japanese Elevations may be built directly on the map (like Bases), but may not be built on top of other Elevations.",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "5d64d1",
+"name": "Custom_Model",
+"nick": "Elevation / \u2022 Japanese Elevations may be built directly on the map (like Bases), but may not be built on top of other Elevations.",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "9ea607",
+"name": "Custom_Model",
+"nick": "Elevation / \u2022 Japanese Elevations may be built directly on the map (like Bases), but may not be built on top of other Elevations.",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "151186",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "ace1ff",
+"name": "Custom_Model",
+"nick": "Elevation / \u2022 Japanese Elevations may be built directly on the map (like Bases), but may not be built on top of other Elevations.",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "44fc29",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "15e80c",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "ba2552",
+"name": "Custom_Model",
+"nick": "Base / \u2022 Brazilian Bases can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "f41716",
+"name": "Custom_Model",
+"nick": "Elevation / \u2022 Brazilian Elevations can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "3e0717",
+"name": "Custom_Model",
+"nick": "Conduit / \u2022 Brazilian Conduits can be built in any order.",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "289462",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "6ad115",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "d25376",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "4f0755",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "1cb88f",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "d7f3ab",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "d89f60",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "17b679",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "fa1fcf",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "9d19e5",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard"
+]
+},
+{
+"path": "",
+"guid": "400225",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"AdvancedTechBoard"
+]
+},
+{
+"path": "",
+"guid": "dd26ca",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "59ab3e",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "c1b678",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "1b5c23",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "091d05",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "0f5b9e",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "f0cc37",
+"name": "Custom_Model",
+"nick": "Base",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "722e34",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "8a7f50",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "946c29",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "4e9f99",
+"name": "Custom_Model",
+"nick": "Elevation",
+"desc": "",
+"gm": "",
+"tags": [
+"Elevation"
+]
+},
+{
+"path": "",
+"guid": "80b1b1",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "0803df",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "efbe37",
+"name": "Custom_Model",
+"nick": "Powerhouse",
+"desc": "",
+"gm": "",
+"tags": [
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "d32286",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"Energy"
+]
+},
+{
+"path": "",
+"guid": "8d4d27",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"Energy",
+"NewCompany"
+]
+},
+{
+"path": "",
+"guid": "07738c",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"Energy",
+"NewCompany"
+]
+},
+{
+"path": "",
+"guid": "e5dfc1",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"Energy"
+]
+},
+{
+"path": "",
+"guid": "a118e6",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"Energy"
+]
+},
+{
+"path": "",
+"guid": "d5ca19",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"Energy"
+]
+},
+{
+"path": "",
+"guid": "29ca45",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"Energy"
+]
+},
+{
+"path": "",
+"guid": "8257fa",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"NewCompany",
+"TurnOrder"
+]
+},
+{
+"path": "",
+"guid": "9d0751",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"NewCompany",
+"TurnOrder"
+]
+},
+{
+"path": "",
+"guid": "c262d7",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"TurnOrder"
+]
+},
+{
+"path": "",
+"guid": "840a7e",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"TurnOrder"
+]
+},
+{
+"path": "",
+"guid": "ed29c1",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"TurnOrder"
+]
+},
+{
+"path": "",
+"guid": "dcc82a",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"TurnOrder"
+]
+},
+{
+"path": "",
+"guid": "01afb6",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"TurnOrder"
+]
+},
+{
+"path": "",
+"guid": "1516ca",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"NewCompany"
+]
+},
+{
+"path": "",
+"guid": "a37882",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"NewCompany"
+]
+},
+{
+"path": "",
+"guid": "3dc1f9",
+"name": "Custom_Model",
+"nick": "Netherlands",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "947174",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "d3f63a",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "cdaa47",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "29e030",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "0ca457",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "a4d290",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "0f5eb8",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "c99434",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "0a5356",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "23d9bb",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "89653b",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "3ea08e",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "4542ab",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "e29e10",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "3579ae",
+"name": "Custom_Model",
+"nick": "USA",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "06e779",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "0aeed2",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "07b43a",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "ed1e57",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "caf4e9",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "6f0fdd",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "d28a6f",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "5b20b3",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "64e2d6",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "d6d8d8",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "94b275",
+"name": "Custom_Model",
+"nick": "Japan",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "54d2e4",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "942e32",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "192345",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "c6da80",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "93df92",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "f38b89",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "93bc51",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "732502",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "d50978",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "a00866",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "01cb5d",
+"name": "Custom_Model",
+"nick": "Germany",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "1b65bd",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "2ad638",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "fcb545",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "7a58dc",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "79d8d2",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "e9e079",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "abf677",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "20eaff",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "a15c32",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "d41bf9",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "bfebc5",
+"name": "Custom_Model",
+"nick": "Italy",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "3e2882",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "1b9310",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "5874cb",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "aeed7c",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "cadcd1",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "097cf8",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "114123",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "16e417",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "67e0e6",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "ec3524",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "dda78a",
+"name": "Custom_Model",
+"nick": "France",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "3af6b9",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "a60e12",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "62b209",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "c06c1c",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "0fefc3",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "7dccdd",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "b70df0",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "d96ebe",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "271ce8",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "4c0bd4",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "d7a551",
+"name": "Custom_Model",
+"nick": "The Netherlands",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "3113ec",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "e050d8",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "9280e3",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "4c9c82",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "3ab634",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "47949e",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "c18f36",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "41cab7",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "61a38e",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "37bcd9",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "7fc8b7",
+"name": "Custom_Model",
+"nick": "Brazil",
+"desc": "",
+"gm": "",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "d78503",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "c42bc5",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "ef798a",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "03570b",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "05920e",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "b6793f",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "f8a15c",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "a21703",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "63fb92",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "7ae64c",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "b15229",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "4bee81",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "c45daf",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "ffafb2",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "b26779",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "ba8497",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "d6e3bd",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "d002b5",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "ef4d0e",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "fecd0c",
+"name": "Custom_Tile",
+"nick": "Private Building / Produce 5 Energy. You may use this Energy to fulfill a Contract.",
+"desc": "",
+"gm": "variant",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "07d0d1",
+"name": "Custom_Tile",
+"nick": "Private Building / Perform a production action with a +3 bonus.",
+"desc": "",
+"gm": "",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "222292",
+"name": "Custom_Tile",
+"nick": "Private Building / Spend 1 Credit to move your Energy marker forward 4 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "nonvariant",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "73746a",
+"name": "Custom_Tile",
+"nick": "Private Building / Take an External Works tile but, instead of paying with Machineries, pay an amount of Credits equal to double its cost in Machineries (you must pay entirely in Credits).",
+"desc": "",
+"gm": "",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "ba4d81",
+"name": "Custom_Tile",
+"nick": "Private Building / Spend 3 Credits to fulfill any of your Contracts.",
+"desc": "",
+"gm": "variant",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "4b314a",
+"name": "Custom_Tile",
+"nick": "Private Building / Take 1 Water Drop from the supply and place it directly in one of your Dams or a Neutral Dam.",
+"desc": "",
+"gm": "",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "d42228",
+"name": "Custom_Tile",
+"nick": "Private Building / Take back half of the Machineries from a single segment of your Construction Wheel (round down).",
+"desc": "",
+"gm": "",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "e22fdf",
+"name": "Custom_Tile",
+"nick": "Private Building / Spend 1 Credit to receive 2 Machineries of your choosing.",
+"desc": "",
+"gm": "",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "410826",
+"name": "Custom_Tile",
+"nick": "Private Building / Return a Technology tile from your Construction Wheel to your supply (leave any Machineries where they are).",
+"desc": "",
+"gm": "",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "509aef",
+"name": "Custom_Tile",
+"nick": "Private Building / Spend 3 Credits to fulfill any of your Contracts.",
+"desc": "",
+"gm": "nonvariant",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "7a26d7",
+"name": "Custom_Tile",
+"nick": "Private Building / Gain 5 Credits.",
+"desc": "",
+"gm": "variant",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "31793f",
+"name": "Custom_Tile",
+"nick": "Private Building / Spend 2 Credits to produce 5 Energy. You may use this Energy to fulfill a Contract.",
+"desc": "",
+"gm": "nonvariant",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "894cec",
+"name": "Custom_Tile",
+"nick": "Private Building / Perform up to two Irrigation actions from one of your Dams.",
+"desc": "",
+"gm": "Nile",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "0cd053",
+"name": "Custom_Tile",
+"nick": "Private Building / Gain 5 Credits.",
+"desc": "",
+"gm": "nonvariant",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "491bda",
+"name": "Custom_Tile",
+"nick": "Private Building / Move your Energy marker forward 4 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "variant",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Private Building Tiles",
+"guid": "d71334",
+"name": "Custom_Tile",
+"nick": "Private Building / Spend 2 Credits to choose one of the 4 'C' tiles on the map and perform its effects.",
+"desc": "",
+"gm": "Colorado",
+"tags": [
+"Private Building"
+]
+},
+{
+"path": "Bonus Tiles",
+"guid": "e28fc9",
+"name": "Custom_Model",
+"nick": "Bonus Tile Scoring / 5 VP per Powerhouse built.",
+"desc": "",
+"gm": "",
+"tags": [
+"RoundBonus"
+]
+},
+{
+"path": "Bonus Tiles",
+"guid": "effa8f",
+"name": "Custom_Model",
+"nick": "Bonus Tile Scoring / 4 VP per Conduit built.",
+"desc": "",
+"gm": "",
+"tags": [
+"RoundBonus"
+]
+},
+{
+"path": "Bonus Tiles",
+"guid": "8e7775",
+"name": "Custom_Model",
+"nick": "Bonus Tile Scoring / 4 VP per Elevation built.",
+"desc": "",
+"gm": "",
+"tags": [
+"RoundBonus"
+]
+},
+{
+"path": "Bonus Tiles",
+"guid": "acfa85",
+"name": "Custom_Model",
+"nick": "Bonus Tile Scoring / 4 VP per Base built.",
+"desc": "",
+"gm": "",
+"tags": [
+"RoundBonus"
+]
+},
+{
+"path": "Bonus Tiles",
+"guid": "33990a",
+"name": "Custom_Model",
+"nick": "Bonus Tile Scoring / 4 VP per Advanced Technology owned.",
+"desc": "",
+"gm": "tech",
+"tags": [
+"RoundBonus"
+]
+},
+{
+"path": "Bonus Tiles",
+"guid": "3986fd",
+"name": "Custom_Model",
+"nick": "Bonus Tile Scoring / 2 VP for each Irrigation tile collected.",
+"desc": "",
+"gm": "Nile",
+"tags": null
+},
+{
+"path": "Bonus Tiles",
+"guid": "5ca726",
+"name": "Custom_Model",
+"nick": "Bonus Tile Scoring / 2 VP per Contract completed.",
+"desc": "",
+"gm": "",
+"tags": [
+"RoundBonus"
+]
+},
+{
+"path": "Bonus Tiles",
+"guid": "cee5e3",
+"name": "Custom_Model",
+"nick": "Bonus Tile Scoring / 5 VP per External Work completed.",
+"desc": "",
+"gm": "exp",
+"tags": [
+"RoundBonus"
+]
+},
+{
+"path": "Bonus Tiles",
+"guid": "05ade9",
+"name": "Custom_Model",
+"nick": "Bonus Tile Scoring / 5 VP per Bridge built.",
+"desc": "",
+"gm": "Colorado",
+"tags": null
+},
+{
+"path": "Bonus Tiles",
+"guid": "7a7746",
+"name": "Custom_Model",
+"nick": "Bonus Tile Scoring / 4 VP per Private Building built.",
+"desc": "",
+"gm": "exp",
+"tags": [
+"RoundBonus"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "27bbfd",
+"name": "Custom_Model",
+"nick": "Advanced Technology / Rotate your Construction Wheel one segment per Elevation you have built, including the one built by this tile. /  / This is in addition to the normal rotation when building something.",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech1"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "dfee5b",
+"name": "Custom_Model",
+"nick": "Advanced Technology / You may use this tile without placing Engineers on a construction action space of your Company board.",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech1"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "5f585f",
+"name": "Custom_Model",
+"nick": "Advanced Technology / Place a Water Drop in all of your empty Dams.",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech1"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "2eb9ec",
+"name": "Custom_Model",
+"nick": "Advanced Technology / You do not need to pay the 3 Credit penalty for building in a red-bordered space.",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech1"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "abea08",
+"name": "Custom_Model",
+"nick": "Advanced Technology / Gain Credits equal to double the production value of the Conduit you just built.",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech1"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "742997",
+"name": "Custom_Model",
+"nick": "Advanced Technology / Immediately use the effect of the Private Building you just built, without having to place any Engineers.",
+"desc": "",
+"gm": "exp",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech1"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "59fb2d",
+"name": "Custom_Model",
+"nick": "Advanced Technology / Produce a number of Energy Units equal to the number of Bases you have built, including the one built by this tile. /  / You may use this energy to fulfill a Contract.",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech2"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "f2c498",
+"name": "Custom_Model",
+"nick": "Advanced Technology / Place Water Drops in the Dam where you built this elevation in order to fill it to its maximum capacity.",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech2"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "2cc355",
+"name": "Custom_Model",
+"nick": "Advanced Technology / You may ignore the Cement Mixer or Excavator cost (but not both) of the Private Building you just built.",
+"desc": "",
+"gm": "exp",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech2"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "cacb87",
+"name": "Custom_Model",
+"nick": "Advanced Technology / If this Conduit would cost more than 5 Excavators you only need to spend 5 Excavators.",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech2"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "67b4ee",
+"name": "Custom_Model",
+"nick": "Advanced Technology / For this build, you may use Excavators instead of Concrete Mixers and vice-versa, in any combination.",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech2"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "d96674",
+"name": "Custom_Model",
+"nick": "Advanced Technology / Immediately perform a production action with a bonus of +2 (you do not need to use the Powerhouse just built).",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech2"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "554898",
+"name": "Custom_Model",
+"nick": "Advanced Technology / Score 3 VP for each Advanced Technology tile you own (in your supply and on your wheel).",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech3"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "ab9588",
+"name": "Custom_Model",
+"nick": "Advanced Technology / Score 3 VP for each of your level 2 or level 3 Dams (Dams that have at least one Elevation).",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech3"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "febab3",
+"name": "Custom_Model",
+"nick": "Advanced Technology / Produce a number of Energy Units equal to double the production value of the Conduit you just built. /  / You may use this energy to fill a Contract.",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech3"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "091955",
+"name": "Custom_Model",
+"nick": "Advanced Technology / Immediately score the VP awarded by the Private Building you have just built.",
+"desc": "",
+"gm": "exp",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech3"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "967a21",
+"name": "Custom_Model",
+"nick": "Advanced Technology / Score 3 VP for each Powerhouse you have built, including the one built by this tile.",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech3"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "bf97fa",
+"name": "Custom_Model",
+"nick": "Advanced Technology / You may use this tile without placing Engineers on a construction action space of your Company board. /  / This build also costs no Machineries.",
+"desc": "",
+"gm": "",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Tech3"
+]
+},
+{
+"path": "Objective Tiles",
+"guid": "fc3a6a",
+"name": "Custom_Model",
+"nick": "Objective Tile Condition / The number of basins where you have built at least 1 structure piece. /  / \u2022 Powerhouse spaces belong to the basin below them. /  / \u2022 The \"basins\" at the bottom of the map that only hold Powerhouses count as well.",
+"desc": "",
+"gm": "",
+"tags": [
+"Final Scoring"
+]
+},
+{
+"path": "Objective Tiles",
+"guid": "9d40e5",
+"name": "Custom_Model",
+"nick": "Objective Tile Condition / The most structure pieces (of any type) in the row of the map (Mountains / Hills / Plains) where you have the most structure pieces (i.e, focus on one row).",
+"desc": "",
+"gm": "",
+"tags": [
+"Final Scoring"
+]
+},
+{
+"path": "Objective Tiles",
+"guid": "13aa5e",
+"name": "Custom_Model",
+"nick": "Objective Tile Condition / The number of basins where you have built at least 3 structure pieces. /  / \u2022 Powerhouse spaces belong to the basin below them. /  / \u2022 The \"basins\" at the bottom of the map that only hold Powerhouses do not count.",
+"desc": "",
+"gm": "",
+"tags": [
+"Final Scoring"
+]
+},
+{
+"path": "Objective Tiles",
+"guid": "1b9220",
+"name": "Custom_Model",
+"nick": "Objective Tile Condition / The number of bases and elevations connected to the Irrigation spaces. /  / \u2022 Each Irrigation space has 4 Dam spaces connected to it.",
+"desc": "",
+"gm": "Nile",
+"tags": null
+},
+{
+"path": "Objective Tiles",
+"guid": "b9b2ee",
+"name": "Custom_Model",
+"nick": "Objective Tile Condition / The most structure pieces (of any type) in the row of the map (Mountains / Hills / Plains) where you have the fewest structure pieces (i.e, split your pieces evenly between rows).",
+"desc": "",
+"gm": "",
+"tags": [
+"Final Scoring"
+]
+},
+{
+"path": "Objective Tiles",
+"guid": "b31f84",
+"name": "Custom_Model",
+"nick": "Objective Tile Condition / Bases in your color connected by a Conduit in your color to a Powerhouse in your color. /  / \u2022 If you have multiple Bases connected to the same Powerhouse, they both count.",
+"desc": "",
+"gm": "",
+"tags": [
+"Final Scoring"
+]
+},
+{
+"path": "Objective Tiles",
+"guid": "9174de",
+"name": "Custom_Model",
+"nick": "Objective Tile Condition / The number of Bases and Elevations in Dams with a Bridge on top of them.",
+"desc": "",
+"gm": "Colorado",
+"tags": null
+},
+{
+"path": "Objective Tiles",
+"guid": "8f70b6",
+"name": "Custom_Model",
+"nick": "Objective Tile Condition / Bases and Powerhouses on red outlined spaces.",
+"desc": "",
+"gm": "",
+"tags": [
+"Final Scoring"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "0e4c2f",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "1 0 2 2",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "5cef8f",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 0 1 2",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "5ef8bd",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 1 2 1",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "32f797",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "2 0 2 0",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "fc7c94",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 1 0 2",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "de91b3",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "1 1 1 1",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "afe209",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 2 2 0",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "196a43",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 0 1 2",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "",
+"guid": "07809e",
+"name": "Custom_Model",
+"nick": "Neutral Dam",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "4d9586",
+"name": "Custom_Model",
+"nick": "Neutral Dam",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "49be28",
+"name": "Custom_Model",
+"nick": "Neutral Dam",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "c882f1",
+"name": "Custom_Model",
+"nick": "Neutral Dam",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "9c9a85",
+"name": "Custom_Model",
+"nick": "Neutral Dam",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "",
+"guid": "c32916",
+"name": "Custom_Model",
+"nick": "Neutral Dam",
+"desc": "",
+"gm": "",
+"tags": [
+"Base"
+]
+},
+{
+"path": "National Contracts",
+"guid": "c5f91b",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 8 VP and move your Energy marker forward 6 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "National Contracts",
+"guid": "afa084",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 9 VP and place 3 Water Drops that flow immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "National Contracts",
+"guid": "f13821",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 12 VP.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "National Contracts",
+"guid": "2ab412",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 7 VP and rotate your Construction Wheel 4 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "National Contracts",
+"guid": "8f204d",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 6 VP and gain 4 Machineries in any combination.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "National Contracts",
+"guid": "c07020",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 8 VP and gain 8 Credits.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Starting Contracts",
+"guid": "25f7db",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 2 Credits and rotate your Construction Wheel 1 segment.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Starting Contracts",
+"guid": "6ed2ca",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place 1 Water Drop that flows immediately and gain 3 Credits.",
+"desc": "",
+"gm": "5p",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Starting Contracts",
+"guid": "433d63",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 2 Credits and 1 Machinery of your choice.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Starting Contracts",
+"guid": "363b92",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 2 Credits and move your Energy marker forward 2 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Starting Contracts",
+"guid": "eefa0c",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 3 Credits.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "0c9a4d",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 5 VP and gain 1 Excavator.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "ac8f01",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 2 VP and move your Energy marker forward 3 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "1a6d49",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 1 VP and rotate your Construction Wheel 3 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "2cf756",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Move your Energy marker forward 4 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "5p",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "ced6e9",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 3 VP and place 2 Water Drops that flow immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "3bca58",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Take a Plains Irrigation tile for free or score 3 VP.",
+"desc": "",
+"gm": "Nile",
+"tags": null
+},
+{
+"path": "Green Contracts",
+"guid": "79ef2d",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 1 Concrete Mixer and gain 5 Credits.",
+"desc": "",
+"gm": "5p",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "41fd23",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 4 Credits and and gain 1 Excavator.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "e61a10",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place a Conduit of value 2 or less for free.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "8574bc",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 4 Credits and place 1 Water Drop that flows immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "b5ccb8",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 3 VP and gain 1 Concrete Mixer.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "1c9849",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 1 Excavator and score 3 VP.",
+"desc": "",
+"gm": "5p",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "f0f09f",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 3 Credits and place 2 Water Drops.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "baf603",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Build any Bridge for free.",
+"desc": "",
+"gm": "Colorado",
+"tags": null
+},
+{
+"path": "Green Contracts",
+"guid": "b58fc4",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 2 Machineries in any combination.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "5de5f5",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place a Base in the Plains for free (except red costs).",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "85c1fc",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Move your Energy marker forward 2 spaces (you may not use this Energy to fulfill a Contract) and rotate your Construction Wheel 2 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "ab93f8",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 1 Credit and rotate your Construction Wheel 2 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "417cd6",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 5 Credits.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Green Contracts",
+"guid": "abb3bf",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 4 VP and gain 2 Credits.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "28ccf9",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 8 VP and rotate your Construction Wheel 3 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech3"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "420a31",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 5 VP and fulfill any of your Contracts.",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech3"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "11024c",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 6 VP and place 2 Water Drops that flow immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech3"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "ae08e3",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 6 VP and gain 3 Concrete Mixers.",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech3"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "be3463",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 10 VP and place 1 Water Drop that flows immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech3"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "e0e5a9",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 3 VP plus the amount of VP visible in the Irrigation areas.",
+"desc": "",
+"gm": "Nile",
+"tags": null
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "101fd7",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 7 VP and place an Elevation for free. You may place this Elevation on a Dam with the Bridge (move the Bridge above the Elevation).",
+"desc": "",
+"gm": "Colorado",
+"tags": null
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "7cedc7",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 3 Credits and fulfill one of your Contracts that requires 4 Energy or less.",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech1"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "27321f",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 2 Credits and place a Powerhouse for free (except red costs).",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech1"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "1178c1",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 3 Credits and rotate your Construction Wheel 2 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech1"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "215486",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 4 VP and place a Base in the Plains for free (except red costs).",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech1"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "c014fc",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place a Base for free (except red costs) then immediately build any Bridge for free, placing it on the new Base.",
+"desc": "",
+"gm": "Colorado",
+"tags": null
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "7a5e38",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place 2 Water Drops the flow immediately. /  / This tile provides +2 irrigation points during each scoring phase.",
+"desc": "",
+"gm": "Nile",
+"tags": null
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "add12e",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 4 Credits and take an available Special Technology tile for free.",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech1"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "4a15be",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 4 VP, place 2 Water Drops, and rotate your Construction Wheel 2 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech2"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "592cb5",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 2 VP and place 2 Elevations for free.",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech2"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "115eb4",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 3 credits, place a Conduit of value 4 or less for free, and score 3 VP.",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech2"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "a3664d",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 5 Credits and produce 6 Energy. You may use this Energy to fulfill a Contract.",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech2"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "e042fa",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 5 VP and move your Energy marker forward 6 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork",
+"Tech2"
+]
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "433d9c",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Flip 2 of your used Irrigation tiles faceup again and move your Energy marker 4 spaces forward (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "Nile",
+"tags": null
+},
+{
+"path": "Custom_Model_Bag",
+"guid": "46005b",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 6 Credits, then choose one of the 3 'B' tiles on the map and perform its effects.",
+"desc": "",
+"gm": "Colorado",
+"tags": null
+},
+{
+"path": "Yellow Contracts",
+"guid": "b03ec4",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 4 VP and gain 2 Excavators.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "ded7c6",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 1 Concrete Mixer and score 5 VP.",
+"desc": "",
+"gm": "5p",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "fc5e99",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place a Conduit of value 3 or less for free.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "6835f8",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 5 VP and gain 4 Credits.",
+"desc": "",
+"gm": "5p",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "0a838e",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 3 VP and gain 2 Machineries in any combination.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "6df525",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place a Powerhouse for free (except red costs).",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "8bfadb",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 6 VP and gain 1 Excavator.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "9c1bd2",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 2 VP, place 1 Water Drop that flows immediately, and rotate your Construction Wheel 2 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "4260dc",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 3 Credits and gain 2 Concrete Mixers.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "f13023",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 3 VP, place 2 Water Drops that flow immediately, and gain 1 Concrete Mixer.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "7a1f65",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 6 VP and place 3 Water Drops.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "f4adae",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 3 VP, gain 1 Excavator, and move your Energy marker forward 2 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "8a1fe1",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 4 Credits, place 2 Water Drops, and gain 1 Machinery of your choice.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "81152d",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 7 VP and rotate your Contstruction Wheel 1 segment.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "6b0c36",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 2 VP and place an Elevation for free.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "67f0c9",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place a Base in the Plains or Hills for free (except red costs).",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "0f23d5",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Move your Energy marker forward 3 spaces (you may not use this Energy to fulfill a Contract) and gain 4 Credits.",
+"desc": "",
+"gm": "5p",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Yellow Contracts",
+"guid": "63f9c8",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Take a Hills or Plains Irrigation tile for free or score 5 VP.",
+"desc": "",
+"gm": "Nile",
+"tags": null
+},
+{
+"path": "Yellow Contracts",
+"guid": "9e293f",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Repeat the effects of up to 2 different Bridges you have built.",
+"desc": "",
+"gm": "Colorado",
+"tags": null
+},
+{
+"path": "Yellow Contracts",
+"guid": "527b9f",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Rotate your Contstruction Wheel 3 segments and place 1 Water Drop that flows immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "7f5089",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Choose one of the 4 'C' tiles on the map and perform its effects.",
+"desc": "",
+"gm": "Colorado",
+"tags": null
+},
+{
+"path": "Red Contracts",
+"guid": "0bda9b",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 10 VP.",
+"desc": "",
+"gm": "5p",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "b9fcb4",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place 3 Water Drops that flow immediately and gain 4 Credits.",
+"desc": "",
+"gm": "5p",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "25cfc8",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 2 Concrete Mixers and score 5 VP.",
+"desc": "",
+"gm": "5p",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "4a2c8e",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Gain 4 Credits, gain 1 Concrete Mixer and rotate your Construction Wheel 2 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "ab775a",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 3 VP, gain 2 Credits, and gain 2 Machineries in any combination.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "caf149",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place a Base for free (except red costs).",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "5bc9c0",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place a Conduit of value 5 or less for free.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "45db08",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 8 VP and rotate your Construction Wheel 1 segment.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "9ba376",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 6 VP, rotate your Construction Wheel 2 segments, and place 2 Water Drops.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "219625",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 4 VP and rotate your Construction Wheel 3 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "f85073",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place a Powerhouse for free (except red costs) and move your Energy marker forward 3 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "e5ecfb",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place a Conduit of value 4 or less for free.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "677f34",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 2 VP and gain 3 Machineries in any combination.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "27b511",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 8 VP and place 1 Water Drop that flows immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "fc8bd7",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 7 VP and gain 3 Credits.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "7adadd",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 5 VP, place 3 Water Drops, and gain 1 Excavator.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "115929",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Place an Elevation for free and place 2 Water Drops that flow immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Red Contracts",
+"guid": "32db4f",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Take a Mountains, Hills, or Plains Irrigation tile for free or score 7 VP.",
+"desc": "",
+"gm": "Nile",
+"tags": null
+},
+{
+"path": "Red Contracts",
+"guid": "23fccd",
+"name": "Custom_Model",
+"nick": "When Fulfilled / Score 4 VP and move your Energy marker forward 5 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"Contract"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "d0f2df",
+"name": "Custom_Model",
+"nick": "Franz de Lasse / (mouse over)",
+"desc": "When you move up the Energy Track during a production action, if you also fulfilled a Contract then subtract the Contract's value from the number of spaces moved. /  / At the end of the round, instead of resetting your Energy Track to zero, move your marker back to the current round's scoring threshold (6, 12, 18, etc.). If you haven't reached that space, don't move your marker back at all.",
+"gm": "Franz",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "e457dd",
+"name": "Custom_Model",
+"nick": "Anton Krylov / You start with a special Technology tile that copies the effect of any tile already on your wheel.",
+"desc": "",
+"gm": "Anton",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "bb723b",
+"name": "Custom_Model",
+"nick": "Leslie Spencer / You start with a special Technology tile that lets you fulfill an External Works by placing the Machineries on your wheel instead of losing them.",
+"desc": "",
+"gm": "Leslie",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "f02762",
+"name": "Custom_Model",
+"nick": "Gennaro Grasso / You have an extra Construction space, allowing you to build 5 times in one round or to save Credits/Engineers when building multiple times.",
+"desc": "",
+"gm": "promo",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "56d051",
+"name": "Custom_Model",
+"nick": "Angelo Alberti / When building, place 1 Engineer here (in addition to those used to build) to ignore the extra/modified cost of a Geological tile.",
+"desc": "",
+"gm": "Angelo",
+"tags": null
+},
+{
+"path": "Executive Officers",
+"guid": "5a1448",
+"name": "Custom_Model",
+"nick": "Elon Audia / You start the game with 8 Excamixers instead of any Excavators and Concrete Mixers. /  / Excamixers can be used as a Machinery of any type for building or for completing External Works.",
+"desc": "",
+"gm": "Elon",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "98a843",
+"name": "Custom_Model",
+"nick": "Wu Fang / Use this personal action space to produce Energy units equal to the number of Water Drops in your Dams (do not move the water). /  / You may use this energy to fulfill a Contract.",
+"desc": "",
+"gm": "promo",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "283309",
+"name": "Custom_Model",
+"nick": "Dr. Octavius / When you take a production action, you may use Water Drops from any number of Dams (including Neutral Dams) connected a single Powerhouse. /  / (mouse over)",
+"desc": "\u2022 If paired with Germany, this does not apply to their bonus Production. /  / \u2022 If paired with Japan, you can use multiple connected systems to contribute to the final Powerhouse.",
+"gm": "promo",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "e5ab40",
+"name": "Custom_Model",
+"nick": "Amir Zahir / (mouse over)",
+"desc": "When you place Water Drops on the Headstreams, you may choose to have some or all of them flow immediately. /  / When you place Water Drops that would normally flow immediately, you may instead place some or all of them directly in one of your Dams with enough capacity to hold them.",
+"gm": "promo",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "6c4a4f",
+"name": "Custom_Model",
+"nick": "Graziano del Monte / Your level-3 Dams can hold 4 Water Drops. /  / \u2022 If paired with Japan, your level-2 Dams can hold 3 Water Drops.",
+"desc": "",
+"gm": "",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "f9f716",
+"name": "Custom_Model",
+"nick": "Tommaso Battista / Replace one of your workers with the yellow Architect.  /  / If you place the Architect on a space that requires only one Engineer, immediately afterwards take another turn.",
+"desc": "",
+"gm": "Tommaso",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "2efd22",
+"name": "Custom_Model",
+"nick": "Viktor Fiesler / When you take a production action, if you would produce less than 4 Energy before modifiers then you produce 4 Energy instead. Afterwards, add or subtract any modifiers.",
+"desc": "",
+"gm": "",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "bc5adf",
+"name": "Custom_Model",
+"nick": "Solomon P. Jordan / When building you may, any number of times, ignore a required Machinery by spending 3 Credits (do not place the Credits on your wheel).",
+"desc": "",
+"gm": "",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "728935",
+"name": "Custom_Model",
+"nick": "Jill McDowell / You may build Conduits using Concrete Mixers instead of Excavators. In this case the cost is equal to the value of the Conduit. /  / \u2022 You may not pay with a mixture of Machineries.",
+"desc": "",
+"gm": "",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "775c5f",
+"name": "Custom_Model",
+"nick": "Mahiro Sekibo / Place one engineer here in addition to your normal turn to copy the ability of an opponent's Executive Officer for the current turn. /  / (mouse over for specific interactions)",
+"desc": "\u2022 Private Action Spaces: Place 1 Engineer here and place the required number of additional Engieers (1 or 2) into the Bank area. /  / \u2022 Anton Krylov: Use the ability of Anton's special Technology tile. Don't insert any tile, just use the required Machineries. /  / \u2022 Elon Audia: Your Machineries can used as Machineries of any type this turn. /  / \u2022 Franz de Lasse: If you use Franz's ability when fulfilling a Contract, move that many less spaces and set the Contract aside. At the start of the next round, reset your Energy marker normally, then move it forward equal to the Contract's value (effectively losing Energy this round to gain more next round). /  / \u2022 Graziano Del Monte: Your level-3 Dams can hold 4 Water Drops for the duration of the turn and can continue holding them until the 4th drop moves from the Dam. /  / \u2022 Leslie Spencer: Use the ability of Leslie's special Technology tile. Don't insert any tile, just use the required Machineries. /  / \u2022 Simone Luciani: If you take a Contract this turn, you may hold 4 of them until you fulfill one. If you fulfill Contracts this turn, apply Simone's power. /  / \u2022 Tommaso Batista: Use 1 of your Engineers as if it were the Architect this turn.",
+"gm": "",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "fbd1ea",
+"name": "Custom_Model",
+"nick": "Wilhelm Adler / Your Bases always cost 3 Excavators, regardless of where you build them.",
+"desc": "",
+"gm": "",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "f01c46",
+"name": "Custom_Model",
+"nick": "Simone Luciani / You may hold four Contracts at a time. /  / You may fill multiple Contracts with a single production if the amount produced is more than or equal to the sum of the Contracts.",
+"desc": "",
+"gm": "",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "Executive Officers",
+"guid": "52b6ee",
+"name": "Custom_Model",
+"nick": "Margot Fouch\u00e9 / Use this personal action space to copy the effect of a Private Building you have built. /  / This may allow you to use the same Private Building twice in one round.",
+"desc": "",
+"gm": "Margot",
+"tags": [
+"Executive Officer"
+]
+},
+{
+"path": "",
+"guid": "74e269",
+"name": "Custom_Model",
+"nick": "(push center to rotate)",
+"desc": "",
+"gm": "",
+"tags": [
+"Blue"
+]
+},
+{
+"path": "",
+"guid": "d592e4",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blue"
+]
+},
+{
+"path": "",
+"guid": "a8ec8d",
+"name": "Custom_Model",
+"nick": "(push center to rotate)",
+"desc": "",
+"gm": "",
+"tags": [
+"Brown"
+]
+},
+{
+"path": "",
+"guid": "eec49f",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Brown"
+]
+},
+{
+"path": "",
+"guid": "cd5d8f",
+"name": "Custom_Model",
+"nick": "(push center to rotate)",
+"desc": "",
+"gm": "",
+"tags": [
+"Teal"
+]
+},
+{
+"path": "",
+"guid": "ffdb96",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Teal"
+]
+},
+{
+"path": "",
+"guid": "f6f603",
+"name": "Custom_Model",
+"nick": "(push center to rotate)",
+"desc": "",
+"gm": "",
+"tags": [
+"Yellow"
+]
+},
+{
+"path": "",
+"guid": "aa6aa3",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Yellow"
+]
+},
+{
+"path": "",
+"guid": "f1fcfd",
+"name": "Custom_Model_Bag",
+"nick": "Completed Contracts",
+"desc": "",
+"gm": "",
+"tags": [
+"Yellow"
+]
+},
+{
+"path": "",
+"guid": "629514",
+"name": "Custom_Model_Bag",
+"nick": "Completed Contracts",
+"desc": "",
+"gm": "",
+"tags": [
+"Teal"
+]
+},
+{
+"path": "",
+"guid": "cbf2d4",
+"name": "Custom_Model_Bag",
+"nick": "Completed Contracts",
+"desc": "",
+"gm": "",
+"tags": [
+"Blue"
+]
+},
+{
+"path": "",
+"guid": "cf3a88",
+"name": "Custom_Model_Bag",
+"nick": "Completed Contracts",
+"desc": "",
+"gm": "",
+"tags": [
+"Brown"
+]
+},
+{
+"path": "",
+"guid": "7a34d4",
+"name": "Custom_Model",
+"nick": "(push center to rotate)",
+"desc": "",
+"gm": "",
+"tags": [
+"Red"
+]
+},
+{
+"path": "",
+"guid": "b7bdaa",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Red"
+]
+},
+{
+"path": "",
+"guid": "bef3fd",
+"name": "Custom_Model_Bag",
+"nick": "Completed Contracts",
+"desc": "",
+"gm": "",
+"tags": [
+"Red"
+]
+},
+{
+"path": "",
+"guid": "9ca24f",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "067d3b",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "04b94d",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "605a82",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "bcdd54",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "5c14dd",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "1f314b",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "416476",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "12267c",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "f690a0",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "b8e93c",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "cd3693",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "af5245",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "3cde78",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "ce528d",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "1687b1",
+"name": "Custom_Model",
+"nick": "Private Building",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "70fa52",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "f7296d",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "426308",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "7cc78f",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "2d83b7",
+"name": "Custom_Model",
+"nick": "Conduit",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit"
+]
+},
+{
+"path": "",
+"guid": "eceda8",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "3e1bf1",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "362160",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "cfbb00",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "9056c4",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "3eca3f",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate",
+"Teal",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "2dab87",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate",
+"Teal",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "539dac",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate",
+"Teal",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "59c27c",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate",
+"Teal",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "65c2fd",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"ExpansionBoard",
+"Rotate",
+"Teal",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "9fbb2b",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Yellow"
+]
+},
+{
+"path": "",
+"guid": "8ce6fb",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"ExpansionBoard",
+"Rotate",
+"Tech Tile",
+"Yellow"
+]
+},
+{
+"path": "",
+"guid": "42695c",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Yellow"
+]
+},
+{
+"path": "",
+"guid": "14e9ce",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Yellow"
+]
+},
+{
+"path": "",
+"guid": "f3417b",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate",
+"Tech Tile",
+"Yellow"
+]
+},
+{
+"path": "",
+"guid": "c98966",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Red",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "8d5a17",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"ExpansionBoard",
+"Red",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "ebe4a5",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Red",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "712c06",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Red",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "395a17",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Red",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "ddf8b7",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Brown",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "10a0a9",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Brown",
+"ExpansionBoard",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "24cf30",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Brown",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "753e58",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Brown",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "6b7836",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Brown",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "63ff8c",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Blue",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "c438fe",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Blue",
+"ExpansionBoard",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "719b9b",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Blue",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "ad468c",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Blue",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "6b24ab",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Blue",
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "32c2df",
+"name": "HandTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "94b582",
+"name": "HandTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "7c5c86",
+"name": "HandTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "7aad55",
+"name": "HandTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "c981ee",
+"name": "HandTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "[i]Excavator[/i]",
+"guid": "6cb422",
+"name": "Custom_Model",
+"nick": "Excavator",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Excavator (x3)[/i]",
+"guid": "9503fc",
+"name": "Custom_Model",
+"nick": "Excavator (x3)",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Concrete Mixer (x3)[/i",
+"guid": "73d201",
+"name": "Custom_Model",
+"nick": "Concrete Mixer (x3)",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Concrete Mixer[/i]",
+"guid": "d73c3a",
+"name": "Custom_Model",
+"nick": "Concrete Mixer",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "",
+"guid": "c0023b",
+"name": "Custom_PDF",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "60b1cc",
+"name": "Custom_PDF",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "e32f8a",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Yellow"
+]
+},
+{
+"path": "",
+"guid": "48175b",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Teal"
+]
+},
+{
+"path": "",
+"guid": "89330c",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Brown"
+]
+},
+{
+"path": "",
+"guid": "3873ca",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blue"
+]
+},
+{
+"path": "",
+"guid": "5c5e46",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Red"
+]
+},
+{
+"path": "",
+"guid": "6e733f",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"FivePlayerActions"
+]
+},
+{
+"path": "",
+"guid": "ae3d91",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"FivePlayerActions"
+]
+},
+{
+"path": "",
+"guid": "2410f3",
+"name": "Custom_PDF",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"NewCompany"
+]
+},
+{
+"path": "",
+"guid": "62e99d",
+"name": "Custom_Assetbundle",
+"nick": "Turn Skipper",
+"desc": "",
+"gm": "",
+"tags": [
+"Teal",
+"Turn Skipper"
+]
+},
+{
+"path": "",
+"guid": "c1854a",
+"name": "Custom_Assetbundle",
+"nick": "Turn Skipper",
+"desc": "",
+"gm": "",
+"tags": [
+"Turn Skipper",
+"Yellow"
+]
+},
+{
+"path": "",
+"guid": "15e460",
+"name": "Custom_Assetbundle",
+"nick": "Turn Skipper",
+"desc": "",
+"gm": "",
+"tags": [
+"Red",
+"Turn Skipper"
+]
+},
+{
+"path": "",
+"guid": "56ab00",
+"name": "Custom_Assetbundle",
+"nick": "Turn Skipper",
+"desc": "",
+"gm": "",
+"tags": [
+"Brown",
+"Turn Skipper"
+]
+},
+{
+"path": "",
+"guid": "c499de",
+"name": "Custom_Assetbundle",
+"nick": "Turn Skipper",
+"desc": "",
+"gm": "",
+"tags": [
+"Blue",
+"Turn Skipper"
+]
+},
+{
+"path": "",
+"guid": "767db2",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Map"
+]
+},
+{
+"path": "",
+"guid": "4ee1f2",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "bc4468",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "10",
+"tags": [
+"vpCounter"
+]
+},
+{
+"path": "",
+"guid": "a3d945",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "6",
+"tags": [
+"moneyCounter"
+]
+},
+{
+"path": "",
+"guid": "a8161c",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "10",
+"tags": [
+"vpCounter"
+]
+},
+{
+"path": "",
+"guid": "e0cc8f",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "10",
+"tags": [
+"vpCounter"
+]
+},
+{
+"path": "",
+"guid": "e358a6",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "10",
+"tags": [
+"vpCounter"
+]
+},
+{
+"path": "",
+"guid": "ab8844",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "10",
+"tags": [
+"vpCounter"
+]
+},
+{
+"path": "",
+"guid": "b0ad98",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "10",
+"tags": [
+"vpCounter"
+]
+},
+{
+"path": "",
+"guid": "665203",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "10",
+"tags": [
+"vpCounter"
+]
+},
+{
+"path": "",
+"guid": "19dfdd",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "6",
+"tags": [
+"moneyCounter"
+]
+},
+{
+"path": "",
+"guid": "f35642",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "6",
+"tags": [
+"moneyCounter"
+]
+},
+{
+"path": "",
+"guid": "767ac8",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "6",
+"tags": [
+"moneyCounter"
+]
+},
+{
+"path": "",
+"guid": "0962a3",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "6",
+"tags": [
+"moneyCounter"
+]
+},
+{
+"path": "",
+"guid": "6798ad",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "6",
+"tags": [
+"moneyCounter"
+]
+},
+{
+"path": "",
+"guid": "9e2bd4",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "6",
+"tags": [
+"moneyCounter"
+]
+},
+{
+"path": "",
+"guid": "c3361c",
+"name": "BlockSquare",
+"nick": "If your Energy marker is in this section, you do not score this round's Bonus Tile.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "bb7d90",
+"name": "BlockSquare",
+"nick": "If your Energy marker is in this section, score this round's Bonus Tile but earn 4 less VP (cumulative, min. 0 VP).",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "aebde8",
+"name": "BlockSquare",
+"nick": "If your Energy marker is in this section, score this round's Bonus Tile but earn 4 less VP (cumulative, min. 0 VP).",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "0dfe56",
+"name": "BlockSquare",
+"nick": "If your Energy marker is in this section, score this round's Bonus Tile but earn 4 less VP (cumulative, min. 0 VP).",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "6998c8",
+"name": "BlockSquare",
+"nick": "If your Energy marker is in this section, score this round's Bonus Tile but earn 4 less VP (cumulative, min. 0 VP).",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "264ab7",
+"name": "BlockSquare",
+"nick": "Proceed to final scoring.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "514585",
+"name": "BlockSquare",
+"nick": "During scoring, the player furthest ahead and 2nd furthest ahead score 6 VP and 2 VP respectively. /  / In case of a tie, add up the tied positions and split, rounded up.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "8a31d5",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"Strip"
+]
+},
+{
+"path": "",
+"guid": "976157",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"Strip"
+]
+},
+{
+"path": "",
+"guid": "581532",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"Strip"
+]
+},
+{
+"path": "",
+"guid": "934f63",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"Strip"
+]
+},
+{
+"path": "",
+"guid": "6b66fd",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"Strip"
+]
+},
+{
+"path": "",
+"guid": "f90c2a",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"Strip"
+]
+},
+{
+"path": "",
+"guid": "212850",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard",
+"Strip"
+]
+},
+{
+"path": "",
+"guid": "328c4e",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate",
+"Tech Tile",
+"WildTech",
+"Yellow"
+]
+},
+{
+"path": "",
+"guid": "dd9380",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Red",
+"Rotate",
+"Tech Tile",
+"WildTech"
+]
+},
+{
+"path": "",
+"guid": "00ae45",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Brown",
+"Rotate",
+"Tech Tile",
+"WildTech"
+]
+},
+{
+"path": "",
+"guid": "f4c888",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Blue",
+"Rotate",
+"Tech Tile",
+"WildTech"
+]
+},
+{
+"path": "",
+"guid": "16e537",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate",
+"Teal",
+"Tech Tile",
+"WildTech"
+]
+},
+{
+"path": "",
+"guid": "f64883",
+"name": "Custom_Model_Bag",
+"nick": "Removed Technologies",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"AdvancedTechBoard"
+]
+},
+{
+"path": "",
+"guid": "432c33",
+"name": "Custom_Model_Bag",
+"nick": "Removed Technologies",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"AdvancedTechBoard"
+]
+},
+{
+"path": "",
+"guid": "43b3e2",
+"name": "Custom_Model_Bag",
+"nick": "Removed Technologies",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"AdvancedTechBoard"
+]
+},
+{
+"path": "",
+"guid": "0cd5f6",
+"name": "Custom_Model_Bag",
+"nick": "Removed External Works",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard"
+]
+},
+{
+"path": "",
+"guid": "50b723",
+"name": "Custom_Model_Bag",
+"nick": "Removed External Works",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard"
+]
+},
+{
+"path": "",
+"guid": "cbedaa",
+"name": "Custom_Model_Bag",
+"nick": "Removed External Works",
+"desc": "",
+"gm": "",
+"tags": [
+"ExpansionBoard"
+]
+},
+{
+"path": "",
+"guid": "2f2852",
+"name": "Custom_Tile",
+"nick": "(mouse over)",
+"desc": "\u2022 In the randomized bidding order, take turns placing a bid by placing your marker in the row of your choice. /  / \u2022 If you place in a row with another player, you must place your marker anywhere to the right of theirs. /  / \u2022 Skip your turn to bid if you are winning your row, otherwise outbid or move to a different row. /  / \u2022 End the auction when all players are alone in a row. Each player loses the indicated VP (you can go negative). /  / \u2022 Proceed with the instructions in the chat box.",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "f7a761",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "9d57d6",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "2cb974",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "993c7f",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "56b532",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker4"
+]
+},
+{
+"path": "",
+"guid": "f41946",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker4"
+]
+},
+{
+"path": "",
+"guid": "91f02a",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker4"
+]
+},
+{
+"path": "",
+"guid": "486ced",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker4"
+]
+},
+{
+"path": "",
+"guid": "6e29d3",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker4",
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "8e84c8",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker4",
+"ExpansionBoard",
+"PrivatePiece"
+]
+},
+{
+"path": "",
+"guid": "f00f60",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"ExpansionBoard"
+]
+},
+{
+"path": "",
+"guid": "dd87c4",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"ExpansionBoard"
+]
+},
+{
+"path": "",
+"guid": "1d16e3",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"ExpansionBoard"
+]
+},
+{
+"path": "",
+"guid": "c0ab6c",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "[i]Excavator[/i]",
+"guid": "6cb422",
+"name": "Custom_Model",
+"nick": "Excavator",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Excavator (x3)[/i]",
+"guid": "9503fc",
+"name": "Custom_Model",
+"nick": "Excavator (x3)",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Concrete Mixer (x3)[/i",
+"guid": "73d201",
+"name": "Custom_Model",
+"nick": "Concrete Mixer (x3)",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Concrete Mixer[/i]",
+"guid": "d73c3a",
+"name": "Custom_Model",
+"nick": "Concrete Mixer",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Excavator[/i]",
+"guid": "6cb422",
+"name": "Custom_Model",
+"nick": "Excavator",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Excavator (x3)[/i]",
+"guid": "9503fc",
+"name": "Custom_Model",
+"nick": "Excavator (x3)",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Concrete Mixer (x3)[/i",
+"guid": "73d201",
+"name": "Custom_Model",
+"nick": "Concrete Mixer (x3)",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Concrete Mixer[/i]",
+"guid": "d73c3a",
+"name": "Custom_Model",
+"nick": "Concrete Mixer",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Excavator[/i]",
+"guid": "6cb422",
+"name": "Custom_Model",
+"nick": "Excavator",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Excavator (x3)[/i]",
+"guid": "9503fc",
+"name": "Custom_Model",
+"nick": "Excavator (x3)",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Concrete Mixer (x3)[/i",
+"guid": "73d201",
+"name": "Custom_Model",
+"nick": "Concrete Mixer (x3)",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Concrete Mixer[/i]",
+"guid": "d73c3a",
+"name": "Custom_Model",
+"nick": "Concrete Mixer",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Excavator[/i]",
+"guid": "6cb422",
+"name": "Custom_Model",
+"nick": "Excavator",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Excavator (x3)[/i]",
+"guid": "9503fc",
+"name": "Custom_Model",
+"nick": "Excavator (x3)",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Concrete Mixer (x3)[/i",
+"guid": "73d201",
+"name": "Custom_Model",
+"nick": "Concrete Mixer (x3)",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "[i]Concrete Mixer[/i]",
+"guid": "d73c3a",
+"name": "Custom_Model",
+"nick": "Concrete Mixer",
+"desc": "",
+"gm": "Rotate",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "",
+"guid": "62a957",
+"name": "BlockSquare",
+"nick": "Produce Energy with a +2 bonus.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "31c6d7",
+"name": "BlockSquare",
+"nick": "Produce Energy with a +1 bonus.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "8f30f5",
+"name": "BlockSquare",
+"nick": "Produce Energy.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "c50ab0",
+"name": "BlockSquare",
+"nick": "Produce Energy with a -1 penalty.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "fedf5d",
+"name": "BlockSquare",
+"nick": "Produce Energy with a -2 penalty.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "8ce186",
+"name": "BlockSquare",
+"nick": "Place 2 Water Drops on Headstream tile(s) (they will flow after the Actions phase).",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "cd7135",
+"name": "BlockSquare",
+"nick": "Place 1 Water Drop on a Headstream tile. It flows immediately.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "d5e97c",
+"name": "BlockSquare",
+"nick": "Place any number of Engineers here to gain 1 Credit each. /  / Any number of players may place here and you may place here multiple times over multiple turns.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "e5edea",
+"name": "BlockSquare",
+"nick": "Rotate your Construction Wheel 1 segment.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "c8741f",
+"name": "BlockSquare",
+"nick": "Spend 2 Credits to rotate your Construction Wheel 2 segments.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "a982ba",
+"name": "BlockSquare",
+"nick": "Spend 5 Credits to rotate your Construction Wheel 3 segments.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "9ca484",
+"name": "BlockSquare",
+"nick": "Spend 2 Credits to gain 1 Excavator.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "03e626",
+"name": "BlockSquare",
+"nick": "Spend 4 Credits to gain 1 Machinery of either type.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "f69b42",
+"name": "BlockSquare",
+"nick": "Spend 5 Credits to gain 1 Excavator and 1 Concrete Mixer.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "510e91",
+"name": "BlockSquare",
+"nick": "Take 1 Contract from the display (if you have more than 3, discard down).",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "0f61da",
+"name": "BlockSquare",
+"nick": "Take 1 Contract from the display (if you have more than 3, discard down).",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "0ad21e",
+"name": "BlockSquare",
+"nick": "Spend 1 Credit to take 2 Contracts from the display (if you have more than 3, discard down).",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "715aed",
+"name": "BlockSquare",
+"nick": "Choose one: /  / \u2022 Rotate your Construction Wheel 1 segment. /  / \u2022 Spend 3 Credits to gain a Machinery of either type. /  / \u2022 Place 1 Water Drop that flows immediately. /  / \u2022 Take 1 Contract from the display.",
+"desc": "",
+"gm": "",
+"tags": [
+"FivePlayerActions"
+]
+},
+{
+"path": "",
+"guid": "ff2e5b",
+"name": "BlockSquare",
+"nick": "Produce Energy.",
+"desc": "",
+"gm": "",
+"tags": [
+"FivePlayerActions"
+]
+},
+{
+"path": "",
+"guid": "fc2363",
+"name": "BlockSquare",
+"nick": "Final Scoring / In-game VP.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "bfb5b5",
+"name": "BlockSquare",
+"nick": "Final Scoring / 15/10/5 VP for 1st/2nd/3rd on the Objective tile. /  / If tied, split the tied positions, rounded up.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "fd2557",
+"name": "BlockSquare",
+"nick": "Final Scoring / Score 1 VP for every 5 leftover Credits and Machineries (NOT counting Machineries on your Construction Wheel).",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "b440e6",
+"name": "BlockSquare",
+"nick": "Final Scoring / Score 1 VP for each Water Drop held in your Dams.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "fcdc19",
+"name": "BlockSquare",
+"nick": "Final Scoring / Score the VP printed on any Private Buildings you have constructed.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "28cbe1",
+"name": "BlockSquare",
+"nick": "Powerhouse Benefit / Each Contract you fulfill (including National Contracts) requires 3 less Energy.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "0edea3",
+"name": "BlockSquare",
+"nick": "Powerhouse Benefit / During a production action, you may place an Engineer into the Contract Office to fulfill a Contract directly from the display instead of from your supply. /  / \u2022 Do not place the Engineer on an empty space, just place it nearby. ",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "fe4e28",
+"name": "BlockSquare",
+"nick": "Powerhouse Benefit / During any phase, for each Water Drop that flows through any of your Powerhouses move your Energy marker forward 1 space (mouse over).",
+"desc": "\u2022 This does not apply when you or another player move Water Drops directly to your Powerhouse through a Conduit, but does apply if those Drops flow further down.",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "b7fa45",
+"name": "BlockSquare",
+"nick": "Powerhouse Benefit / After performing a production action, you may immediately perform a 2nd production action using a different Powerhouse (mouse over).",
+"desc": "\u2022 Do not apply any bonuses or penalties to the 2nd production. /  / \u2022 You may fulfill a Contract with each production, but you may not add the Energy from both productions together to fulfill one larger Contract.",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "973198",
+"name": "BlockSquare",
+"nick": "Powerhouse Benefit / After performing a production action, move your Energy marker 3 additonal spaces. /  / \u2022 This additonal Energy cannot be used to fulfill a Contract.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "1be40e",
+"name": "BlockSquare",
+"nick": "Powerhouse Benefit / After performing a production action, you may immediately add 1 Water Drop directly to one of your Dams. /  / \u2022 You may not add it to the Dam you just used to produce. /  / \u2022 The Dam must be able to hold the Water Drop.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "54e60d",
+"name": "BlockSquare",
+"nick": "Powerhouse Benefit / During a production action, you may chain systems together (mouse over).",
+"desc": "\u2022 After moving Water Drops through a Conduit into one of your Powerhouses, if those Water Drops would flow into one of your Dams you may immediately use those Water Drops to produce again. /  / \u2022 E.g, a chain may look like Dam \u2192 Conduit \u2192 Powerhouse \u2192 Dam \u2192 Conduit \u2192 Powerhouse \u2192 Dam ... \u2192 Powerhouse. /  / \u2022 The starting Dam may be a neutral Dam, but all Dams and Powerhouses inbetween must be your own. /  / \u2022 You may use other players' Conduits as normal. /  / \u2022 If another player owns a Dam in the top half of a basin, that Dam blocks your chain (even if it is full and the Water Drops would flow over). /  / \u2022 You may not add or remove Water Drops mid-chain. Any Water Drops in your own inbetween Dams should be ignored. /  / \u2022 The carrying capacity of the inbetween Dams does not matter. /  / \u2022 The final Energy produced is the sum of the Conduits moved through times the number of Water Drops.",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "fc69bc",
+"name": "BlockSquare",
+"nick": "This income costs Credits to receive (you may choose not to take this income).",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "0f64d9",
+"name": "BlockSquare",
+"nick": "This income costs Credits to receive (you may choose not to take this income).",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "13addb",
+"name": "BlockSquare",
+"nick": "This income costs Credits to receive (you may choose not to take this income).",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "c1acbb",
+"name": "BlockSquare",
+"nick": "Building a structure from this column requires you to spend additional Machinery. /  / \u2022 This extra Machinery is lost, do not place it on your wheel. /  / \u2022 Effects that reduce or modify costs do not apply.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "3835be",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "5972dc",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_MAP_BASE",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "450b83",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "a0768d",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_MAP_5P",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "8b0ece",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_MAP_DUEL",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "089819",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_MAP_NILE",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "007d9a",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_MAP_COLORADO",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "033ca9",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_MAP_FAN",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "322864",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "510e4e",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_ADVANCED",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "aecd95",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_EXPANSION",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "2d52c8",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_EXOS",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "ebe30c",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_5P_CONTRACTS",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "cb45fb",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_NEW_COMPANIES",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "e0cf84",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_DUEL_BOARD",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "c97969",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_GEOLOGICAL",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "d6c922",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_5P_ACTIONS",
+"tags": [
+"UI"
+]
+},
+{
+"path": "",
+"guid": "e63800",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "USE_FAN_PRIVATES",
+"tags": [
+"UI"
+]
+},
+{
+"path": "Executive Officer Bits",
+"guid": "f0277a",
+"name": "Custom_Model",
+"nick": "Architect",
+"desc": "",
+"gm": "Tommaso",
+"tags": [
+"Engineer"
+]
+},
+{
+"path": "Executive Officer Bits",
+"guid": "4718dc",
+"name": "Custom_Model",
+"nick": "Excaminer",
+"desc": "",
+"gm": "Elon",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "Executive Officer Bits",
+"guid": "4386b7",
+"name": "Custom_Model",
+"nick": "Excaminer",
+"desc": "",
+"gm": "Elon",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "Executive Officer Bits",
+"guid": "1ba992",
+"name": "Custom_Model",
+"nick": "Excaminer",
+"desc": "",
+"gm": "Elon",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "Executive Officer Bits",
+"guid": "70d3ad",
+"name": "Custom_Model",
+"nick": "Excaminer",
+"desc": "",
+"gm": "Elon",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "Executive Officer Bits",
+"guid": "673fcc",
+"name": "Custom_Model",
+"nick": "Excaminer",
+"desc": "",
+"gm": "Elon",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "Executive Officer Bits",
+"guid": "c9177f",
+"name": "Custom_Model",
+"nick": "Excaminer",
+"desc": "",
+"gm": "Elon",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "Executive Officer Bits",
+"guid": "b9fde5",
+"name": "Custom_Model",
+"nick": "Excaminer",
+"desc": "",
+"gm": "Elon",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "Executive Officer Bits",
+"guid": "9d2a5a",
+"name": "Custom_Model",
+"nick": "Excaminer",
+"desc": "",
+"gm": "Elon",
+"tags": [
+"Rotate"
+]
+},
+{
+"path": "Executive Officer Bits",
+"guid": "b2fbf1",
+"name": "Custom_Model",
+"nick": "Copy a Technology tile already on your wheel (including bonus effects, if any).",
+"desc": "",
+"gm": "Anton",
+"tags": [
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "Executive Officer Bits",
+"guid": "18ae30",
+"name": "Custom_Model",
+"nick": "When you perform an External Works action, place the spent Machineries and this tile on your Construction Wheel instead, then rotate your wheel.",
+"desc": "",
+"gm": "Leslie",
+"tags": [
+"Rotate",
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "826019",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "4e185d",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "b5b4f7",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Tech Tile"
+]
+},
+{
+"path": "",
+"guid": "3c5f6b",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"ExternalWork"
+]
+},
+{
+"path": "",
+"guid": "81ed78",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "62d740",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "9aa08c",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "3f24f0",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "2f62bd",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "3daa3e",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "1",
+"tags": null
+},
+{
+"path": "",
+"guid": "7d3832",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"CompanyBoard"
+]
+},
+{
+"path": "",
+"guid": "d3aa31",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"CompanyBoard"
+]
+},
+{
+"path": "",
+"guid": "49fe4b",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"CompanyBoard"
+]
+},
+{
+"path": "",
+"guid": "c213f9",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"CompanyBoard"
+]
+},
+{
+"path": "",
+"guid": "2d7849",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"CompanyBoard"
+]
+},
+{
+"path": "",
+"guid": "9fdfbb",
+"name": "BlockSquare",
+"nick": "",
+"desc": "",
+"gm": "1",
+"tags": null
+},
+{
+"path": "",
+"guid": "b61e67",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Map"
+]
+},
+{
+"path": "",
+"guid": "4e129d",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"FanMap",
+"Map"
+]
+},
+{
+"path": "",
+"guid": "84f73d",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"FanMap",
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "c201de",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"FanMap",
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "533865",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"FanMap"
+]
+},
+{
+"path": "",
+"guid": "43bb71",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelMap",
+"Map"
+]
+},
+{
+"path": "Award Tiles",
+"guid": "3e155e",
+"name": "Custom_Model",
+"nick": "Award / Place 2 Water Drops which flow immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward"
+]
+},
+{
+"path": "Award Tiles",
+"guid": "4c9273",
+"name": "Custom_Model",
+"nick": "Award / Rotate your Construction Wheel 2 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward"
+]
+},
+{
+"path": "Award Tiles",
+"guid": "4b0897",
+"name": "Custom_Model",
+"nick": "Award / Gain 1 Excavator and score 3 VP.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward"
+]
+},
+{
+"path": "Award Tiles",
+"guid": "04e495",
+"name": "Custom_Model",
+"nick": "Award / Move your Energy marker forward 4 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward"
+]
+},
+{
+"path": "Award Tiles",
+"guid": "61ccd3",
+"name": "Custom_Model",
+"nick": "Award / Gain 5 Credits.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward"
+]
+},
+{
+"path": "Award Tiles",
+"guid": "d6bcaf",
+"name": "Custom_Model",
+"nick": "Award / Gain 3 Credits and rotate your Construction Wheel 1 segment.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward"
+]
+},
+{
+"path": "Award Tiles",
+"guid": "001640",
+"name": "Custom_Model",
+"nick": "Award / Gain 1 Concrete Mixer and move your Energy marker forward 2 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward"
+]
+},
+{
+"path": "Award Tiles",
+"guid": "307d15",
+"name": "Custom_Model",
+"nick": "Award / Gain 1 Excavator and 1 Concrete Mixer.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward"
+]
+},
+{
+"path": "Condition Tiles",
+"guid": "af4625",
+"name": "Custom_Model",
+"nick": "Condition / The total amount of Machinery spent on External Works this round.",
+"desc": "",
+"gm": "asdf",
+"tags": [
+"DuelCondition"
+]
+},
+{
+"path": "Condition Tiles",
+"guid": "191b32",
+"name": "Custom_Model",
+"nick": "Condition / Every Water Drop present in your Dams.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelCondition"
+]
+},
+{
+"path": "Condition Tiles",
+"guid": "19bff2",
+"name": "Custom_Model",
+"nick": "Condition / Every 4 steps on the Energy Track.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelCondition"
+]
+},
+{
+"path": "Condition Tiles",
+"guid": "7bd137",
+"name": "Custom_Model",
+"nick": "Condition / Every pair of 1 Excavator and 1 Concrete Mixer not on your Construction Wheel.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelCondition"
+]
+},
+{
+"path": "Condition Tiles",
+"guid": "d9dc90",
+"name": "Custom_Model",
+"nick": "Condition / The total \"value\" of Contracts you completed this round. /  / Starting and Green Contracts are worth '1', etc.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelCondition"
+]
+},
+{
+"path": "Condition Tiles",
+"guid": "a084fe",
+"name": "Custom_Model",
+"nick": "Condition / Every set of 3 Credits.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelCondition"
+]
+},
+{
+"path": "",
+"guid": "2656a2",
+"name": "Custom_PDF",
+"nick": "NOTE: / This is an older version of the rulebook. You may NOT build on a space containing a setup tile. /  / The rest of the rules are correct.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "Duel Headstream Tiles",
+"guid": "9a1e0f",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 2 0 0",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Duel Headstream Tiles",
+"guid": "2cb349",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 0 1 2",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Duel Headstream Tiles",
+"guid": "c486f4",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "1 0 1 0",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Duel Headstream Tiles",
+"guid": "c65c9d",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "1 0 1 1",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Duel Headstream Tiles",
+"guid": "b07c54",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "1 0 2 0",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Duel Headstream Tiles",
+"guid": "b309ba",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 2 1 1",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Duel Headstream Tiles",
+"guid": "dff782",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 0 1 2",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "Duel Headstream Tiles",
+"guid": "afe209",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 1 0 2",
+"tags": [
+"Headstream Tile"
+]
+},
+{
+"path": "",
+"guid": "4c1a97",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelBoard"
+]
+},
+{
+"path": "",
+"guid": "8d557c",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelBoard",
+"DuelMarker"
+]
+},
+{
+"path": "",
+"guid": "13ebec",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelBoard",
+"DuelMarker"
+]
+},
+{
+"path": "",
+"guid": "0f504c",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelBoard",
+"DuelMarker"
+]
+},
+{
+"path": "",
+"guid": "f5a098",
+"name": "Custom_Model",
+"nick": "Award / Score 7 VP.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward",
+"DuelBoard"
+]
+},
+{
+"path": "",
+"guid": "904e89",
+"name": "Custom_Model",
+"nick": "Award / Score 7 VP.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward",
+"DuelBoard"
+]
+},
+{
+"path": "",
+"guid": "ec4aef",
+"name": "Custom_Model",
+"nick": "Award / Score 7 VP.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward",
+"DuelBoard"
+]
+},
+{
+"path": "",
+"guid": "55ee1b",
+"name": "Custom_Model",
+"nick": "Award / Score 7 VP.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward",
+"DuelBoard"
+]
+},
+{
+"path": "",
+"guid": "530721",
+"name": "Custom_Model",
+"nick": "Award / Score 7 VP.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward",
+"DuelBoard"
+]
+},
+{
+"path": "",
+"guid": "8cc8ee",
+"name": "Custom_Model",
+"nick": "Award / Score 7 VP.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelAward",
+"DuelBoard"
+]
+},
+{
+"path": "",
+"guid": "a4e992",
+"name": "ScriptingTrigger",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "2343e0",
+"name": "Custom_Model",
+"nick": "You may not build on this space.",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit",
+"DuelMap"
+]
+},
+{
+"path": "",
+"guid": "c40eb7",
+"name": "Custom_Model",
+"nick": "You may not build on this space.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelMap",
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "78368c",
+"name": "Custom_Model",
+"nick": "You may not build on this space.",
+"desc": "",
+"gm": "",
+"tags": [
+"Base",
+"DuelMap"
+]
+},
+{
+"path": "",
+"guid": "69e80f",
+"name": "Custom_Model",
+"nick": "You may not build on this space.",
+"desc": "",
+"gm": "",
+"tags": [
+"Base",
+"DuelMap"
+]
+},
+{
+"path": "",
+"guid": "52bc0d",
+"name": "Custom_Model",
+"nick": "You may not build on this space.",
+"desc": "",
+"gm": "",
+"tags": [
+"DuelMap",
+"Powerhouse"
+]
+},
+{
+"path": "",
+"guid": "a00d44",
+"name": "Custom_Model",
+"nick": "You may not build on this space.",
+"desc": "",
+"gm": "",
+"tags": [
+"Conduit",
+"DuelMap"
+]
+},
+{
+"path": "",
+"guid": "20d323",
+"name": "Custom_PDF",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Nile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "c072f4",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 1 0 3",
+"tags": [
+"Headstream Tile",
+"Nile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "63cfa3",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 1 3 1",
+"tags": [
+"Headstream Tile",
+"Nile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "88e894",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "1 0 3 2",
+"tags": [
+"Headstream Tile",
+"Nile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "20ce87",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 2 3 0",
+"tags": [
+"Headstream Tile",
+"Nile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "01ff59",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "1 1 2 1",
+"tags": [
+"Headstream Tile",
+"Nile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "a7bcc7",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 0 1 4",
+"tags": [
+"Headstream Tile",
+"Nile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "de91b3",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "0 0 2 2",
+"tags": [
+"Headstream Tile",
+"Nile"
+]
+},
+{
+"path": "Headstream Tiles",
+"guid": "01580f",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "2 0 3 0",
+"tags": [
+"Headstream Tile",
+"Nile"
+]
+},
+{
+"path": "Irrigation Scoring TIles",
+"guid": "761cc8",
+"name": "Custom_Model",
+"nick": "Irrigation Scoring / (mouse over)",
+"desc": "\u2022 Each player counts the Irrigation points (blue number) printed on their Irrigation tiles. /  / \u2022 The player with the most Irrigation points scores 3 VP plus the total amount of VP visible in the Irrigation areas. /  /      \u25cb After scoring, the winner keeps this tile and flips it. It provides a penalty to their Irrigation points for future scorings. /  /      \u25cb If there is a tie for most, all tied players score the VP for 2nd place and this tile is discarded. /  / \u2022 The player (or players) with the second-most Irrigation points score half of the amount of VP visible in the Irrigation areas, rounded down. /  / \u2022 The player (or players) with the fewest Irrigation points lose 2 VP.",
+"gm": "",
+"tags": null
+},
+{
+"path": "Irrigation Scoring TIles",
+"guid": "1d62ea",
+"name": "Custom_Model",
+"nick": "Irrigation Scoring / (mouse over)",
+"desc": "\u2022 Each player counts the Irrigation points (blue number) printed on their Irrigation tiles. /  / \u2022 The player with the most Irrigation points scores 3 VP plus the total amount of VP visible in the Irrigation areas. /  /      \u25cb After scoring, the winner keeps this tile and flips it. It provides a penalty to their Irrigation points for future scorings. /  /      \u25cb If there is a tie for most, all tied players score the VP for 2nd place and this tile is discarded. /  / \u2022 The player (or players) with the second-most Irrigation points score half of the amount of VP visible in the Irrigation areas, rounded down. /  / \u2022 The player (or players) with the fewest Irrigation points lose 2 VP.",
+"gm": "",
+"tags": null
+},
+{
+"path": "Irrigation Scoring TIles",
+"guid": "2d7e89",
+"name": "Custom_Model",
+"nick": "Irrigation Scoring / (mouse over)",
+"desc": "\u2022 Each player counts the Irrigation points (blue number) printed on their Irrigation tiles. /  / \u2022 The player with the most Irrigation points scores 3 VP plus the total amount of VP visible in the Irrigation areas. /  /      \u25cb After scoring, the winner keeps this tile and flips it. It provides a penalty to their Irrigation points for future scorings. /  /      \u25cb If there is a tie for most, all tied players score the VP for 2nd place and this tile is discarded. /  / \u2022 The player (or players) with the second-most Irrigation points score half of the amount of VP visible in the Irrigation areas, rounded down. /  / \u2022 The player (or players) with the fewest Irrigation points lose 2 VP.",
+"gm": "",
+"tags": null
+},
+{
+"path": "Irrigation Scoring TIles",
+"guid": "7190ae",
+"name": "Custom_Model",
+"nick": "Irrigation Scoring / (mouse over)",
+"desc": "\u2022 Each player counts the Irrigation points (blue number) printed on their Irrigation tiles. /  / \u2022 The player with the most Irrigation points scores 3 VP plus the total amount of VP visible in the Irrigation areas. /  /      \u25cb After scoring, the winner keeps this tile and flips it. It provides a penalty to their Irrigation points for future scorings. /  /      \u25cb If there is a tie for most, all tied players score the VP for 2nd place and this tile is discarded. /  / \u2022 The player (or players) with the second-most Irrigation points score half of the amount of VP visible in the Irrigation areas, rounded down. /  / \u2022 The player (or players) with the fewest Irrigation points lose 2 VP.",
+"gm": "",
+"tags": null
+},
+{
+"path": "Irrigation Scoring TIles",
+"guid": "d3df2c",
+"name": "Custom_Model",
+"nick": "Irrigation Scoring / (mouse over)",
+"desc": "\u2022 Each player counts the Irrigation points (blue number) printed on their Irrigation tiles. /  / \u2022 The player with the most Irrigation points scores 3 VP plus the total amount of VP visible in the Irrigation areas. /  /      \u25cb After scoring, the winner keeps this tile and flips it. It provides a penalty to their Irrigation points for future scorings. /  /      \u25cb If there is a tie for most, all tied players score the VP for 2nd place and this tile is discarded. /  / \u2022 The player (or players) with the second-most Irrigation points score half of the amount of VP visible in the Irrigation areas, rounded down. /  / \u2022 The player (or players) with the fewest Irrigation points lose 2 VP.",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "104426",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Map",
+"Nile"
+]
+},
+{
+"path": "Plains Irrigation Tiles",
+"guid": "bc3c3d",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Fulfill one of your Contracts that requires 4 Energy or less.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Plains Irrigation Tiles",
+"guid": "cfa6cb",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Rotate your Construction Wheel 1 segment.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Plains Irrigation Tiles",
+"guid": "a4b253",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Place 2 Water Drops that flow immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Plains Irrigation Tiles",
+"guid": "ec230e",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Gain 3 Credits.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Plains Irrigation Tiles",
+"guid": "786959",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Perform a Construction action in the Plains without placing Engineers.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Plains Irrigation Tiles",
+"guid": "4f9d02",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Produce Energy.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Plains Irrigation Tiles",
+"guid": "4245d4",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Move your Energy marker forward 3 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Plains Irrigation Tiles",
+"guid": "e62e82",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Gain 2 Excavators.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Mountains Irrigation Tile",
+"guid": "bb2f7f",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Gain 2 Concrete Mixers.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Mountains Irrigation Tile",
+"guid": "ede653",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Rotate your Construction Wheel 2 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Mountains Irrigation Tile",
+"guid": "77e366",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Gain 5 Credits.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Mountains Irrigation Tile",
+"guid": "f569df",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Perform a Construction action in the Mountains, Hills, or Plains without placing Engineers.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Mountains Irrigation Tile",
+"guid": "d591ab",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Place 3 Water Drops that flow immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Mountains Irrigation Tile",
+"guid": "127f05",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Produce Energy with a +2 bonus.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Mountains Irrigation Tile",
+"guid": "0322ce",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Fulfill one of your Contracts that requires 8 Energy or less.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Mountains Irrigation Tile",
+"guid": "99f4de",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Move your Energy marker forward 5 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Hills Irrigation Tiles",
+"guid": "f9966f",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Gain 1 Excavator and 1 Concrete Mixer.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Hills Irrigation Tiles",
+"guid": "719314",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Produce Energy with a +1 bonus.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Hills Irrigation Tiles",
+"guid": "6aa710",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Fulfill one of your Contracts that requires 6 Energy or less.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Hills Irrigation Tiles",
+"guid": "d189eb",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Move your Energy marker forward 4 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Hills Irrigation Tiles",
+"guid": "1c55f9",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Perform a Construction action in the Hills or Plains without placing Engineers.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Hills Irrigation Tiles",
+"guid": "db4d46",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Gain 4 Credits.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Hills Irrigation Tiles",
+"guid": "5a6868",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Rotate your Construction Wheel 2 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Hills Irrigation Tiles",
+"guid": "430486",
+"name": "Custom_Model",
+"nick": "Free Action: Flip this tile (one tile per turn) / Place 2 Water Drops that flow immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"Irrigation Tile"
+]
+},
+{
+"path": "Settlement Tiles A",
+"guid": "8ecf7d",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Repeat the effects of 1 Bridge you have built.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles A",
+"guid": "9b3238",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Gain 5 Credits.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles A",
+"guid": "2d4354",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Rotate your Construction Wheel 2 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles A",
+"guid": "dad68b",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Take back 1 Machinery from each segment of your Construction Wheel.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles A",
+"guid": "f27ffa",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Fulfill one of your green Contracts.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles A",
+"guid": "30fe5d",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Gain 2 Excavators.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles A",
+"guid": "cfe8bb",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Move your Energy marker forward 5 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles A",
+"guid": "5c59e4",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Place 2 Water Drops that flow immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "",
+"guid": "af0012",
+"name": "Custom_PDF",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Colorado"
+]
+},
+{
+"path": "Bridge Tiles",
+"guid": "3e1d1d",
+"name": "Custom_Model",
+"nick": "When Built / Place 2 Water Drops that flow immediately.",
+"desc": "",
+"gm": "",
+"tags": [
+"Bridge",
+"Elevation"
+]
+},
+{
+"path": "Bridge Tiles",
+"guid": "4f9d02",
+"name": "Custom_Model",
+"nick": "When Built / Produce Energy.",
+"desc": "",
+"gm": "",
+"tags": [
+"Bridge",
+"Elevation"
+]
+},
+{
+"path": "Bridge Tiles",
+"guid": "d52dc5",
+"name": "Custom_Model",
+"nick": "When Built / Place 3 Water Drops.",
+"desc": "",
+"gm": "",
+"tags": [
+"Bridge",
+"Elevation"
+]
+},
+{
+"path": "Bridge Tiles",
+"guid": "1b1faf",
+"name": "Custom_Model",
+"nick": "When Built / Gain 2 Excavators.",
+"desc": "",
+"gm": "",
+"tags": [
+"Bridge",
+"Elevation"
+]
+},
+{
+"path": "Bridge Tiles",
+"guid": "037366",
+"name": "Custom_Model",
+"nick": "When Built / Rotate your Construction Wheel 2 segments.",
+"desc": "",
+"gm": "",
+"tags": [
+"Bridge",
+"Elevation"
+]
+},
+{
+"path": "Bridge Tiles",
+"guid": "254a35",
+"name": "Custom_Model",
+"nick": "When Built / Move your Energy marker forward 5 spaces (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"Bridge",
+"Elevation"
+]
+},
+{
+"path": "Bridge Tiles",
+"guid": "b1fbb8",
+"name": "Custom_Model",
+"nick": "When Built / Take 2 Contracts from the display.",
+"desc": "",
+"gm": "",
+"tags": [
+"Bridge",
+"Elevation"
+]
+},
+{
+"path": "Bridge Tiles",
+"guid": "8d6fe3",
+"name": "Custom_Model",
+"nick": "When Built / Gain 1 Concrete Mixer and 2 Credits.",
+"desc": "",
+"gm": "",
+"tags": [
+"Bridge",
+"Elevation"
+]
+},
+{
+"path": "Bridge Tiles",
+"guid": "e48560",
+"name": "Custom_Model",
+"nick": "When Built / Gain 5 Credits.",
+"desc": "",
+"gm": "",
+"tags": [
+"Bridge",
+"Elevation"
+]
+},
+{
+"path": "Bridge Tiles",
+"guid": "6fa100",
+"name": "Custom_Model",
+"nick": "When Built / Score 3 VP.",
+"desc": "",
+"gm": "",
+"tags": [
+"Bridge",
+"Elevation"
+]
+},
+{
+"path": "Settlement Tiles B",
+"guid": "22b06d",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Produce 3 Energy for each Powerhouse you have built. /  / You may use this Energy to fulfill a Contract.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles B",
+"guid": "2e5495",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Score 1 VP for each of your fulfilled Contracts.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles B",
+"guid": "93e763",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Place 1 Water Drop in each of your Dams that can hold one.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles B",
+"guid": "d6ba30",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Gain 2 Credits for each Water Drop currently held in your Dams.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles B",
+"guid": "a0f79d",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Fulfill one of your yellow Contracts.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles B",
+"guid": "7189a5",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Gain 2 Machineries in any combination.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles B",
+"guid": "70b619",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Add up the values of the Conduits you have built. Move your Energy marker that many spaces forward (you may not use this Energy to fulfill a Contract).",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles B",
+"guid": "e9ad39",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Perform a Construction action.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles C",
+"guid": "d1293c",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Produce Energy with a +3 bonus.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles C",
+"guid": "213ff4",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Fulfill one of your red Contracts.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles C",
+"guid": "67b6d4",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Score 3 VP for each Bridge you have built.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles C",
+"guid": "354976",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Score 1 VP for every 2 Machineries you have (not counting Machineries on your Construction Wheel).",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles C",
+"guid": "4d0e29",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Score 1 VP for every 2 Credits you currently have (don't spend any).",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles C",
+"guid": "ecd788",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Gain 3 Machineries in any combination.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles C",
+"guid": "232eac",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Place a Conduit of value 4 or less for free.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "Settlement Tiles C",
+"guid": "757cac",
+"name": "Custom_Model",
+"nick": "Settlement Tile / Score 2/4/6/8/10 VP if you've reached space 6/12/18/24/30 on the Energy track.",
+"desc": "",
+"gm": "",
+"tags": [
+"Settlement"
+]
+},
+{
+"path": "",
+"guid": "70c561",
+"name": "Custom_Tile",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Colorado",
+"Map"
+]
+},
+{
+"path": "",
+"guid": "d3df2c",
+"name": "Custom_Model",
+"nick": "Settlement Tile Costs / (mouse over)",
+"desc": "To use a Settlement tile, check each Basin starting from the corresponding Construction Site until you reach the tile. /  / \u2022 If no one has a Bridge in that Basin, spend 3 Credits. /  / \u2022 If you have a Bridge in that Basin, spend nothing. /  / \u2022 If an opponent has a Bridge in that Basin, pay that player 1/2/3/4 Credits if this is the 1st/2nd/3rd/4th Basin crossed. That player also scores 1 VP.",
+"gm": "",
+"tags": [
+"Colorado"
+]
+},
+{
+"path": "",
+"guid": "35db95",
+"name": "Custom_PDF",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "Geological Factor Tiles",
+"guid": "b46332",
+"name": "Custom_Model",
+"nick": "\u2022 Bases built here cost 3 additional Credits. /  / Benefit / Every time a Water Drop is caught by your Dam in this basin, gain 1 Credit.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "Geological Factor Tiles",
+"guid": "1ff34d",
+"name": "Custom_Model",
+"nick": "\u2022 Bases built here cost 2 additional Excavators. /  / Benefit / Immediately and during each income phase, place a Water Drop in this Dam if it can hold it.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "Geological Factor Tiles",
+"guid": "71f7c9",
+"name": "Custom_Model",
+"nick": "\u2022 Conduits built here require placing 2 additional Engineers. /  / Benefit / Score 1 VP for each Water Drop that flows through your Conduits in this basin.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "Geological Factor Tiles",
+"guid": "75613b",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Blank",
+"tags": null
+},
+{
+"path": "Geological Factor Tiles",
+"guid": "54d26d",
+"name": "Custom_Model",
+"nick": "\u2022 Conduits built here also require an equal amount of Concrete Mixers (mouse over). /  / Benefit / Conduits in this basin have +1 value (except for the cost).",
+"desc": "\u2022 Effects that modify the cost of Conduits or effects that place Conduits for free can be used here, but in this case you must treat the Conduit as if it has +1 value.",
+"gm": "",
+"tags": null
+},
+{
+"path": "Geological Factor Tiles",
+"guid": "91b184",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Blank",
+"tags": null
+},
+{
+"path": "Geological Factor Tiles",
+"guid": "d2b274",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Blank",
+"tags": null
+},
+{
+"path": "Geological Factor Tiles",
+"guid": "6e2971",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Blank",
+"tags": null
+},
+{
+"path": "Geological Factor Tiles",
+"guid": "db7cab",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "Blank",
+"tags": null
+},
+{
+"path": "Geological Factor Tiles",
+"guid": "33a5f6",
+"name": "Custom_Model",
+"nick": "\u2022 Elevations built here cost 1 additional Concrete Mixer. /  / Benefit / Immediately gain 3 Credits.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "Geological Factor Tiles",
+"guid": "430d97",
+"name": "Custom_Model",
+"nick": "\u2022 Elevations built here cost 3 additional Credits. /  / Benefit / Immediately place 1 or 2 Water Drops that flow immediately if this is your 1st or 2nd Elevation in this basin.",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "Geological Factor Tiles",
+"guid": "b1e6c0",
+"name": "Custom_Model",
+"nick": "Benefit / When you Produce Energy with a Powerhouse in this basin, you gain a +4 bonus but you cannot fulfill a Contract.",
+"desc": "",
+"gm": "Mountain",
+"tags": null
+},
+{
+"path": "Geological Factor Tiles",
+"guid": "cad8fa",
+"name": "Custom_Model",
+"nick": "\u2022 Powerhouses in this basin cost 2 additional Excavators. /  / Benefit / When you Produce Energy with a Powerhouse in this basin, you gain a +2 bonus.",
+"desc": "",
+"gm": "Mountain",
+"tags": null
+},
+{
+"path": "",
+"guid": "1bb166",
+"name": "Custom_Model_Bag",
+"nick": "Trash",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "7e98c3",
+"name": "Custom_Model_Bag",
+"nick": "Trash",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "",
+"guid": "4a1ebb",
+"name": "Custom_Model_Bag",
+"nick": "Trash",
+"desc": "",
+"gm": "",
+"tags": null
+},
+{
+"path": "Water Drops",
+"guid": "44526d",
+"name": "Custom_Model",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Water"
+]
+},
+{
+"path": "",
+"guid": "c139f1",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "909f77",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "3b42fc",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "ee4488",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "c3ec53",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "a3e105",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker3",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "ae5078",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker4",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "0680fe",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker4",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "b22ff8",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker4",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "f2de6e",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker4",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "b4d0a7",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker4",
+"Engineer"
+]
+},
+{
+"path": "",
+"guid": "03cdcb",
+"name": "Custom_Token",
+"nick": "",
+"desc": "",
+"gm": "",
+"tags": [
+"Blocker4",
+"Engineer"
+]
+}
+]

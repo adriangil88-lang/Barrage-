@@ -1,0 +1,146 @@
+[
+{
+"id": "27bbfd",
+"tier": "I",
+"type": "E",
+"typeUncertain": false,
+"text": "Rotate your Construction Wheel one segment per Elevation you have built, including the one built by this tile. /  / This is in addition to the normal rotation when building something.",
+"set": "base"
+},
+{
+"id": "dfee5b",
+"tier": "I",
+"type": "P",
+"typeUncertain": false,
+"text": "You may use this tile without placing Engineers on a construction action space of your Company board.",
+"set": "base"
+},
+{
+"id": "5f585f",
+"tier": "I",
+"type": "B",
+"typeUncertain": false,
+"text": "Place a Water Drop in all of your empty Dams.",
+"set": "base"
+},
+{
+"id": "2eb9ec",
+"tier": "I",
+"type": "",
+"typeUncertain": true,
+"text": "You do not need to pay the 3 Credit penalty for building in a red-bordered space.",
+"set": "base"
+},
+{
+"id": "abea08",
+"tier": "I",
+"type": "C",
+"typeUncertain": false,
+"text": "Gain Credits equal to double the production value of the Conduit you just built.",
+"set": "base"
+},
+{
+"id": "742997",
+"tier": "I",
+"type": "B",
+"typeUncertain": true,
+"text": "Immediately use the effect of the Private Building you just built, without having to place any Engineers.",
+"set": "exp"
+},
+{
+"id": "59fb2d",
+"tier": "II",
+"type": "B",
+"typeUncertain": false,
+"text": "Produce a number of Energy Units equal to the number of Bases you have built, including the one built by this tile. /  / You may use this energy to fulfill a Contract.",
+"set": "base"
+},
+{
+"id": "f2c498",
+"tier": "II",
+"type": "E",
+"typeUncertain": false,
+"text": "Place Water Drops in the Dam where you built this elevation in order to fill it to its maximum capacity.",
+"set": "base"
+},
+{
+"id": "2cc355",
+"tier": "II",
+"type": "B",
+"typeUncertain": true,
+"text": "You may ignore the Cement Mixer or Excavator cost (but not both) of the Private Building you just built.",
+"set": "exp"
+},
+{
+"id": "cacb87",
+"tier": "II",
+"type": "C",
+"typeUncertain": false,
+"text": "If this Conduit would cost more than 5 Excavators you only need to spend 5 Excavators.",
+"set": "base"
+},
+{
+"id": "67b4ee",
+"tier": "II",
+"type": "",
+"typeUncertain": true,
+"text": "For this build, you may use Excavators instead of Concrete Mixers and vice-versa, in any combination.",
+"set": "base"
+},
+{
+"id": "d96674",
+"tier": "II",
+"type": "P",
+"typeUncertain": false,
+"text": "Immediately perform a production action with a bonus of +2 (you do not need to use the Powerhouse just built).",
+"set": "base"
+},
+{
+"id": "554898",
+"tier": "III",
+"type": "",
+"typeUncertain": true,
+"text": "Score 3 VP for each Advanced Technology tile you own (in your supply and on your wheel).",
+"set": "base"
+},
+{
+"id": "ab9588",
+"tier": "III",
+"type": "E",
+"typeUncertain": false,
+"text": "Score 3 VP for each of your level 2 or level 3 Dams (Dams that have at least one Elevation).",
+"set": "base"
+},
+{
+"id": "febab3",
+"tier": "III",
+"type": "C",
+"typeUncertain": false,
+"text": "Produce a number of Energy Units equal to double the production value of the Conduit you just built. /  / You may use this energy to fill a Contract.",
+"set": "base"
+},
+{
+"id": "091955",
+"tier": "III",
+"type": "B",
+"typeUncertain": true,
+"text": "Immediately score the VP awarded by the Private Building you have just built.",
+"set": "exp"
+},
+{
+"id": "967a21",
+"tier": "III",
+"type": "P",
+"typeUncertain": false,
+"text": "Score 3 VP for each Powerhouse you have built, including the one built by this tile.",
+"set": "base"
+},
+{
+"id": "bf97fa",
+"tier": "III",
+"type": "B",
+"typeUncertain": false,
+"text": "You may use this tile without placing Engineers on a construction action space of your Company board. /  / This build also costs no Machineries.",
+"set": "base"
+}
+]

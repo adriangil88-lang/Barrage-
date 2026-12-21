@@ -1,0 +1,342 @@
+# Auditoría frase a frase (oráculo) — Barrage
+
+Script: `audit/oracle.js` (independiente: transcribe las reglas del reglamento y recalcula lo esperado). Mutaciones: `audit/mutate.sh` (12/12 detectadas).
+Uso: `node audit/oracle.js N nivel semilla`. Resultado final: 72+ partidas IA vs IA en 12 configuraciones, 0 violaciones.
+
+## Reglas verificadas
+SETUP1 preparación (PV 10, ≥6 créditos y ≥6/4 maquinaria, 12 ingenieros, energía 0, rueda de 6, contratos nacionales = jugadores−1, neutrales por altura) ·
+SCR1 PV 1º/2º de ronda · CRD1 track de créditos y −3 PV en casilla 0 · BON1/2 bonus de ronda incl. expansiones (≥6, −4 por sección, nunca negativo) ·
+ORD1/END1 orden de turno y energía a 0 · FIN1-4 objetivos (base + Nilo + Colorado), 1 PV/5 recursos, PV por agua, desempate por energía (tie_test.js) ·
+WAT1 flujo de agua (simulación independiente, todos los mapas) · HSD1 gotas de cabecera por ronda (+2 en HS2 de Nilo) · INC1 ingresos por 2ª/4ª/5ª pieza (7 PV) ·
+IRR1 puntuación de riego (Nilo) · PRD1 fórmula de energía (Fiesler, bonus de acción y de central, losetas geo) y PRD2 pago/PV de conducto ajeno ·
+BLD costes de Base/Elevación/Conducto/Central, tasa roja, 4º espacio, Adler/McDowell/Jordan, Japón (elevación 2/3/4 excavadoras + geo), Brasil (extras perdidos), tabla GEO (8 losetas), ingenieros (ENG1) y conservación de maquinaria (MCH1) ·
+INC1 tabla de ingresos de las 7 compañías verificada contra las imágenes de los tableros · CTR1 cumplimiento de contratos (opciones, nacionales, Francia −3, Luciani, Franz, límite de 3/4 contratos) · MGT3 tablero de gestión (ingenieros, tasas rojas, mínimo de jugadores, ocupación, bonus de producción, cantidad de agua/contratos/maquinaria) · ABL1 Italia +3, Alemania segunda producción, USA energía por flujo natural ·
+MGT1/2 Banco y Patentes (5 créditos + 2 ing.) · CTR-DATA texto de los 71 contratos vs efectos del motor.
+
+## Errores reales corregidos
+1. Desempate final usaba `energyLast` en vez de la energía de la última ronda.
+2. Brasil: las maquinarias extra de las piezas 3ª/4ª/5ª nunca se perdían (se quitaban de un segmento ya vacío); ahora vuelven a la reserva antes de girar la rueda.
+3. Geological Factor: la loseta de conducto "eq" cobraba el valor impreso; ahora valor+1 excavadoras y valor+1 hormigoneras (McDowell: solo hormigoneras). Interpretación del texto por la filosofía de diseño.
+4. Preparación: con 5 jugadores se ponían 3 contratos nacionales en vez de jugadores−1 = 4.
+(Anteriores, por audit.js: construcción gratuita con tecnología 742997, popups de agua/puntuación.)
+
+5. Brasil (Far Companies): el motor NO tenía ingresos de Brasil (datos vacíos) ni el orden de construcción libre. Ahora: tabla de ingresos leída de la imagen del tablero, elección de columna al construir (coste adicional según columna, también en construcciones gratuitas), ingresos con coste opcional en créditos (popup pagar/no pagar; primero los gratuitos).
+
+## Falsos positivos descartados
+Elevación directa en espacio rojo (Japón/Adler) paga 3; Sekibo copiando Krylov; ingresos tras la acción; PV de edificios privados (Lee/Duel); Octavius (producción con bonus tras elegir); Japón con loseta geo de elevación (+1 hormigonera).
+
+## Mutaciones
+17/17 detectadas (mutate.sh; el desempate con tie_test.js).
+
+## Pendiente de verificar por el oráculo
+Efectos de técnicas avanzadas, habilidades de Países Bajos/Japón/Brasil (negociación), costes en créditos de Taller K3 y Tienda S1-S3 (ilegibles en la imagen; tomados del mod), Leeghwater (obras externas/edificios), acciones de Nilo/Colorado (puentes, asentamientos), Duel, 5p, oficiales de expansión/promo, efectos geo (gota/c3/p2/p4), nivel difícil (solo 1-2 partidas por lentitud).
+
+## Obras externas Leeghwater (verificadas contra imagen ext_sheet.png y reglamento p.4)
+- 15 losetas: costes (excavadora marrón / mezcladora gris) y recompensas coinciden con EXT en exp_lee.js.
+- Dos recompensas de energía (6 con rayo = producir 6 → prodE, cuenta para contratos; 6 con flecha = avanzar marcador → e): el reglamento no las explica; se resuelve por analogía con Wind Farm (producir) y con los contratos (flecha = avance sin producir).
+- Pendiente: Nilo, Colorado, Duel, 5p, oficiales promo, efectos geo, oráculo Países Bajos.
+
+## Nilo (verificado contra reglamento r5 y página de tiles nuevos)
+- Riego, losetas (efectos 2/1+1/2 maq., créditos 3/4/5, gotas 2/2/3, rueda 1/2/2, contratos ≤4/6/8, producción +0/+1/+2, construcción por área, energía 3/4/5), puntuación de riego (ejemplos del libro reproducidos), contratos, bonus, objetivo, Estación de Bombeo: OK.
+- BUG 6 corregido: obra externa nile-e3 da 3 PV (laurel de la loseta) además de los PV visibles; el motor solo daba los visibles.
+- Pendiente: puntos de riego por loseta (PTS) y adyacencia de áreas de riego sólo por código/imagen anterior.
+
+## Colorado (verificado contra reglamento r6)
+- Puentes (coste 1+2/previo, 1 ing no exclusivo, solo presa propia sin puente, 1 por cuenca, sin elevar), asentamientos (pago por cuenca 3/0/n con +1 PV al dueño del puente), 10 efectos de puente, 8 efectos A/B/C, contratos, bonus, objetivo, obras externas: OK.
+- BUG 7 corregido: reserva de losetas B y C tenía el efecto 0 duplicado y faltaba el 7 (A: 8 distintos; B y C también 8 distintos según libro).
+- Sin verificar contra imagen: costes del Heliport y de las 3 obras externas Colorado; ingenieros por espacio de asentamiento.
+
+## Duel (reglamento r4) y Factor Geológico (ocr7)
+- Duel: 8 premios I, condiciones, orden de comprobación, avance por diferencia, empate, fin de pista, puntuación final (ejemplos del libro): OK.
+- DESVIACIÓN DOCUMENTADA: el PDF local dice que las losetas de preparación "aumentan el coste" (equivalente a casilla roja, +3 créditos); el motor las trata como casillas BLOQUEADAS (el icono de la loseta es una cruz roja y así lo implementa el mod). Si se prefiere el PDF, cambiar `blocked` por coste 3 en exp_duel.js.
+- BUG 8 corregido: las construcciones gratuitas por efecto (contratos, obras externas, asentamientos) ignoraban los costes de la loseta geológica; ahora (RULES.freeGeo) se pagan créditos, maquinaria (a la ficha abierta sin girar) e ingenieros, y se filtran ubicaciones no pagables; el nivel +1 de conductos cuenta para "valor ≤N".
+- BUG 9 corregido: obra externa Colorado "Base + Puente" cobraba maquinaria y loseta tecnológica; ahora es construcción gratuita (solo créditos rojos).
+- BUG 10 corregido: asentamiento C "conducto gratis" exigía presa propia en la cuenca (el reglamento base no lo exige).
+- BUG 11 corregido: construcción gratuita de elevación permitía presas con Puente (solo la obra externa Colorado lo permite).
+
+## Apéndice Far Companies (aclaraciones tipo FAQ) vs motor
+- (CORREGIDO en el oráculo 12) Antes se dio por «BUG 12» que la elevación sin base de Japón sobre casilla roja no paga 3 créditos: era una mala lectura. El texto de Japón dice que colocar en casillas rojas cuesta 3 créditos y solo la ficha avanzada 2eb9ec (Wild lvl 1) lo exime. Ahora Japón paga 3 (Adler no: su texto solo fija el coste de Base).
+- OK: Base/Elevations lvl1-2 no cuentan elevaciones sin base; geológicas (coste de base no se paga en elevación sin base; coste/efecto de elevación sí); Brasil (extra obligatorio también por efectos, Jordan no puede evitarlo, Audia puede pagarlo); Adler, Del Monte, Octavius.
+- Oficiales promo (Amir, Franz, Gennaro, Wu Fang, Audia): implementados según texto del mod (no hay reglamento impreso); sin comprobar contra otra fuente.
+
+## Mutaciones nuevas (mutate.sh) y pruebas dirigidas
+- M18 (rojo Japón) → detectada (BLD-elev); M20 (ingreso USA) → INC1; M21 (coste K3) → MGT3.
+- M19 (Francia −3), M22 (Países Bajos presa usada), M23 (coste geo gratuito): el oráculo no las alcanza por azar (habilidades de 3ª central, raras); se cubren con pruebas dirigidas: directed_test.js (Francia, geo gratuita) y nl_test.js (Países Bajos). Ambas detectan las mutaciones.
+- Oráculo: nuevo bloque ABL-NL (Países Bajos: tarea nether solo con 3ª central y Leeghwater; presa excluida).
+- Falso positivo del oráculo corregido: la ficha abierta de la rueda puede ya contener maquinaria de costes geológicos pagados en construcciones gratuitas; el oráculo ahora mide solo el incremento.
+- Nivel difícil: 2 partidas (offset 5000) → 0 violaciones.
+
+## Fuentes web (2026-12-14)
+- Duel, losetas de preparación: la regla impresa definitiva (BGG filepage 264591, comentario) y RulesPal confirman que BLOQUEAN la casilla; el PDF descargable («aumenta el coste») estaba desfasado. El motor ya bloquea → desviación resuelta, sin cambios.
+- 5 jugadores: solo 3 contratos nacionales (RulesPal / reglamento 5.º jugador). BUG 13 corregido (core.js: antes np-1 = 4). Oráculo SETUP1 actualizado.
+- Oficiales promo (RulesPal): Wu Fang sin bonos, con Sekibo 1 ingeniero al banco sin créditos; Octavius con ficha alemana solo en la 1.ª producción; Audia con Sekibo cuenta como excamixers solo ese turno; Gennaro con Sekibo = 2 ingenieros al banco sin créditos. Pendiente de contrastar con exp_promo.js.
+- Sin fuente pública hallada: costes K3/S1–S3, Heliport, obras externas de Colorado, acciones del tablero de Acciones Extra del 5.º jugador (el reglamento web solo da "4 acciones arriba / producción abajo").
+- BUG 14 (Sekibo + Wu Fang / Gennaro): al copiar, la acción sustituye al hueco del banco: Wu Fang cuesta 1 ingeniero en total (el de Sekibo), Gennaro 2 en total, sin créditos. Corregido en core.js/exp_promo.js.
+- Franz (solo el exceso del contrato), Amir (decidir gota a gota), Octavius y Audia: coinciden con las fuentes web; sin cambios.
+
+## ORÁCULO 2 (independiente) — audit/oracle2.js, mutaciones en audit/mutate2.sh (2026-12-15)
+Método distinto al oráculo 1 (que envuelve acciones y recalcula por tarea): aquí se envuelven las FASES (agua, cabeceras, puntuación, fin de ronda, final) y se recalcula con
+(a) modelo de agua por CONTEO por cuenca (entra n, caben c, pasan n−c; conservación de gotas; cabeceras vacías; capacidad = 1 + elevaciones, Del Monte nivel 3 = 4),
+(b) puntuación de ronda desde el texto (6/2 PV, empate 1º reparte 8 redondeando arriba, empate 2º 1 PV, créditos por casilla, −3 PV en casilla 0, bonus del texto de la loseta con −4 PV por sección de retraso, contando piezas del MAPA),
+(c) orden de turno (menos energía primero; empate invierte el orden previo), reinicio de energía,
+(d) puntuación final (objetivo 15/10/5 con reparto en empate, 1 PV/5 recursos de suministro, 1 PV por gota en presas propias, ganador y desempate por energía), objetivos recalculados desde el mapa,
+(e) cabeceras al empezar acciones = loseta de la ronda (ronda 5: 0).
+- BUG 15 (REAL): creditsFor tomaba el MAYOR VALOR entre los umbrales alcanzados (la casilla 0 da 3) en vez del MAYOR UMBRAL → energía 1, 2 y 3 daban 3 créditos en vez de 1, 2 y 2. Corregido en core.js. (Detectado por SC-CR: 1425 violaciones antes del arreglo; 0 después.)
+- Resultado tras corregir: 15 partidas medium (base/Lee/Far/geo, 2-4 j) → 0 violaciones; cobertura: WAT1 ≈27 000 cuencas, SC-VP ≈9 000, SC-CR ≈10 000, ORD1 ≈2 900, FIN-VP ≈1 000.
+- Mutaciones detectadas: M1 (bug 15), M2 (lag bonus), M3 (empate de orden), M4 (recursos/4), M5 (capacidad+1). M7 (cabeceras en ronda 5) es mutante equivalente (la tabla no tiene 5.ª columna). M6 (empate 1º redondea abajo) lo cubre tie_test.js.
+- Límites: el oráculo 2 no cubre Nilo/Colorado/Duel/promo en puntuación de ronda y final (el final bajo Lee se salta por los PV de edificios privados); la tabla de créditos del track viene de la lectura de imagen (DATA.energy) y no se pudo leer de nuevo.
+- Oráculo 1 compartía el mismo error de interpretación de la tabla de créditos (mayor valor en vez de mayor umbral) y por eso no lo detectó; corregido en oracle.js (CRD1). Lección: dos oráculos escritos por la misma mano pueden compartir un fallo; el segundo lo cazó porque se escribió desde el texto «casilla que tu marcador ha alcanzado o superado» sin reutilizar la lectura anterior.
+- Caso límite documentado (no es fallo): Sekibo copiando a Del Monte puede dejar 4 gotas en una presa de nivel 3; al terminar el turno la capacidad vuelve a 3 y las gotas permanecen. audit.js lo exime.
+
+## Tablero de acciones extra (5J) — cambio por indicación del usuario (2026-12-15)
+Fuentes web (RulesPal 5.º jugador; BGG hilo 2551142; boardgamecafe): espacios superiores = «elige UNA de las cuatro acciones ilustradas»; espacios inferiores = producción; la IA Automa usa el lado izquierdo «más barato» tras una acción de Taller/Tienda/Agua/Contratos. El usuario pide que sea IGUAL que el resto del tablero.
+- BUG 16: el motor aplicaba las cuatro acciones a la vez (X5 combinado, con compra de 3 créditos deducida de la imagen). Ahora: una sola a elegir (popup x5pick), con los efectos de las plazas izquierdas del tablero principal: girar 1 gratis (K1), 1 excavadora por 2 (S1), 1 hormigonera por 4 (S2), 1 gota inmediata (W1), 1 contrato gratis (C1). Plaza inferior = producción bonus 0 (como T0).
+- Pendiente: el texto impreso exacto de las cifras no es público; se tomaron los equivalentes del tablero principal. audit.js (30 partidas, 32 usos de x5pick) sin violaciones.
+
+## Oráculo 3 (audit/oracle3.js) — legalidad y completitud del CONJUNTO DE OPCIONES
+Método distinto de los oráculos 1 (coste/efecto de la opción elegida) y 2 (recálculo de fases): inspecciona `S.pending` ANTES de cada decisión y comprueba que lo que el motor ofrece es exactamente lo legal según el reglamento.
+- Producción (`prodsel`/`prodn`): presa propia o neutral con ≥1 gota, conducto de cualquier color que conecte presa→central, central propia, n ≤ gotas y ≤ créditos si el conducto es ajeno; completitud de ternas legales.
+- Construcción (`bloc`): base (espacio libre, 1 por cuenca), elevación (presa propia, máx. 2, sin puente/jonly), conducto (espacio libre), central (libre, 1 por cuenca); completitud con jugador «rico» (coste del conducto = 2×valor).
+- Gestión (`turn`): fila libre, ingenieros, créditos (tasa + coste), nº de jugadores; completitud de filas simples (se excluyen irrigación y puentes/sets de Colorado: tienen precondiciones propias).
+- **BUG 17 (real)**: `prodCandidates` ofrecía producir con presas de OTROS jugadores (59 casos en 9 partidas). Reglamento: «presa de tu color o neutral». Corregido en core.js (también en la primera presa de los sistemas conectados de Japón).
+- Mutaciones (`mutate3.sh`): M1 presa ajena, M2 base doble en cuenca, M3 elevación máx. 3, M4 conducto ocupado → las 4 detectadas.
+- Resultado final: 81 partidas (3 lotes × 27, 9 configuraciones) → 0 violaciones. Falsos positivos del oráculo resueltos: riego/puentes/sets, coste del conducto, jonly de Japón.
+
+## Pasada frase a frase nº 4 (lectura directa del reglamento OCR contra core.js)
+Secciones leídas y contrastadas, sin discrepancias nuevas: costes de Base/Elevación/Central/Conducto (2×valor), recursos y rueda, espacios izquierda/derecha del tablero de gestión (ambos ocupables por el mismo jugador), Banco no exclusivo, producción (presa propia/neutral, conducto ajeno 1 crédito + 1 PV por gota, energía < 1 prohibida, sin acumular contratos, un contrato por acción), contratos nacionales, flujo de agua, oficina de contratos (máx. 3, reposición al final del turno), patentes (5 créditos según la imagen de la p.19; el OCR leía 6 por error; reposición al final de ronda), puntuación de ronda, créditos por pista, tabla de bonus (la lista del apéndice 5 muestra «2 PV/central» por error de OCR; el ejemplo del propio reglamento dice 5 PV por central y el motor usa 5), fin de ronda (orden: menos energía primero, empate = invertir orden previo), puntuación final (15/10/5, 1 PV/5 recursos sin contar la rueda, 1 PV/gota en presas propias, desempate por energía de la última ronda) y los 7 objetivos base.
+Pendiente de fuente: a qué cuenca pertenece un conducto para los objetivos por cuenca/área (el motor usa la cuenca de origen).
+
+## Oráculo 4 (audit/oracle4.js) — invariantes físicos y de flujo
+Método distinto de 1 (costes/efectos), 2 (fases) y 3 (conjunto de opciones): leyes de conservación y de secuencia, comprobadas en cada punto de decisión.
+- Rueda: 6 segmentos; segmento abierto vacío entre acciones; modelo independiente del giro (cada ficha avanza n segmentos y sale al pasar el 6º).
+- Conservación: la maquinaria (excavadoras/hormigoneras) y las losetas de tecnología nunca se pierden; nada negativo.
+- Piezas: nº en el mapa == construido (bases+elevaciones sumadas por Adler/Japón; conductos; centrales); no se supera el límite del tablero.
+- Turnos: juega el siguiente del orden con ingenieros; sin ingenieros no se decide; nadie actúa tras pasar. Excepciones documentadas: acciones gratuitas de oficial (Sekibo, Alberti, «turno extra» del Arquitecto de Lee).
+- Resultado: 81 partidas (3 lotes × 27, 9 configuraciones) → 0 violaciones; no ha encontrado fallos nuevos del motor. Falsos positivos resueltos: Adler construye base con la acción de elevación, obra externa de Lee consume maquinaria (regla), turnos extra de oficiales.
+- Mutaciones (mutate4.sh): hormigoneras no devueltas, 5 segmentos, loseta perdida, construir sin girar → las 4 detectadas.
+
+## Oráculo 5 (audit/oracle5.js) — integridad, determinismo, guardado/carga y efectos colaterales
+- S1: el estado es JSON puro (sin NaN/undefined/Set/Map/funciones) y todos los contadores son enteros; ida y vuelta JSON idéntica.
+- S2 (guardar/cargar): clonar el estado en mitad de la partida y continuar con las mismas decisiones da EXACTAMENTE el mismo estado final.
+- S3 (determinismo): misma semilla + mismas decisiones = partida idéntica (sin Math.random ni estado oculto).
+- F1 (marco): en la fase de acciones, una decisión no cambia maquinaria/ingenieros/rueda/contratos/piezas de otro jugador; créditos/PV/energía de terceros solo en producción/contratos/efectos (conducto ajeno, flujo USA).
+- F2: los PV no bajan en fase de acciones (juego base). F4: lo construido nunca desaparece ni cambia de dueño.
+- Resultado: 63 partidas en niveles fácil/medio/difícil → 0 violaciones; sin fallos nuevos. Falso positivo resuelto: las rentas de la fase de ingresos se encadenan tras una decisión (no se comprueba el marco fuera de la fase de acciones).
+- Mutaciones (mutate5.sh): rotar da maquinaria a otro, Math.random, Set en el estado, PV fraccionarios, estado global oculto → detectadas (la mutación «presa cambia de dueño» es equivalente tras el BUG 17: ya no es alcanzable).
+
+## Pasada en nivel DIFÍCIL (IA 3, mayor variedad de partidas)
+Oráculos 1, 2, 3, 4 y 5 ejecutados con la IA en nivel difícil (offsets 2000 y 2500; oráculo 3: 4 partidas, 4: 4, 5: 2+4, 2: 2, 1: 3) → 0 violaciones en todos. Nota: los procesos en segundo plano se detienen al acabar la respuesta; las pasadas largas se lanzan en primer plano (≤10 min) con pocas partidas.
+
+## Ronda "Hazlo todo" (técnicas adicionales)
+- **Oráculo 6 `modcheck.py`**: compara `data.js` con `save.json`/`mod.lua` del mod. Halló 2 fallos reales ya corregidos: (a) datos de las fichas de cabecera (headstream) base de91b3 y afe209 con valores cruzados por GUID duplicados en el mod (Nile/Duel); (b) preparación Geológica: 5 fichas en blanco (2 solo en Duel), el motor usaba 2. Resultado actual: 0 fallos.
+- **`examples_test.js`**: ejemplos numéricos del reglamento como tests (puntuación de ronda, empate a 3 por el 1.º con redondeo hacia arriba, bonus de ronda 3, 18 recursos = 3 PV, producción con conducto ajeno, desempate de orden, energía >30, créditos por casilla, contratos nacionales por nº de jugadores, presas neutrales). 30 ok / 0 fallos.
+- **`force.js`**: `FORCE="japan,brazil,octavius,..."` obliga al draft a elegir esas compañías/oficiales para ejercitar rutas raras. Escenarios probados con oráculos 1–5: 0 violaciones.
+- **Cobertura (c8)**: 92 % de líneas en total (core 92,4 %). Sin cubrir en partidas normales: cadena de producción de Japón, producción de Octavius, Brasil `bz*`, opciones de Amir, construcciones de Gennaro (se ejercitan con FORCE).
+- **Mutaciones `mutate_all.py`**: 20 mutaciones de reglas clave. Dos supervivientes revelaron huecos que se cerraron: el Banco no se comprobaba por exceso (oráculo 1 ahora exacto dentro de la fase de acciones) y faltaban tests de empate triple, contratos nacionales, agua de presas neutrales y créditos en la casilla 30. M14 es equivalente (solo presas/centrales llevan `red`). Resultado: 19 detectadas + 1 equivalente.
+- Ajustes de oráculo 2: HS1/HS2 omitido con USA/Japón/Brasil; Japón exento del bonus base/elevación.
+- **Sin verificar con fuente pública**: costes K3/S1–S3, coste/efecto Heliport, costes de obras externas de Colorado, puntos de irrigación del Nile por ficha, texto exacto del tablero extra de 5 jugadores, y a qué cuenca pertenece un conducto en los objetivos por cuenca/área (el motor usa la de origen).
+- **Pendiente humano**: partida de prueba real (no la puede hacer Claude).
+
+## Cobertura al 100 % de líneas
+- Nuevo fuzzer `audit/cover.js` (todas las combinaciones de mapa/expansión/jugadores, empresas y oficiales forzados al azar, decisiones aleatorias + IA), `audit/ai_test.js` (autojuego, aprendizaje, nivel difícil), `audit/defensive_test.js` (ramas defensivas) y el escenario dirigido de la cadena de Japón en `examples_test.js` (31 ok).
+- Resultado: 100 % de líneas del motor, la IA y todas las expansiones (excluido `data.js`); ramas ≈ 93 % (funciones 98 %). Solo queda una condición desconocida de Duel marcada con `c8 ignore`; el muestreo de la IA se reescribió sin ramas inalcanzables.
+- **Fallo real hallado por el fuzzer**: en partidas de 5 jugadores sin Far Companies solo había 4 compañías y el draft se bloqueaba (decisión con 0 opciones). El mod incluye siempre Netherlands; ahora entra con Leeghwater o con 5 jugadores, y su poder (3.ª central) ya no depende de la bandera Lee.
+- Código muerto eliminado: `techAdvId`, `rowSpaces` y ramas de cadena imposibles en la producción de Japón.
+- Oráculos 1–5, modcheck y mutaciones siguen limpios tras los cambios.
+
+## Ronda "todo lo que depende de mí" (16-dic)
+Nuevas técnicas, todas sin fallos sobre el motor actual:
+- **`enum_test.js` — referencia independiente + enumeración exhaustiva**: flujo de agua en 3 687 936 configuraciones de presas (dueños, niveles, agua, cuenca inicial), energía de producción (1 260 + Fiesler), créditos por casilla de la pista (46). 0 fallos.
+- **`cost_enum.js`**: costes de construcción (base, elevación, central, conducto) contra una referencia del reglamento en 979 200 combinaciones de zona, valor de conducto, casilla roja, oficial (Adler, McDowell, Jordan), compañía (Brasil con huecos, Japón), técnica avanzada (67b4ee, bf97fa, cacb87, 2eb9ec) y recursos disponibles. 0 fallos.
+- **`objective_enum.js`**: los 6 objetivos finales del texto del apéndice en 30 000 tableros aleatorios + reparto 15/10/5 con empates en 20 000 casos. 0 fallos.
+- **`props_test.js`**: Gennaro (un espacio extra por ronda, 2 ingenieros) y Brasil (huecos 0–4) en partidas forzadas.
+- **`props_general.js`**: propiedades tras cada decisión (enteros, sin recursos negativos, agua ≤ capacidad, límites de piezas, 5 rondas exactas, nunca una decisión sin opciones) con **reducción del caso** al prefijo mínimo de decisiones reproducible.
+- **`mutate_auto.py`**: mutaciones automáticas (operadores y constantes) con clasificación diferencial: DET (detectada), HUECO (cambia partidas pero ningún oráculo lo vio) o EQUIV? (sin efecto observable). Hallazgos que cerraron huecos reales de los oráculos: Franz (retención de energía), Gennaro, Brasil (huecos y coste), técnica bf97fa, variantes de pago con 67b4ee, objetivo 13aa5e, Fiesler, duración de 5 rondas, límites de piezas, 3 fichas de patentes, fichas avanzadas con/sin Lee, Krylov, bloqueo de la cadena de Japón. Tras reforzar la batería esos mutantes se detectan.
+- `examples_test.js` ahora tiene 44 comprobaciones; `run_all.sh` ejecuta toda la batería.
+- Cobertura final: 100 % de líneas, 93,3 % de ramas, 98 % de funciones.
+- **Límites que siguen**: una segunda implementación completa e independiente del juego no se hizo (las referencias cubren agua, producción, costes, objetivos, pista y reparto, pero no todo el flujo de turnos); las mutaciones EQUIV? restantes (p. ej. Sekibo copiando Gennaro con 1 ingeniero, Octavius+Fiesler) son escenarios casi inalcanzables; y sigue pendiente lo que no tiene fuente pública y la partida humana.
+
+## Ronda 16-dic (2): segunda implementación del flujo + mutantes equivalentes
+- `refgame.js`: segunda implementación independiente del flujo de turnos (jugador activo, pases, ocupación de filas, ingenieros, Banco, compras, rotación, patentes, orden de fin de ronda, reinicio de ronda, descartes, 5 rondas), en lockstep con el motor. 160 partidas base y con expansiones: 0 discrepancias. Detecta mutantes (ingenieros 12→11, desempate de orden, Banco). Construir/producir/agua/contratos se comparan por coste de fila y el resto lo cubren oráculos y enumeraciones; efectos de Sekibo/Alberti/Gennaro-build se resincronizan.
+- `directed2_test.js` (30 ok): Sekibo+Gennaro con 1 ingeniero, tasa de Sekibo, límite de Luciani, Luciani con sobrante 1, construcción gratis roja, Franz r×6, gotas de agua exactas.
+- Equivalentes resueltos eliminando código muerto: `damCap>0` (5f585f), Fiesler en Octavius (imposible coincidir), duplicado `fs0`, `round===1` de Franz, centinela -1 de `inform`.
+- Límite: la referencia no reimplementa construir/producir/contratos completos (están en cost_enum, enum_test, objective_enum y oráculos 1-5).
+
+## Auditoría 16-dic (3): oráculos 6 y 7 (nuevos, independientes)
+- **Oráculo 6 (`oracle6.js`) — Construir.** Recalcula desde el reglamento, antes y después de cada construcción: construcciones legales ofrecidas (tecnología, tipo, límite 5/5/5/4, ingenieros 1/2/3/3, tasa de 3 créditos del 4.º espacio, coste en maquinaria y tasa roja), localizaciones legales, y el resultado (ingenieros, créditos, maquinaria a la rueda, giro y devolución, tecnología, pieza, contador e ingreso del tablero de compañía: PV, créditos, energía, excavadoras, hormigoneras, giros). 150+40 partidas, ≈1.000 construcciones y 7.700 comprobaciones de oferta: 0 violaciones; detecta 6/6 mutantes reales (ingenieros, coste de central, coste de elevación, columna de ingreso, tasa roja de central, devolución de tecnología).
+- **Oráculo 7 (`oracle7.js`) — Producir, agua y contratos.** Candidatas presa→conducto→central, gotas y energía (gotas×valor + fila + bono de centrales; Fiesler), agua de TODAS las presas tras producir (la gota sigue por el río), pago y PV al dueño de un conducto ajeno, contratos ofrecidos (necesidad ≤ energía; nacionales) y efecto del contrato. 150 partidas: ≈460 producciones, 0 violaciones; detecta 6/6 mutantes (bono de centrales, Fiesler, PV al dueño, capacidad de presa, límite de gotas por créditos, necesidad del contrato).
+- Alcance/limitaciones: oráculo 6 sin Brasil/Japón/Jordan/McDowell/Krylov/Sekibo/Gennaro y, en Adler, sin la elevación-como-base; oráculo 7 sin Octavius/Franz/Luciani y centrales ≥3 (poderes de 3.ª central en examples_test); las acciones que cierran la ronda se omiten (puntuación posterior). Sin expansiones.
+- Falsos positivos del propio oráculo corregidos: lectura del mapa del 5.º jugador (río distinto), comparación tras cambio de ronda, contador de centrales tras construir.
+- Fallos reales del motor hallados: ninguno.
+
+## Auditoría 16-dic (4): regla de ingresos del tablero de compañía incluida en el oráculo 6
+- El supuesto "el ingreso se cobra según las piezas construidas" SÍ está en el reglamento (p. 12 y p. 21: la 2.ª pieza activa el 1.er ingreso, la 4.ª el 2.º, la 5.ª el 3.º, igual para todas las compañías = 7 PV; "se recibe de inmediato y otra vez en la fase de Ingresos"; la central no da ingreso). El oráculo 6 ahora lo comprueba de forma independiente en tres niveles:
+  1. **Datos**: en USA, Italia, Alemania, Francia y Países Bajos solo existen ingresos en las casillas 2.ª/4.ª/5.ª de Base/Elevación/Conducto, el 3.er ingreso es exactamente 7 PV y la central no tiene ingreso (30 comprobaciones).
+  2. **Al construir**: el ingreso inmediato se calcula por la regla (n-ésima pieza), no por el índice del motor; además avisa si el motor da ingreso en otra pieza.
+  3. **Fase de Ingresos**: en cada ronda se compara, por tipo de efecto, lo que el motor encola con lo que dicta la regla según las piezas construidas (≈430 comprobaciones sin violaciones).
+- Detecta 3/3 mutantes (ingreso desplazado una casilla, fase de ingresos con una pieza de menos o de más).
+- Excepción documentada: Japón (ingresos en las 5 casillas de Elevación) y Brasil son tableros de Far Companies y no figuran en el reglamento base; se verificaron contra la imagen del mod (modcheck.py), no contra el reglamento.
+
+## Auditoría 16-dic (5): oráculo 8 — componentes impresos y textos, sin interpretación
+Fuente primaria para cada comprobación (nada se toma del motor):
+- **Tablero de gestión** (imagen mgmt0/1.png): 16 filas (ingenieros izq./dcha., tasa roja, coste, resultado, nº mín. de jugadores) + Banco ilimitado. 0 discrepancias.
+- **Mapa** (imagen + consejo del reglamento «las presas más altas reciben agua primero»): 12 cuencas, espacios de presa/central, bordes rojos, orden y río. 0 discrepancias.
+- **Ingresos de compañía**: casillas 1/3/4 (Japón elevaciones y Brasil: las cinco, según Far Companies). 0 discrepancias.
+- **71 contratos**: intérprete independiente del texto inglés → efectos; comparado con los datos Y ejecutado en el motor (PV, créditos, energía, maquinaria, giros, gotas inmediatas/cabecera, construcciones gratis con sus restricciones, tasa roja). Contratos de Nile/Colorado contra su texto. 0 discrepancias tras la corrección.
+- **Filas de Nile (irrigación) y Colorado (puente)** contra los reglamentos de las expansiones.
+**Fallo real corregido (2):** el reglamento dice que el jugador «obtiene inmediatamente la recompensa»; el motor dejaba omitir (a) la colocación de gotas de contratos/ingresos y (b) la construcción gratis. Ahora son obligatorias cuando hay opción legal (solo W2/W1 admiten «una sola gota»). El oráculo lo detecta (mutantes: 5/5 detectados).
+**Sin fuente impresa accesible (no verificable, sin suponer):** filas X5 y T0b del tablero extra de 5 jugadores; reparto 1/2 ingenieros por cada uno de los 10 asentamientos productivos de Colorado (solo en la imagen del mapa, que no está en los PDF).
+
+## Auditoría 16-dic (6): oráculo 9 — puntuación y tablas impresas
+Verifica, con partidas completas (mapas base, 5 jug., Nile y Colorado, con Leeghwater) y 2.160 escenarios sintéticos (casilla 0–35 × ronda 1–5 × 4 losetas de bonus × empates):
+- **Pista de energía** (imágenes en0/en1): créditos por casilla (0:3 y −3 PV, 1:1, 2:2, 4:3, 7:4, 11:5, 16:6, 22:7, 29:8), secciones I–V desde 6/12/18/24/30. PV de 1.º (6) y 2.º (2), empates (suma repartida redondeando arriba; empate por el 2.º: 1 PV).
+- **Bonus de ronda**: sin recompensa por debajo de 6, completa, reducida (−4 por sección de retraso) y nunca negativa. Valor de las 10 losetas según su texto del mod.
+- **Fin de partida**: 8 objetivos + 2 de expansión (texto), reparto 15/10/5 con empates, recursos/5 sin contar la rueda, 1 PV por gota en presas propias, PV de edificios privados, desempate por energía de la última ronda.
+- **Tablas impresas**: los 12 edificios privados (VP, coste, ingenieros, tasa, coste de acción; Heliport leído del reglamento Colorado, Pump Station del de Nile) y las 20 obras externas comprobadas (15 base + 3 Nile + 2 Colorado), textos del mod y costes de las imágenes.
+Resultado: 0 discrepancias. Mutantes detectados: 12/12 (los no equivalentes). 
+**Sigue sin verificarse por falta de fuente legible:** coste de excavadoras de la obra externa nº 3 de Colorado (la cifra superior es ilegible en el PDF), filas X5/T0b del tablero del 5.º jugador, reparto 1/2 ingenieros de los asentamientos de Colorado.
+**Aclaración de fuente:** el reglamento no define a qué cuenca pertenece un conducto para los objetivos por cuencas; el motor usa la cuenca donde está impreso su origen (mapa), el texto del objetivo solo fija que las centrales pertenecen a la cuenca de debajo.
+Efectos de tecnologías avanzadas y oficiales: ya cubiertos por los oráculos 1 y 6 (costes y efectos).
+
+## Auditoría 16-dic (7): oráculo 10 (Leeghwater: edificios y obras externas)
+Independiente del motor; transcribe de las imágenes (priv_sheet.png, ext_sheet.png, p-5.png) los costes, ingenieros, tasas y efectos.
+- (A) Oferta de turno `pb`/`ew` en estados fabricados al azar. (B) Efectos de los 10 edificios y de las 15 obras externas. (B′) Costes impresos.
+- (C) Obligatoriedad: «cumplir un contrato» y «coger Tecnología Especial gratis» no son opcionales (corregido en `exp_lee.js`).
+- (D) Construcción de edificios: ubicaciones ofrecidas (una pieza por loseta, espacio TR marcado 3/3/3/4/4 jugadores, máx. 5 edificios), ingenieros 1/2/3/3, tasa del 4.º espacio, coste exc/mix, ficha D y maquinaria a la rueda, dueño del espacio, contadores.
+Fallos reales corregidos: (1) el espacio rojo de edificios (BL/BR) no cobraba +3 créditos en la oferta/pago (`redFee`, core.js); (2) cumplir contrato y coger tecnología gratis eran opcionales.
+Referencia (refgame): dos falsos positivos corregidos en el oráculo (resincronización tras turno extra con decisiones pendientes; crédito de la loseta geológica «catch1c» por agua ajena).
+Mutantes detectados: sin cobro rojo, ROWMIN (2 variantes), contador de edificios.
+Sin fuente legible (no se inventa): filas X5/T0b del tablero del 5.º jugador, ingenieros por Asentamiento Productivo de Colorado, dígito exc de la obra externa Colorado 3, conducto→cuenca en objetivos por cuenca.
+
+## Auditoría 16-dic (8): los 4 puntos «sin fuente legible» → verificados con fuentes primarias
+El mod de Steam trae las imágenes originales a resolución nativa (el PDF de Colorado solo a 100 ppi). Con ellas:
+1. **Tablero extra del 5.º jugador (X5, T0b)**: textura 1482×774 del objeto `ae3d91`. X5 = «elige 1 de 4» (Taller: girar 1; Tienda: **3 créditos → 1 maquinaria a elegir**; Agua: 1 gota que fluye ya; Contratos: tomar 1), 2 ing. izq. / 3 der. sin tasa. T0b = turbina sin bono, 2 izq. / 3 der. con borde rojo (+3).
+   **Fallo real corregido**: el motor cobraba 2 créditos por excavadora o 4 por hormigonera (valores de la tienda del tablero principal); el tablero extra dice 3 créditos por 1 maquinaria. Oráculo 8 (F) lo comprueba (opciones y pago).
+2. **Ingenieros de cada Asentamiento Productivo (Colorado)**: leídos del mapa nativo 2466×3499: Montañas A1 B1 C2 C1; Colinas A1 B2 C2; Llanuras A2 B2 C2. Coinciden con el motor; oráculo 8 los comprueba uno a uno.
+3. **Obra externa Colorado 3**: textura 1024×1024 de la ficha en el mod = **3 excavadoras / 3 hormigoneras** (7 PV + Elevación). Coincide con el motor; Colorado 1 (2/1) y 2 (1/2) también. Oráculo 9 ya no la marca «sin verificar». También confirmadas las Nile (2/0, 2/2, 2/3).
+4. **Conducto → cuenca en objetivos por cuenca**: el reglamento dice «un Conducto activo conecta todas las Presas de la cuenca **de origen** con todas las Centrales de la cuenca de destino» y el objetivo cuenta «cuencas donde has construido piezas de cualquier tipo»; el conducto cuenta en la cuenca de origen (así lo lee también la comunidad de BGG). Es lo que hace el motor.
+Falso positivo del oráculo 3 corregido (2.ª producción de Alemania excluye la central ya usada).
+
+## (9) Oráculo 11 — Colorado: Puentes, Asentamientos y «hasta N» frente a «N»
+Fuente: reglamento Colorado (pdf/r6), mapa nativo del mod (ingenieros por casilla), textos del mod. Nada se calcula con código del motor.
+- (A) Oferta de Puente y de los 10 Asentamientos (ingenieros, créditos totales por cuencas cruzadas, casilla exclusiva, presa propia sin Puente en la cuenca): 300 escenarios aleatorios, 0 violaciones.
+- (B) Las 10 fichas de Puente: deltas de créditos, energía, excavadoras, hormigoneras, PV, contratos privados, gotas (no fluyen / fluyen) y producción.
+- (C) Pago de Asentamiento: 3 a la reserva por cuenca sin Puente, 0 si es tuyo, n al dueño rival (+1 PV para él), ingenieros por casilla.
+- (D) Efecto de las 24 losetas de Asentamiento (A/B/C × 8).
+- (E) Obligatorio vs «hasta N».
+**Fallos reales del motor corregidos:**
+1. Puente 3 («hasta 3 gotas»), Puente 4 («hasta 2 gotas que fluyen») y Asentamiento A7 («hasta 2 gotas») no permitían colocar menos: ahora ofrecen «No colocar más» (opción `upto`).
+2. Asentamiento A5 («efecto de un Puente») y contrato «efecto de dos Puentes distintos» permitían no repetir: el reglamento no dice «hasta», ahora es obligatorio.
+Mutaciones detectadas: coste del Puente, 2X créditos de B4, 3 PV/Puente de C5, `upto` de A7, ingenieros de H2. 
+**Interpretaciones documentadas (no verificables con más fuente):** B2 «puedes colocar 1 gota en cada una de tus presas que pueda contenerla» se trata como automático (la cláusula limita la elegibilidad).
+
+
+## (10) Oráculo 12 — Geological, Far Companies (Japón/Brasil), Duel y Nile (irrigación)
+Fuentes: ocr7 (Geological), pdf/ocr3 + apéndice p.6 (Far Companies), r4 (Duel), r5 (Nile), imágenes nativas de las 8 losetas geológicas, las 24 de irrigación, los tableros Japón/Brasil/Duel y el mapa del Nilo. Nada se calcula con código del motor. `node audit/oracle12.js N` (≈1 min con N=100).
+- (G) 13 losetas geológicas (10 en mapas de 2-4: 8 con efecto + 2 vacías), coste y efecto de cada una al construir, +1 crédito por gota, producción con 71f7c9/54d26d/b1e6c0/cad8fa.
+- (J/BZ) Japón: elevación sin base, 2/3/4 excavadoras, nivel 1 y capacidad 1, 3 créditos en casilla roja salvo 2eb9ec, máx. 1 elevación sobre Base, ingresos de las 5 elevaciones, sistemas conectados (cadenas de 2 y 3, presas/centrales propias, bloqueo por presa rival), Japón+Geological (4 casos). Brasil: columnas, pérdida de maquinaria 3/4/5, ingresos, rotación, negociación.
+- (D) Duel: mapa, tablas de premios y condiciones, orden de comprobación (agua → comprobar → puntuar, pistas de arriba abajo con premios ya cobrados), puntuación final, valores de contratos.
+- (N) Nile: preparación (4 montones de 2 por zona, 5 losetas de puntuación con malus −1,−1,−2,−2), puntos de riego y efecto de las 24 losetas (comparadas con la imagen), fila de riego (ingeniero, casilla roja 3 créditos, presa propia no neutra con gota, quitar 1 gota, tomar loseta visible), activación (1 por turno antes o después, girada no se reutiliza, no se ofrece si no puede cumplirse), puntuación de irrigación (150 escenarios aleatorios: ganador, empates, segundo, mínimo −2, todos iguales, malus, +2 permanente), +2 gotas en la 2.ª cabecera (rondas 1-4), contratos, obras externas A/B/C, bonus, objetivo, Estación de bombeo.
+**Fallos reales del motor corregidos:**
+1. Loseta geológica de conducto 54d26d: el coste era valor+1; es el valor (el +1 es solo de producción, «except for the cost»).
+2. Loseta 430d97: ahora coloca gotas en cabeceras que fluyen de inmediato (1.ª elevación = 1, 2.ª = 2), no «flowhere».
+3. Preparación Geological: 13 losetas solo en el mapa de 4-5 jugadores; en los demás se retiran 3 vacías (quedan 10).
+4. Japón: máx. 1 elevación sobre una Base; elevación sin base también en la construcción gratuita; paga 3 en casilla roja (salvo 2eb9ec).
+5. Japón: sistemas conectados de 3 o más (cadenas) no estaban implementados.
+6. Estación de bombeo (Nile): permitía una tercera acción de riego; el edificio da como máximo dos (la segunda desde la misma presa).
+7. Geological 1ff34d: la gota era automática; el reglamento dice «can» (opcional): popup.
+8. Japón: una presa neutral encima de la presa japonesa no bloqueaba la cadena de sistemas conectados.
+Mutaciones detectadas: puntos de riego de una loseta, +2 gotas HS2, redondeo del 2.º puesto, −2 al último, estación de bombeo, contrato ≤8, gotas de la loseta de Montañas, coste rojo de Japón, coste de 54d26d y efecto de 430d97.
+**Las «interpretaciones» anteriores quedaron resueltas con fuente (ya sin interpretación):**
+- Duel, fichas de preparación: el PDF descargable dice «aumenta el coste», pero está sustituido por el reglamento impreso definitivo de la caja: «Each Setup tile forbids to build in that building space» (BGG, archivo 264591, comentarios de usuarios que recibieron la caja; rulespal.com/barrage-duel/rulebook lo recoge igual; la reseña de BGG «cannot be built on» también). Las fichas del mod muestran una X roja. El motor bloquea la casilla; oráculo D6.
+- Obra externa Nile C: la propia ilustración del reglamento (pdf/r5, p.4) y la loseta del mod muestran 3 PV (laurel) + el contador de losetas visibles; la frase «total current number of visible VPs» es un resumen. Motor y oráculo (N9): 3 + PV visibles.
+- Geological 430d97: el reglamento (ocr7 p.2) imprime el icono (gota con número y flecha ↓) y dice «(i.e., ① for the first Elevation, ② for the second)»; es el icono de «colocar gotas que fluyen de inmediato» del reglamento base. Motor y oráculo G1: 1.ª elevación 1 gota, 2.ª 2 gotas.
+- Geological 1ff34d: el reglamento dice «you can place a Water Drop» → es OPCIONAL (antes el motor la ponía solo). Ahora sale un popup al construir y al empezar cada ronda («Colocar / No colocar»). Oráculo G4 (fallo real corregido nº 7).
+- Japón, presa neutral en el espacio superior: el reglamento dice que la presa interpuesta impide la conexión porque el agua se detiene tras la primera presa (reglamento base: «If a Water Drop reaches a Dam… it will stop behind it»); una presa neutral es una Dam igual. Ahora bloquea la cadena (fallo real corregido nº 8). Oráculo J4 modo «neutral».
+**Único dato sin segunda fuente:** las cifras de ingresos de los tableros de Japón y Brasil. El reglamento solo incluye una miniatura de ~100 px y no hay otra fuente pública; se verificaron una a una contra la imagen del mod (1694×1065) y el oráculo J0 las compara con esa lectura.
+
+## (11) Oráculo 13 — invariantes, determinismo, serialización y cierre de todas las opciones
+Independiente de los otros 12: no recalcula reglas concretas, sino leyes de conservación y de reglamento sobre partidas con **elecciones aleatorias** (no IA; 3 de cada 4 partidas) y partidas IA fácil/media, en 15 configuraciones (mapas base/Nile/Colorado/Duel/5 jugadores × Leeghwater/Far/Geological/promo) y 2-5 jugadores. `node audit/oracle13.js N [semilla]`.
+- Invariantes cada 5 pasos y al final: enteros no negativos (créditos, maquinaria, ingenieros ≤12, PV), piezas construidas = piezas del mapa (bases+elevaciones, conductos, centrales; Japón/Adler cuentan elevación sin base), límites 5/5/5/4, no dos presas propias en una cuenca, elevaciones ≤2, dueños válidos, agua 0..capacidad, cabeceras ≥0, orden de turno = permutación, ronda 0-5, energía en la pista.
+- Cierre de opciones: en 1 de cada 23 estados, **cada** opción ofrecida se ejecuta sobre una copia, sin excepción, dejando un estado válido y con opciones (no hay callejones sin salida).
+- Serialización: una copia JSON y el original evolucionan idénticos tras la misma elección.
+- Determinismo: repetir las elecciones desde la misma semilla da el mismo estado final.
+- Textos: ninguna opción sin texto o con undefined/NaN/[object.
+- Terminación: todas las partidas acaban (≤25 000 pasos).
+Resultado: 200 partidas (≈18 000 opciones ejecutadas, ≈470 000 textos revisados) y 60 más en la batería: 0 violaciones tras la corrección.
+**Fallo real corregido:** las opciones de construcción de edificios privados (Leeghwater) mostraban «Construir undefined con básica D» (faltaba el nombre del tipo `bld`); más de mil casos en las partidas de prueba.
+Mutaciones detectadas: nombre de `bld`, contador de conductos construidos.
+
+## (12) Oráculo 14 — estructura y monotonía
+- T1 un jugador pasado nunca recibe turno; DUP menús sin opciones duplicadas (8.878 menús); M ronda monótona, energía no retrocede dentro de la ronda, piezas construidas y contratos no disminuyen, el pase no se deshace, motores ajenos intactos; R nadie pasado al empezar la ronda; W pesos aprendidos finitos; TERM todas las partidas terminan.
+- ORD2 (Nile): activar una loseta de irrigación antes o después de la acción principal da el mismo estado (≈230 comprobaciones, k0/k1/k7).
+- Resultado: 0 violaciones en 60 partidas; mutación de la loseta Llanuras detectada. Sin fallos de motor nuevos.
+- Sin verificar: cifras de ingreso de los tableros Japón/Brasil (solo existe la imagen del mod).
+
+## (13) Oráculo 15 — tableros de Japón y Brasil (antes «sin verificar»)
+- Fuente única: las imágenes del mod (1694×1065, comprobadas por tamaño y GUID). El reglamento solo trae una miniatura, por lo que no hay segunda fuente escrita; la transcripción casilla a casilla (3 filas × 5 columnas × 2 compañías) está dentro del oráculo, independiente del motor.
+- INC1/INC2/INC3: datos del motor == transcripción, incluidas las casillas vacías (Japón base 3 ingresos, elevación 5, conducto 3; Brasil 5/5/5; 5.ª casilla de Japón = 7 PV).
+- INC4: cobro real en la fase de ingresos de cada casilla simple (créditos, PV, energía, excavadoras, hormigoneras), Japón acumulando las anteriores y Brasil solo la columna elegida.
+- INC6: los hexágonos rojos de Brasil salen como popup con su coste (1/2/2); pagar cuesta, no pagar no cuesta.
+- BZX: coste adicional por columna de Brasil (0,0,+1 exc,+1 hormigonera,+1 y +1); se exporta `brazilExtra`.
+- Mutaciones detectadas 5/5 (créditos Brasil, coste del hex rojo, PV Japón, energía Japón, columna 4 de Brasil). 0 violaciones sin mutar.
+- Límite que persiste: la imagen es fan-made («Made by Ender V0.1»); si el mod fuese erróneo, el oráculo lo reproduciría. No hay fuente oficial legible.
+
+## (14) Pasada frase a frase nº 5 — lectura íntegra del reglamento base (ocr1, 64.000 caracteres) + oráculo 16
+Método: leído de principio a fin (componentes, objetivo, conceptos, preparación, 5 fases, acciones de construcción y de gestión, flujo de agua, puntuación, fin de ronda, fin de partida, apéndices 1–6). Cada frase se contrastó con el motor y con el oráculo que ya la cubría (1–15); las frases sin comprobación explícita previa pasaron a `oracle16.js`.
+**Hallazgo:** la frase «Pay 6 Credits» de la Oficina de patentes es un error de OCR; la imagen de la p.19 dice «Pay 5 Credits». El motor (5 créditos, 2 ingenieros) ya era correcto; se corrige la nota de la pasada nº 4, que repetía el 6. No hay cambios de motor.
+**Nuevas comprobaciones (36 partidas/configuraciones cada una, 2–4 jugadores):**
+- Banco: créditos = ingenieros, cualquier cantidad, no exclusivo (BANK1/BANK2). Espacios de gestión: se ocupan una vez por ronda y el mismo jugador puede ocupar izquierda y derecha (MG1/MG2).
+- Sin ingenieros ⇒ pasa y no recibe turno (PASS1/2).
+- Patentes: coste 5, la loseta queda en su poder, el hueco no se repone en la ronda ni se ofrece, y al final de ronda siempre 3 losetas, las no compradas se descartan y se roban del mazo I antes que del II y III (PAT1–7).
+- Contratos: máximo 3 abiertos, los cumplidos no cuentan, descarta el jugador, reposición a 2 por nivel al acabar el turno (CTR1–4).
+- Energía > 30: cuenta como casilla 30 para créditos y bonus, y la clasificación usa la energía total (ENE1/2).
+Mutantes detectados 3/3 (energyPos, límite de contratos, créditos del Banco). 0 violaciones.
+**Riesgo residual identificado:** los OCR del reglamento tienen errores de cifras (6 por 5; «9 VPs» por 5 en el 3.er puesto del objetivo). Todas las cifras del motor se contrastaron con la imagen de la página o con el mod; no queda ninguna cifra tomada solo del OCR sin contraste conocida.
+
+## (15) Verificación de cifras del reglamento: triple lectura independiente + comprobación visual
+Objetivo: que ninguna cifra del reglamento (leído por OCR) esté mal leída sin que se note. Método (script `ocr_triple_check.py`, recorte visual con `ocr_crop.py`):
+1. Tres lecturas independientes de las 44 páginas escaneadas (reglamento base 28 p., Leeghwater 8, Far Companies 6, Geological 2): (O) OCR original a 200 ppp; (A) 300 ppp, segmentación automática; (C) 400 ppp en blanco y negro con realce, segmentación por columnas. Los reglamentos Duel, Nile y Colorado tienen capa de texto (no pasan por OCR).
+2. Cada cifra (número o palabra-número) se compara con su contexto de 2 palabras antes y 2 después en las tres lecturas. 524 contextos numéricos; **cualquier desacuerdo entre dos lecturas se mira en la imagen original de la página.**
+3. Resultado: 28 desacuerdos; los relevantes para las reglas se resolvieron en imagen:
+   - Oficina de patentes: **5 créditos** (OCR: 6) — el motor ya usaba 5. Corregida la nota antigua.
+   - Loseta de bonus de Central: **5 PV** por central (las lecturas dieron 2 y 3, ambas mal) — el motor usa 5.
+   - Coste de Base 3/4/5 excavadoras (llanura/colinas/montaña) y «no pagar 3 créditos extra» al elevar sobre espacio rojo — coinciden con el motor.
+   - Leeghwater: 5 piezas de construcción, 5 losetas de bonus a repartir, espacios 1/3 ingenieros, «pagar 3 créditos para cumplir un contrato», «pagar 2 créditos para producir 5 unidades» — coinciden.
+   - Far Companies: los elevaciones sin base no cuentan como Bases/Elevaciones (niveles 1–2) — coinciden con oracle12.
+   - El resto son ejemplos ilustrativos, números de página o recuentos de componentes (ya verificados contra el mod por el oráculo 8) y ruido de OCR.
+**Lo que esto garantiza y lo que no:** toda cifra con desacuerdo entre lecturas está comprobada en imagen y coincide con el motor; las cifras en que las tres lecturas coinciden solo podrían estar mal si las tres fallaran igual (probabilidad muy baja, pero no nula: el caso de la loseta de Central muestra que el OCR sí se equivoca). Las tablas de datos (costes, contratos, losetas, tableros de compañía y de energía) no salen del OCR sino del mod o de las imágenes de los tableros y están verificadas por los oráculos 6, 8, 9, 10 y 15.
+
+## (16) Oráculo 17 — conductos y ríos de los 5 mapas (hueco descubierto por mutación masiva)
+**Cómo se encontró:** técnica nueva respecto a los oráculos 1–16: mutación masiva dirigida a los ficheros de expansión (`mutate_auto.py … exp_nile.js`). Cambiar el valor de producción de un conducto del mapa de Nile (`C('M1R','M1','H2',4)` → 5) **sobrevivía a los 16 oráculos**: ninguno comprobaba la tabla de conductos (origen, destino, valor) de ningún mapa; el oráculo 8 solo verificaba cuencas, espacios y el río del mapa base.
+**Qué verifica `oracle17.js`:** transcripción independiente de las imágenes nativas de los mapas del mod (2466×3499): base, Nile, Colorado, Duel y 5 jugadores = **102 conductos** (20+20+20+16+26) y los **ríos** de cada mapa. Cada conducto se leyó por dos canales: el dígito de la etiqueta y el color del tubo (rojo 5, naranja 4, amarillo 3, verde 2, gris 1); el destino se siguió hasta la caja de centrales de la cuenca de llegada. Además: origen = cuenca del identificador, los conductos solo bajan de nivel (M→H→P→B), cada cuenca con espacios de conducto tiene sus dos puertos L/R, la copia del mapa de una partida nueva coincide y la **producción real** (`prodCandidates` + `prodEnergy`) usa el valor de la imagen (5 gotas × valor).
+**Resultado:** 0 discrepancias — la tabla del motor era correcta en los 102 conductos y en los 5 ríos; lo que faltaba era la prueba. Mutaciones detectadas 8/8 (valor Nile, destino Nile, río Nile, valor Colorado, destino Duel, valor 5p, valor base, río base).
+**Mutación masiva restante:** en Colorado sobrevivieron 2 mutantes de 2 evaluados, ambos equivalentes (un bucle que se vuelve a sobrescribir y una condición redundante `d.bridge || hasBridge`). La mutación completa es lenta (~75 s por mutante con los 17 oráculos); queda pendiente ampliarla al resto de `exp_*.js`.
+
+## (17) Oráculos 18 y 19, barrido de mutación de datos
+- Oráculo 18: espacios de construcción y cabeceras de los mapas Nile/Colorado/Duel/5p (0 violaciones, 5/5 mutantes detectados).
+- Barrido `mutate_data.py` sobre `data.js`: el único superviviente (Alemania base col.1 PV 3→4) reveló que los 5 tableros estándar no tenían comprobación estática.
+- Oráculo 19: transcripción independiente de los ingresos de USA/Italia/Alemania/Francia/Países Bajos desde las imágenes (3 mutantes detectados).
+- **Fallo real corregido (datos):** icono marrón+gris = "maquinaria a elegir" (mach), no hormigonera. Casillas: USA conductos col.3 (2), Alemania bases col.3 (2), Japón elevaciones col.3 (1). Ahora el jugador elige por popup. Oráculos 12/15/oracle.js tenían la misma lectura errónea y se corrigieron.
+
+## (18) Ronda de mutación sobre exp_lee / exp_nile / exp_duel + fallo del propio arnés
+- Mutación (seed 77–79): Leeghwater 2/2 detectados; Nile 4/6 detectados, 2 equivalentes (`bs(1,0)`→`bs(2,0)` y bono de producción 1→2 que no cambia la viabilidad); Duel 5/6 detectados.
+- **Hueco del arnés encontrado:** los oráculos 15–19 tenían la ruta del motor fija y no leían `ENGINE`, así que `mutate_auto.py` nunca los aplicaba a la copia mutada (el mutante H3L=2→3 de Duel «sobrevivía»). Corregido: ahora todos leen `ENGINE`; con el mutante el oráculo 17 lo detecta (valor, uso y energía 10→15).
+- Los 18 Oficiales Ejecutivos ya tenían cobertura dirigida (oráculos 6, 7, 10, 12, directed2); no se detectaron huecos nuevos.
+- Pendiente (lento, ~75 s/mutante): repetir la mutación con el arnés corregido en exp_geo, exp_far, exp_5p, exp_promo y exp_colorado.
+
+## (19) Oráculo 20 y cierre de la ronda de mutación (Geological, Far, 5p, promo, Colorado)
+- Mutación con el arnés corregido: Geological 4 detectados + 1 equivalente (comprobación defensiva inalcanzable); Far Companies 3/3; 5 jugadores 2 detectados + 1 equivalente (`bs(2,…)` = rojo igual que `bs(1,…)`); Colorado 3 detectados + 1 equivalente + 1 hueco.
+- **Huecos reales encontrados (cobertura, no fallos del motor):** (1) oficial Wu Fang: coste de 1 ingeniero, oferta solo con gotas propias e ingeniero, una vez por ronda, copia por Sekibo sin ingeniero extra; (2) Colorado «Elevación gratis»: solo sobre presas propias con elevación < 2 (Japón < 1).
+- Oráculo 20 (nuevo, independiente; fuente: texto del mod para Wu Fang): WU1–WU13 y COL1; 0 violaciones; los 5 mutantes de estos huecos se detectan (4/4 en exp_promo, 1/1 en exp_colorado). Añadido a run_all.sh y a la batería de mutate_auto.py.
+- Motor sin cambios en esta ronda; artefacto sin cambios.
+
+## (20) Oráculo 21 — requisito de energía de los 71 contratos, leído de la imagen
+- Barrido `mutate_data.py` (190 mutantes, semillas 102–103, batería ampliada con oráculos 19 y 20): únicos supervivientes: Alemania condutos col.1 (cubierto por el oráculo 19, ya en la batería) y el `need` del contrato verde abb3bf (3→4), que ningún oráculo comparaba con la imagen.
+- Oráculo 21 (`oracle21.js` + `ctr_ocr.py`): aísla el relleno morado del número de cada loseta de contrato y lo lee con OCR, independiente de los datos. 69/71 coinciden; los 2 restantes (7f5089 = 8, f85073 = 9) se confirmaron a ojo en la imagen y quedan como excepción documentada. 0 violaciones; el mutante abb3bf 3→4 se detecta.
+- Resultado: los 71 `need` del motor son correctos. Motor y artefacto sin cambios.
+
+## (21) Oráculo 22 — mutación de core.js (seeds 111–112): 4 huecos de cobertura cerrados
+- 14 mutantes de core.js: 10 detectados, 4 huecos reales (no fallos del motor): (1) Elevación gratis por contrato solo en mis presas; (2) límite de la acción Producir (1 energía basta); (3) Base gratis por contrato: espacio rojo cuesta 3 créditos (se ofrece con 3, no con 2); (4) habilidad de Italia (+3 energía tras producir) y Alemania (2.ª producción) solo con ≥3 Centrales, apéndice 2 del reglamento.
+- Oráculo 22: PR1–2, FB1–2, PA1–5; 0 violaciones; los 4 mutantes se detectan. Añadido a run_all.sh y mutate_auto.py.
+- Motor y artefacto sin cambios.

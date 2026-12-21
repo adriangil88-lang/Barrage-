@@ -1,0 +1,33 @@
+{
+ "_note": "Mapa base (cara con iconos; la otra cara es igual sin iconos). Leído de la imagen del mod. L/R = conducto izquierdo/derecho de la cuenca de origen; el conducto conecta las presas de la cuenca de origen con las centrales de la cuenca destino.",
+ "areas": {"M":"Mountains","H":"Hills","P":"Plains","B":"Plains"},
+ "basins": {
+  "M1":{"area":"M","bases":[{"red":true},{"red":false}],"ph":[]},
+  "M2":{"area":"M","bases":[{"red":true},{"red":false}],"ph":[]},
+  "M3":{"area":"M","bases":[{"red":true},{"red":false}],"ph":[]},
+  "M4":{"area":"M","bases":[{"red":true},{"red":false}],"ph":[]},
+  "H1":{"area":"H","bases":[{"red":true},{"red":false}],"ph":[{"red":true},{"red":false}]},
+  "H2":{"area":"H","bases":[{"red":true},{"red":false}],"ph":[{"red":true},{"red":false}]},
+  "H3":{"area":"H","bases":[{"red":true},{"red":false}],"ph":[{"red":true},{"red":false}]},
+  "P1":{"area":"P","bases":[{"red":true},{"red":false}],"ph":[{"red":true},{"red":false},{"red":false}]},
+  "P2":{"area":"P","bases":[{"red":true},{"red":false}],"ph":[{"red":true},{"red":false},{"red":false}]},
+  "P3":{"area":"P","bases":[{"red":true},{"red":false}],"ph":[{"red":true},{"red":true},{"red":false}]},
+  "B1":{"area":"B","bases":[],"ph":[{"red":true},{"red":true},{"red":false},{"red":false}]},
+  "B2":{"area":"B","bases":[],"ph":[{"red":true},{"red":true},{"red":true},{"red":false}]}
+ },
+ "headstreams": {"HS1":"M1","HS2":"M2","HS3":"M3","HS4":"M4"},
+ "river": {"M1":"P1","M2":"H1","M3":"H2","M4":"H3","H1":"P2","H2":"P3","H3":"P3","P1":"B1","P2":"B1","P3":"B2","B1":null,"B2":null},
+ "conduits": {
+  "M1L":{"from":"M1","to":"P1","v":5},"M1R":{"from":"M1","to":"H1","v":4},
+  "M2L":{"from":"M2","to":"H2","v":3},"M2R":{"from":"M2","to":"P3","v":5},
+  "M3L":{"from":"M3","to":"H1","v":4},"M3R":{"from":"M3","to":"H2","v":3},
+  "M4L":{"from":"M4","to":"H3","v":3},"M4R":{"from":"M4","to":"B2","v":5},
+  "H1L":{"from":"H1","to":"P1","v":3},"H1R":{"from":"H1","to":"P3","v":4},
+  "H2L":{"from":"H2","to":"P2","v":4},"H2R":{"from":"H2","to":"H3","v":2},
+  "H3L":{"from":"H3","to":"P3","v":2},"H3R":{"from":"H3","to":"B2","v":3},
+  "P1L":{"from":"P1","to":"B1","v":3},"P1R":{"from":"P1","to":"P2","v":2},
+  "P2L":{"from":"P2","to":"B1","v":1},"P2R":{"from":"P2","to":"B2","v":3},
+  "P3L":{"from":"P3","to":"B1","v":2},"P3R":{"from":"P3","to":"B2","v":1}
+ },
+ "_verify": "Comprobar rios/valores contra segunda lectura de imagen antes de dar por cerrado (F2)."
+}

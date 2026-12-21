@@ -1,0 +1,34 @@
+#!/bin/bash
+# Batería completa de verificación (≈10 min). Uso: bash audit/run_all.sh   (desde /home/claude/barrage)
+cd "$(dirname "$0")/../engine" || exit 1; fail=0
+run() { echo "== $1"; shift; "$@" 2>&1 | tail -2 | cut -c1-220 || fail=1; }
+run "ejemplos del reglamento (44)"        node ../audit/examples_test.js
+run "dirigidas Sekibo/Gennaro/Luciani"    node ../audit/directed2_test.js
+run "2.ª implementación del flujo de turnos (base)"  node ../audit/refgame.js 60 100 3000
+run "oráculo 6: construir"                  node ../audit/oracle6.js 60 0 3000
+run "oráculo 7: producir, agua y contratos"   node ../audit/oracle7.js 60 0 3000
+run "oráculo 8: componentes impresos y textos"   node ../audit/oracle8.js
+run "oráculo 9: puntuación, bonus, objetivos y tablas impresas"   node ../audit/oracle9.js 30 0
+run "oráculo 10: edificios y obras externas Leeghwater"   node ../audit/oracle10.js 120
+run "oráculo 11: Colorado (puentes, asentamientos) y «hasta N»"   node ../audit/oracle11.js 150
+run "oráculo 12: Geological, Far Companies, Duel y Nile (irrigación)"   node ../audit/oracle12.js 100
+run "oráculo 13: invariantes, determinismo, serialización y cierre de todas las opciones"   node ../audit/oracle13.js 60
+run "oráculo 14: estructura, monotonía, menús sin duplicados, orden de acciones libres"   node ../audit/oracle14.js 40
+run "oráculo 15: ingresos de los tableros de Japón y Brasil (transcripción independiente de la imagen)"   node ../audit/oracle15.js
+run "oráculo 16: pasada frase a frase nº 5 (Banco, patentes, contratos, energía >30, pasar)"   node ../audit/oracle16.js
+run "oráculo 17: conductos y ríos de los 5 mapas (transcripción independiente de las imágenes)"   node ../audit/oracle17.js
+run "oráculo 18: espacios y cabeceras de los mapas Nile/Colorado/Duel/5p"   node ../audit/oracle18.js
+run "oráculo 22: producción mínima y construcción gratis"   node ../audit/oracle22.js
+run "oráculo 21: need de los 71 contratos (OCR de la imagen)"   node ../audit/oracle21.js
+run "oráculo 20: Wu Fang (promo)"   node ../audit/oracle20.js
+run "oráculo 19: ingresos de los 5 tableros estándar"   node ../audit/oracle19.js
+run "defensivas"                          node ../audit/defensive_test.js
+run "IA"                                  node ../audit/ai_test.js
+run "costes: 979 200 combinaciones"       node ../audit/cost_enum.js
+run "objetivos y reparto de PV"           node ../audit/objective_enum.js
+run "agua, energía, pista (3,7 M)"        node ../audit/enum_test.js
+run "propiedades Gennaro/Brasil"          node ../audit/props_test.js 24
+run "propiedades generales + reducción"   node ../audit/props_general.js 40 0
+for o in oracle oracle2 oracle3 oracle4 oracle5; do echo "== $o"; node ../audit/$o.js 9 medium 0 | python3 -c "import json,sys;print(json.load(sys.stdin)['violaciones'])"; done
+echo "== modcheck"; python3 ../audit/modcheck.py | tail -1
+echo "Mutaciones: python3 audit/mutate_all.py 5   |   python3 audit/mutate_auto.py 40 <semilla>"

@@ -1,0 +1,323 @@
+{
+ "_note": "Ingresos por casilla: slot k (0-based) se activa al construir la pieza nº k+1 (la 2ª pieza=slot1). Claves: c creditos, vp, exc, mix, mach (maquinaria a elegir), rot (girar rueda), e (energia sin contratos), hs (gotas a headstreams, fluyen en fase de agua), now (gotas que fluyen ya). Se cobra al construir y en cada fase de Ingresos. Costes iguales para todas: Base exc 5/4/3 (Montaña/Colina/Llanura), Elevacion mix 4/3/2, Conducto 2 exc x valor, Central 2 mix + 1 por central ya construida. 5 bases,5 elev,5 cond,4 centrales. Acciones de construccion (izq->dcha): 1,2,3 ingenieros y 3 ingenieros+3 creditos. Verificar Japon/Brasil/Paises Bajos con r3/r2.",
+ "companies": {
+  "USA": {
+   "color": "red",
+   "boardGuid": "ed9235",
+   "base": {
+    "1": {
+     "hs": 2
+    },
+    "3": {
+     "rot": 2
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "elev": {
+    "1": {
+     "c": 3
+    },
+    "3": {
+     "now": 2,
+     "vp": 2
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "cond": {
+    "1": {
+     "e": 2
+    },
+    "3": {
+     "mix": 2
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "ph3": "usa_flow_energy"
+  },
+  "Italy": {
+   "color": "green",
+   "boardGuid": "f855e0",
+   "base": {
+    "1": {
+     "c": 3
+    },
+    "3": {
+     "vp": 5
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "elev": {
+    "1": {
+     "rot": 1
+    },
+    "3": {
+     "e": 4
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "cond": {
+    "1": {
+     "mach": 1
+    },
+    "3": {
+     "c": 3,
+     "vp": 2
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "ph3": "italy_plus3"
+  },
+  "Germany": {
+   "color": "black",
+   "boardGuid": "1e04ab",
+   "base": {
+    "1": {
+     "vp": 3
+    },
+    "3": {
+     "mix": 2
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "elev": {
+    "1": {
+     "c": 3
+    },
+    "3": {
+     "vp": 2,
+     "e": 2
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "cond": {
+    "1": {
+     "rot": 1
+    },
+    "3": {
+     "now": 2,
+     "vp": 2
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "ph3": "germany_second_prod"
+  },
+  "France": {
+   "color": "white",
+   "boardGuid": "ab8186",
+   "base": {
+    "1": {
+     "mach": 1
+    },
+    "3": {
+     "rot": 2
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "elev": {
+    "1": {
+     "vp": 3
+    },
+    "3": {
+     "vp": 2,
+     "mach": 1
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "cond": {
+    "1": {
+     "c": 3
+    },
+    "3": {
+     "e": 4
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "ph3": "france_contract_minus3"
+  },
+  "Netherlands": {
+   "color": "pink?",
+   "boardGuid": "1c9b87",
+   "base": {
+    "1": {
+     "rot": 1
+    },
+    "3": {
+     "c": 6
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "elev": {
+    "1": {
+     "mach": 1
+    },
+    "3": {
+     "now": 2,
+     "vp": 2
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "cond": {
+    "1": {
+     "vp": 3
+    },
+    "3": {
+     "rot": 1,
+     "vp": 2
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "ph3": "netherlands_special(ver r2)"
+  },
+  "Japan": {
+   "color": "?",
+   "boardGuid": "62ec6b",
+   "base": {
+    "1": {
+     "now": 1
+    },
+    "3": {
+     "rot": 2
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "elev": {
+    "0": {
+     "c": 1
+    },
+    "1": {
+     "exc": 1
+    },
+    "2": {
+     "e": 2
+    },
+    "3": {
+     "c": 3,
+     "mix": 1
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "cond": {
+    "1": {
+     "vp": 3
+    },
+    "3": {
+     "e": 4
+    },
+    "4": {
+     "vp": 7
+    }
+   },
+   "ph3": "japan_special(ver r3)"
+  },
+  "Brazil": {
+   "color": "?",
+   "boardGuid": "f1cfa0",
+   "_todo": "Lectura de imagen cb_f1cfa0 (hex=creditos, llave=girar rueda, gota=gota ahora, laurel=PV, flecha morada=energia). Columnas 3-5 = ranuras de ingresos de piezas brasileñas especiales; verificar con reglas r3 (rules_far.md) y ph_bonus",
+   "base": {
+    "1": {
+     "c": 1
+    },
+    "2": {
+     "vp": 1
+    },
+    "3": {
+     "c": 1,
+     "rot": 1
+    },
+    "4": {
+     "now": 1
+    },
+    "5": {
+     "exc": 1,
+     "mix": 1,
+     "vp": 1
+    }
+   },
+   "elev": {
+    "1": {
+     "e": 1
+    },
+    "2": {
+     "c": 2,
+     "rot": 1
+    },
+    "3": {
+     "c": 2
+    },
+    "4": {
+     "exc": 1
+    },
+    "5": {
+     "vp": 4
+    }
+   },
+   "cond": {
+    "1": {
+     "c": 2,
+     "exc": 1,
+     "mix": 1
+    },
+    "2": {
+     "now": 1
+    },
+    "3": {
+     "vp": 2
+    },
+    "4": {
+     "e": 2
+    },
+    "5": {
+     "c": 1,
+     "rot": 1
+    }
+   }
+  }
+ },
+ "ph_bonus": {
+  "2nd": 1,
+  "4th": 2
+ },
+ "executiveOfficers_base": [
+  "Wilhelm Adler",
+  "Graziano del Monte",
+  "Viktor Fiesler",
+  "Jill McDowell",
+  "Solomon P. Jordan",
+  "Anton Krylov",
+  "Mahiro Sekibo"
+ ]
+}
