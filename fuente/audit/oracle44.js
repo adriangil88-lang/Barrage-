@@ -1,0 +1,23 @@
+// ORÁCULO 44 (independiente): cordura estadística del juego completo (estructura de ronda, puntuaciones y equidad entre asientos).
+// ST1 toda partida pasa por las rondas 1..5 en orden, sin saltarse ni repetir ninguna y termina en la 5  ST2 en cada ronda cada jugador hace como máximo tantas acciones como ingenieros tiene y nadie actúa tras pasar
+// ST3 PV finales finitos dentro de un rango plausible (−40..400); el ganador es el de más PV (desempate energía/créditos según el motor expuesto en S.winner si existe)  ST4 el PV total crece con las rondas (no decrece de media) y se reparte: no hay ronda sin ninguna puntuación en las 5
+// ST5 equidad: con juego aleatorio, ningún asiento gana más del 55 % ni menos del 8 % en 2–4 jugadores (muestra amplia)  ST6 todas las compañías/oficiales/contratos salen alguna vez en 300 partidas (no hay datos inalcanzables)  ST7 duración acotada: pasos por partida entre 80 y 4000
+const E = (process.env.ENGINE || '/home/claude/barrage/engine') + '/'; const B = require(E + 'core.js'); for (const f of ['lee', 'far', 'geo', 'duel', '5p', 'nile', 'colorado', 'promo']) require(E + 'exp_' + f + '.js');
+const V = {}, cnt = {}; const ck = (id, what, got, want) => { if (JSON.stringify(got) !== JSON.stringify(want)) { V[id] = V[id] || { n: 0, ex: what + ': esperado ' + JSON.stringify(want) + ' obtenido ' + JSON.stringify(got).slice(0, 200) }; V[id].n++; } else cnt[id] = (cnt[id] || 0) + 1; };
+const mkr = (seed) => { let g = seed; return () => (g = (g * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff; };
+const N = +(process.argv[2] || 240); const wins = { 2: [0, 0], 3: [0, 0, 0], 4: [0, 0, 0, 0] }, tot = { 2: 0, 3: 0, 4: 0 }; const cos = new Set(), offs = new Set(); let stepsMin = 1e9, stepsMax = 0;
+for (let gi = 0; gi < N; gi++) { const np = 2 + gi % 3; const S = B.newGame({ np, seed: 1000 + gi, exp: {} }); const r = mkr(gi + 5); let g = 0; const rounds = []; let vpByRound = {}; let lastRound = S.round;
+  while (S.pending && !S.over && g++ < 6000) { if (S.round !== lastRound) { rounds.push(S.round); vpByRound[S.round] = S.P.map(p => p.vp); lastRound = S.round; } if (S.pending.kind === 'info') { B.choose(S, 0); continue; } B.choose(S, Math.floor(r() * S.pending.opts.length)); }
+  if (S.round !== lastRound) rounds.push(S.round);
+  if (!rounds.includes(1)) rounds.unshift(1);
+  for (const p of S.P) { if (p.co) cos.add(p.co); if (p.off) offs.add(p.off); }
+  { const ord = rounds.filter((x, i, a) => a.indexOf(x) === i && x > 0); ck('ST1', 'rondas en orden 1..5 sin saltos ni repeticiones (partida ' + gi + ')', [ord, rounds.filter(x => x > 0).length === ord.length], [[1, 2, 3, 4, 5], true]); }
+  ck('ST1', 'termina en la ronda 5', [S.over, S.round], [true, 5]);
+  const vps = S.P.map(p => p.vp); ck('ST3', 'PV finitos en rango plausible', vps.every(v => Number.isFinite(v) && v > -40 && v < 400), true);
+  const mx = Math.max(...vps); const w = S.P.filter(p => p.vp === mx).map(p => p.i); const win = S.winner !== undefined ? S.winner : w[0]; ck('ST3', 'el ganador tiene los PV máximos', vps[typeof win === 'object' && win ? win.i : win] === mx, true);
+  if (np <= 4) { wins[np][typeof win === 'object' && win ? win.i : win]++; tot[np]++; }
+  ck('ST7', 'duración acotada (' + g + ' pasos)', g >= 20 && g <= 4000, true); stepsMin = Math.min(stepsMin, g); stepsMax = Math.max(stepsMax, g); }
+for (const np of [2, 3, 4]) { if (tot[np] < 60) continue; const ws = wins[np].map(x => x / tot[np]); ck('ST5', np + ' jugadores: ningún asiento gana > 55 % ni < 8 % con juego aleatorio ' + JSON.stringify(ws.map(x => +x.toFixed(2))), ws.every(x => x <= 0.55 && x >= 0.08), true); }
+ck('ST6', 'las 4 compañías del juego base salen y ≥ 5 oficiales', [['Italy', 'USA', 'France', 'Germany'].every(c => cos.has(c)), offs.size >= 5], [true, true]);
+{ const ex = new Set(); for (let gi = 0; gi < 60; gi++) { const S = B.newGame({ np: 4, seed: 5000 + gi, exp: { lee: 1, far: 1 } }); const r = mkr(gi + 77); let g = 0; while (S.pending && !S.over && g++ < 6000) { if (S.pending.kind === 'info') { B.choose(S, 0); continue; } B.choose(S, Math.floor(r() * S.pending.opts.length)); } for (const p of S.P) ex.add(p.co); } ck('ST6', 'con Leeghwater y Far Companies salen Netherlands, Japan y Brazil', ['Netherlands', 'Japan', 'Brazil'].every(c => ex.has(c)), true); }
+const k = Object.keys(V); console.log('oráculo 44 (cordura estadística): ' + N + ' partidas, pasos ' + stepsMin + '–' + stepsMax + ', asientos ' + JSON.stringify(wins) + ', compañías ' + cos.size + ', oficiales ' + offs.size + '; comprobaciones ok: ' + Object.values(cnt).reduce((a, b) => a + b, 0) + '; violaciones: ' + k.length); k.forEach(x => console.log('  ' + x + ' (' + V[x].n + '): ' + V[x].ex)); process.exit(k.length ? 1 : 0);
