@@ -275,6 +275,10 @@ function addEnergy(S, p, n, elig) { p.energy += n; }
 function flowDrop(S, basin, fl) {
   let b = basin, first = true;
   while (b) {
+    /* la gota llega a las presas de la cuenca; solo si NINGUNA la retiene (llenas) «pasa por» las centrales de la cuenca (reglamento, USA: «la presa no podrá recogerlas y pasarán por la central roja») */
+    for (const d of damsOf(S, b)) {
+      if (d.owner !== null && d.water < damCap(S, d)) { d.water++; if (RULES.damCatch) RULES.damCatch(S, d); return; }
+    }
     if (!(first && fl.skipPh)) {
       for (const ph of Object.values(S.map.phs)) if (ph.basin === b && ph.owner !== null) {
         const o = S.P[ph.owner];
@@ -282,9 +286,6 @@ function flowDrop(S, basin, fl) {
       }
     }
     first = false;
-    for (const d of damsOf(S, b)) {
-      if (d.owner !== null && d.water < damCap(S, d)) { d.water++; if (RULES.damCatch) RULES.damCatch(S, d); return; }
-    }
     b = riverNext(b);
   }
 }
