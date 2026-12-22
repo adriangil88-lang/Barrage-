@@ -338,10 +338,10 @@ function techKinds(S, p) {
   const r = [];
   p.techs.forEach((t, ix) => {
     if (t.type === 'L') return;
-    if (t.type === 'K') { p.wheel.forEach((w, seg) => { if (w.tech && w.tech.type !== 'K') r.push({ ix, tech: t, eff: w.tech, copy: true, seg }); }); }
+    if (t.type === 'K') { p.wheel.forEach((w, seg) => { if (w.tech && w.tech.type !== 'K' && w.tech.type !== 'L') r.push({ ix, tech: t, eff: w.tech, copy: true, seg }); }); }
     else r.push({ ix, tech: t, eff: t, copy: false });
   });
-  if (p.copied === 'krylov' && p.off !== 'krylov') p.wheel.forEach((w, seg) => { if (w.tech && w.tech.type !== 'K') r.push({ ix: -1, tech: null, eff: w.tech, copy: true, seg }); });
+  if (p.copied === 'krylov' && p.off !== 'krylov') p.wheel.forEach((w, seg) => { if (w.tech && w.tech.type !== 'K' && w.tech.type !== 'L') r.push({ ix: -1, tech: null, eff: w.tech, copy: true, seg }); });
   return r;
 }
 function effTypes(eff) { return eff.type === '' || eff.type === 'W' ? ['base', 'elev', 'cond', 'ph'] : [{ B: 'base', E: 'elev', C: 'cond', P: 'ph', D: 'bld' }[eff.type]]; }
