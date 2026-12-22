@@ -42,6 +42,7 @@ run "oráculo 39: cobertura de datos de la interfaz 3D (anclajes, texturas, rót
 run "oráculo 40: paquete PWA y modo sin conexión"   node ../audit/oracle40.js
 run "oráculo 41: IA de 3 niveles y autoaprendizaje"   node ../audit/oracle41.js
 run "oráculo 42: integridad del estado, guardado y determinismo"   node ../audit/oracle42.js
+run "oráculo 43: exploración exhaustiva de decisiones"   node ../audit/oracle43.js
 run "defensivas"                          node ../audit/defensive_test.js
 run "IA"                                  node ../audit/ai_test.js
 run "costes: 979 200 combinaciones"       node ../audit/cost_enum.js
