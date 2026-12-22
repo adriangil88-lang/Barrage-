@@ -40,6 +40,7 @@ run "oráculo 37: recompensas de las 71 losetas de contrato"   node ../audit/ora
 run "oráculo 38: ingresos (al construir y fase de ingresos)"   node ../audit/oracle38.js
 run "oráculo 39: cobertura de datos de la interfaz 3D (anclajes, texturas, rótulos)"   node ../audit/oracle39.js
 run "oráculo 40: paquete PWA y modo sin conexión"   node ../audit/oracle40.js
+run "oráculo 41: IA de 3 niveles y autoaprendizaje"   node ../audit/oracle41.js
 run "defensivas"                          node ../audit/defensive_test.js
 run "IA"                                  node ../audit/ai_test.js
 run "costes: 979 200 combinaciones"       node ../audit/cost_enum.js
