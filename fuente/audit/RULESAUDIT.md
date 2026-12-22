@@ -415,3 +415,8 @@ Independiente del motor (transcripción propia del tablero + simulación propia 
 - MG0 la tabla impresa del motor coincide con la transcripción (ingenieros, tasa roja +3, coste, mínimo de jugadores). MG1 conjunto exacto de opciones del Taller/Tienda (ingenieros, créditos, ocupación, nº de jugadores), Banco 1..ing y patentes (2 ing + 5 créditos); el resto de filas nunca más permisivas.
 - MG2 ingenieros y créditos gastados; MG3 giro segmento a segmento con devolución de maquinaria y fichas de tecnología al segmento abierto; MG4 compra; MG5 Banco (1 crédito por ingeniero); MG6 patente a la reserva (cuenta como avanzada); MG7 ocupación del espacio.
 - Límite: las filas de producción, agua y contratos solo se verifican como «no más permisivas» aquí (su exactitud la cubren los oráculos 7, 25–28 y 32).
+
+## (34) Oráculo 35 — Oficina de contratos y límite de 3 contratos
+Independiente del motor (transcripción propia de C1/C2/C3 y reglas de «Contract Office»). 2500 escenarios, 39 300 comprobaciones, 0 violaciones; mutaciones 10/10 (`mutate_o35.py`). Sin cambios en el motor.
+- CT0 tabla impresa (1 gratis / 2 por 1 crédito; ingenieros, tasa roja +3, mínimo de jugadores). CT1 conjunto exacto de filas ofrecidas (ingenieros, créditos, jugadores, hay contratos) y ofertas = solo los privados boca arriba, nunca nacionales. CT2 ingenieros/créditos y nº de contratos tomados (acotado por los disponibles). CT3 reposición a 2 por nivel solo al final del turno, no entre las dos tomas. CT4 descarte inmediato hasta 3 abiertos, elige el jugador, los cumplidos no cuentan ni se tocan; sin descarte con ≤3.
+- Límite: el límite de 4 de Luciani/Sekibo se verifica en los oráculos 29 y 30.

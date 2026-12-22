@@ -34,6 +34,7 @@ run "oráculo 31: partidas completas en todas las configuraciones (300)"   node 
 run "oráculo 32: agua — fase de flujo, W1/W2 y cabeceras"   node ../audit/oracle32.js
 run "oráculo 33: puntuación, fin de ronda y puntuación final"   node ../audit/oracle33.js
 run "oráculo 34: tablero de gestión, Taller/rueda, Tienda, Banco y patentes"   node ../audit/oracle34.js
+run "oráculo 35: Oficina de contratos y límite de 3"   node ../audit/oracle35.js
 run "defensivas"                          node ../audit/defensive_test.js
 run "IA"                                  node ../audit/ai_test.js
 run "costes: 979 200 combinaciones"       node ../audit/cost_enum.js
