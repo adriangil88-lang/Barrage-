@@ -394,3 +394,9 @@ Objetivo: que ninguna cifra del reglamento (leído por OCR) esté mal leída sin
 - Tras cada decisión: contadores enteros y no negativos, capacidad de presas, propietarios válidos, límites de piezas, ninguna decisión sin opciones y ningún «undefined»/«NaN» en los textos; al final: fin en la ronda 5, determinismo, serialización JSON ida y vuelta.
 - Resultado: 6700 partidas (≈23 millones de comprobaciones), 0 violaciones; sin cambios en el motor. Con el motor previo a la corrección de Krylov/Leslie detecta 13 textos «undefined» y 3 excepciones.
 - Límite: es un oráculo de propiedades (no calcula puntuaciones ni reglas por su cuenta; eso lo hacen los oráculos 1–30); la IA «difícil» no se incluye por tiempo.
+
+## (31) Oráculo 32 — agua: fase de flujo, acciones W1/W2 y fase de cabeceras
+- Fuente: reglamento base («Water Management», «Water Flow», fase de cabeceras): W2 = 2 gotas en una o dos cabeceras (o solo una), fluyen en la fase de flujo; W1 = 1 gota que fluye al instante; sin límite por cabecera; la fase de flujo termina cuando todas las gotas se han colocado o salido; en la ronda 5 no se añaden gotas de cabecera.
+- Comprueba WF1 reparto de agua en presas tras la fase de flujo (recorrido de ríos del mapa base transcrito aquí, con las cabeceras procesadas en ORDEN ALEATORIO: el resultado no depende del orden), cabeceras a 0 y energía de USA; WF2 W1 (todas las cabeceras posibles, la gota fluye ya); WF3 W2 (conjunto exacto de resultados de todas las secuencias de decisiones: una gota o dos, una o dos cabeceras, sin flujo inmediato); WF4 gotas por ronda y por ficha de cabecera, ronda 5 sin gotas.
+- Resultado: 920 escenarios, 0 violaciones, 7/8 mutantes detectados (el otro, «ronda ≤5», es equivalente: las fichas solo tienen 4 valores); sin cambios en el motor.
+- Límite: la correspondencia cabecera → cuenca y los mapas distintos del base se toman de DATA (verificados por los oráculos 17 y 18).

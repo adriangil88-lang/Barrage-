@@ -31,6 +31,7 @@ run "oráculo 28: efectos de Tecnologías Avanzadas"   node ../audit/oracle28.js
 run "oráculo 29: oficiales de Leeghwater y copia de Sekibo"   node ../audit/oracle29.js
 run "oráculo 30: partidas completas con copias de Sekibo y oficiales de Leeghwater (1500)"   node ../audit/oracle30.js 1500
 run "oráculo 31: partidas completas en todas las configuraciones (300)"   node ../audit/oracle31.js 300
+run "oráculo 32: agua — fase de flujo, W1/W2 y cabeceras"   node ../audit/oracle32.js
 run "defensivas"                          node ../audit/defensive_test.js
 run "IA"                                  node ../audit/ai_test.js
 run "costes: 979 200 combinaciones"       node ../audit/cost_enum.js
