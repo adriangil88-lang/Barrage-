@@ -906,7 +906,7 @@ TASK.final = (S) => {
 /* Excamixers (Elon Audia): comodines de maquinaria */
 const canMach = (p, E, M) => Math.max(0, E - p.exc) + Math.max(0, M - p.mix) <= (p.xm || 0);
 function payMach(p, E, M) { const xe = Math.max(0, E - p.exc), xm = Math.max(0, M - p.mix); p.exc -= E - xe; p.mix -= M - xm; p.xm = (p.xm || 0) - xe - xm; return { xe, xm }; }
-const API = { brazilExtra, canMach, payMach, needOf, freeBuildOptions, basinArea, startBuild, getLoc, limitOf, prodCandidates, prodEnergy, mgmtOptions, turnOptions, phBonus, energyPos, damsOf, newGame, choose, clone, run, RULES, DATA, TASK, HANDLE, ask, inform, flowDrop, rotateWheel, placePiece, addEnergy, hasOff, damCap, contractById, advById, objValue, rankPoints, hsOpts, plans, canProduce, log, rnd, shuffle, effOff, constructOptions };
+const API = { bzIdx, bzFree, bzCanPay, bzPayReserve, brazilExtra, canMach, payMach, needOf, freeBuildOptions, basinArea, startBuild, getLoc, limitOf, prodCandidates, prodEnergy, mgmtOptions, turnOptions, phBonus, energyPos, damsOf, newGame, choose, clone, run, RULES, DATA, TASK, HANDLE, ask, inform, flowDrop, rotateWheel, placePiece, addEnergy, hasOff, damCap, contractById, advById, objValue, rankPoints, hsOpts, plans, canProduce, log, rnd, shuffle, effOff, constructOptions };
 if (typeof module !== 'undefined') module.exports = API; else root.Barrage = API;
 })(typeof window !== 'undefined' ? window : globalThis);
 
@@ -1898,9 +1898,17 @@ TASK.colbrnew = (S, t) => {
 TASK.colelev = (S, t) => {
   const p = S.P[t.pl]; if ((p.built.elev || 0) >= B.limitOf('elev')) return;
   const o = Object.values(S.map.dams).filter(d => d.owner === p.i && !d.jonly && d.elev < (p.co === 'Japan' ? 1 : 2)).filter(d => { const gc = B.RULES.freeGeo ? B.RULES.freeGeo(S, p, 'elev', d) : null; return !gc || gc.ok; }).map(d => { const gc = B.RULES.freeGeo ? B.RULES.freeGeo(S, p, 'elev', d) : null; return { dam: d.id, txt: 'Elevación en ' + d.id + (d.bridge ? ' (el Puente pasa encima)' : '') + (gc && gc.txt ? ' [' + gc.txt + ']' : '') }; });
-  if (o.length) ask(S, t.pl, 'colelev', o, {});
+  if (!o.length) return;
+  if (p.co === 'Brazil' && !(p.bzSel && p.bzSel.elev !== undefined)) {   // Brasil (Far Companies): orden de construcción libre y coste adicional obligatorio también en construcciones por efectos
+    const cands = B.bzFree(p, 'elev').filter(c => B.bzCanPay(p, B.brazilExtra(c)));
+    if (!cands.length) return;
+    p.bzSel = p.bzSel || {};
+    if (cands.length > 1) { B.ask(S, t.pl, 'bzfcol', cands.map(c => { const ex = B.brazilExtra(c); return { col: c, txt: 'Columna ' + (c + 1) + (ex.E || ex.M ? ' (pérdida permanente: ' + (ex.E ? ex.E + ' excavadora ' : '') + (ex.M ? ex.M + ' hormigonera' : '') + ')' : '') }; }), { t: Object.assign({}, t, { s: 'elev' }) }); return; }
+    p.bzSel.elev = cands[0];
+  }
+  ask(S, t.pl, 'colelev', o, {});
 };
-HANDLE.colelev = (S, pd, o) => { const p = S.P[pd.pl]; { const gc = B.RULES.freeGeo ? B.RULES.freeGeo(S, p, 'elev', S.map.dams[o.dam]) : null; if (gc && gc.ok) { p.credits -= gc.cr; p.exc -= gc.E; p.mix -= gc.M; p.wheel[0].exc += gc.E; p.wheel[0].mix += gc.M; p.eng -= gc.eng; } } B.log(S, p.co + ' construye gratis una elevación en ' + o.dam); B.placePiece(S, p, 'elev', S.map.dams[o.dam]); };
+HANDLE.colelev = (S, pd, o) => { const p = S.P[pd.pl]; { const gc = B.RULES.freeGeo ? B.RULES.freeGeo(S, p, 'elev', S.map.dams[o.dam]) : null; if (gc && gc.ok) { p.credits -= gc.cr; p.exc -= gc.E; p.mix -= gc.M; p.wheel[0].exc += gc.E; p.wheel[0].mix += gc.M; p.eng -= gc.eng; } } B.log(S, p.co + ' construye gratis una elevación en ' + o.dam); if (p.co === 'Brazil') { B.bzPayReserve(p, B.brazilExtra(B.bzIdx(p, 'elev'))); p.brPaid = true; } B.placePiece(S, p, 'elev', S.map.dams[o.dam]); };
 })(typeof window !== 'undefined' ? window : globalThis);
 
 })(M["exp_colorado.js"],M["exp_colorado.js"].exports,req,undefined);

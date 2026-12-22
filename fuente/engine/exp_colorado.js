@@ -247,7 +247,15 @@ TASK.colbrnew = (S, t) => {
 TASK.colelev = (S, t) => {
   const p = S.P[t.pl]; if ((p.built.elev || 0) >= B.limitOf('elev')) return;
   const o = Object.values(S.map.dams).filter(d => d.owner === p.i && !d.jonly && d.elev < (p.co === 'Japan' ? 1 : 2)).filter(d => { const gc = B.RULES.freeGeo ? B.RULES.freeGeo(S, p, 'elev', d) : null; return !gc || gc.ok; }).map(d => { const gc = B.RULES.freeGeo ? B.RULES.freeGeo(S, p, 'elev', d) : null; return { dam: d.id, txt: 'Elevación en ' + d.id + (d.bridge ? ' (el Puente pasa encima)' : '') + (gc && gc.txt ? ' [' + gc.txt + ']' : '') }; });
-  if (o.length) ask(S, t.pl, 'colelev', o, {});
+  if (!o.length) return;
+  if (p.co === 'Brazil' && !(p.bzSel && p.bzSel.elev !== undefined)) {   // Brasil (Far Companies): orden de construcción libre y coste adicional obligatorio también en construcciones por efectos
+    const cands = B.bzFree(p, 'elev').filter(c => B.bzCanPay(p, B.brazilExtra(c)));
+    if (!cands.length) return;
+    p.bzSel = p.bzSel || {};
+    if (cands.length > 1) { B.ask(S, t.pl, 'bzfcol', cands.map(c => { const ex = B.brazilExtra(c); return { col: c, txt: 'Columna ' + (c + 1) + (ex.E || ex.M ? ' (pérdida permanente: ' + (ex.E ? ex.E + ' excavadora ' : '') + (ex.M ? ex.M + ' hormigonera' : '') + ')' : '') }; }), { t: Object.assign({}, t, { s: 'elev' }) }); return; }
+    p.bzSel.elev = cands[0];
+  }
+  ask(S, t.pl, 'colelev', o, {});
 };
-HANDLE.colelev = (S, pd, o) => { const p = S.P[pd.pl]; { const gc = B.RULES.freeGeo ? B.RULES.freeGeo(S, p, 'elev', S.map.dams[o.dam]) : null; if (gc && gc.ok) { p.credits -= gc.cr; p.exc -= gc.E; p.mix -= gc.M; p.wheel[0].exc += gc.E; p.wheel[0].mix += gc.M; p.eng -= gc.eng; } } B.log(S, p.co + ' construye gratis una elevación en ' + o.dam); B.placePiece(S, p, 'elev', S.map.dams[o.dam]); };
+HANDLE.colelev = (S, pd, o) => { const p = S.P[pd.pl]; { const gc = B.RULES.freeGeo ? B.RULES.freeGeo(S, p, 'elev', S.map.dams[o.dam]) : null; if (gc && gc.ok) { p.credits -= gc.cr; p.exc -= gc.E; p.mix -= gc.M; p.wheel[0].exc += gc.E; p.wheel[0].mix += gc.M; p.eng -= gc.eng; } } B.log(S, p.co + ' construye gratis una elevación en ' + o.dam); if (p.co === 'Brazil') { B.bzPayReserve(p, B.brazilExtra(B.bzIdx(p, 'elev'))); p.brPaid = true; } B.placePiece(S, p, 'elev', S.map.dams[o.dam]); };
 })(typeof window !== 'undefined' ? window : globalThis);

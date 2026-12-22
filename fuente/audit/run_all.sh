@@ -22,6 +22,7 @@ run "oráculo 22: producción mínima y construcción gratis"   node ../audit/or
 run "oráculo 21: need de los 71 contratos (OCR de la imagen)"   node ../audit/oracle21.js
 run "oráculo 20: Wu Fang (promo)"   node ../audit/oracle20.js
 run "oráculo 19: ingresos de los 5 tableros estándar"   node ../audit/oracle19.js
+run "oráculo 23: Brasil — columnas libres, pérdida permanente de maquinaria, construcción gratuita y Colorado"   node ../audit/oracle23.js
 run "defensivas"                          node ../audit/defensive_test.js
 run "IA"                                  node ../audit/ai_test.js
 run "costes: 979 200 combinaciones"       node ../audit/cost_enum.js

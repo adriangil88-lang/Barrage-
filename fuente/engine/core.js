@@ -901,6 +901,6 @@ TASK.final = (S) => {
 /* Excamixers (Elon Audia): comodines de maquinaria */
 const canMach = (p, E, M) => Math.max(0, E - p.exc) + Math.max(0, M - p.mix) <= (p.xm || 0);
 function payMach(p, E, M) { const xe = Math.max(0, E - p.exc), xm = Math.max(0, M - p.mix); p.exc -= E - xe; p.mix -= M - xm; p.xm = (p.xm || 0) - xe - xm; return { xe, xm }; }
-const API = { brazilExtra, canMach, payMach, needOf, freeBuildOptions, basinArea, startBuild, getLoc, limitOf, prodCandidates, prodEnergy, mgmtOptions, turnOptions, phBonus, energyPos, damsOf, newGame, choose, clone, run, RULES, DATA, TASK, HANDLE, ask, inform, flowDrop, rotateWheel, placePiece, addEnergy, hasOff, damCap, contractById, advById, objValue, rankPoints, hsOpts, plans, canProduce, log, rnd, shuffle, effOff, constructOptions };
+const API = { bzIdx, bzFree, bzCanPay, bzPayReserve, brazilExtra, canMach, payMach, needOf, freeBuildOptions, basinArea, startBuild, getLoc, limitOf, prodCandidates, prodEnergy, mgmtOptions, turnOptions, phBonus, energyPos, damsOf, newGame, choose, clone, run, RULES, DATA, TASK, HANDLE, ask, inform, flowDrop, rotateWheel, placePiece, addEnergy, hasOff, damCap, contractById, advById, objValue, rankPoints, hsOpts, plans, canProduce, log, rnd, shuffle, effOff, constructOptions };
 if (typeof module !== 'undefined') module.exports = API; else root.Barrage = API;
 })(typeof window !== 'undefined' ? window : globalThis);
