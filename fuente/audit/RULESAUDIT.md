@@ -388,3 +388,9 @@ Objetivo: que ninguna cifra del reglamento (leído por OCR) esté mal leída sin
 - **Fallo real del motor corregido:** Krylov (o Sekibo→Krylov) podía «copiar» la loseta especial de Leslie colocada en la rueda tras una Obra externa; esa loseta no tiene tipo de construcción y el motor lanzaba una excepción al elegir la ubicación. Ahora la loseta de Leslie no se ofrece como copia de construcción.
 - Un falso positivo propio, corregido en el arnés: al forzar el oficial tras el sorteo las opciones del primer turno se habían calculado con el oficial anterior.
 - Límite: sin mutación sistemática de este oráculo (es de propiedades); detecta el fallo antiguo (10 excepciones con el motor previo).
+
+## (30) Oráculo 31 — partidas completas en todas las configuraciones
+- Partidas de 2–5 jugadores sobre los 5 mapas, con Leeghwater/Far Companies/Geological/promo al azar, oficiales forzados al azar entre todos los disponibles (con Sekibo en la mitad de las partidas) y decisiones sesgadas hacia las acciones especiales; una de cada cinco partidas la juega la IA (fácil/media) para comprobar que nunca devuelve un índice inválido ni lanza excepciones.
+- Tras cada decisión: contadores enteros y no negativos, capacidad de presas, propietarios válidos, límites de piezas, ninguna decisión sin opciones y ningún «undefined»/«NaN» en los textos; al final: fin en la ronda 5, determinismo, serialización JSON ida y vuelta.
+- Resultado: 6700 partidas (≈23 millones de comprobaciones), 0 violaciones; sin cambios en el motor. Con el motor previo a la corrección de Krylov/Leslie detecta 13 textos «undefined» y 3 excepciones.
+- Límite: es un oráculo de propiedades (no calcula puntuaciones ni reglas por su cuenta; eso lo hacen los oráculos 1–30); la IA «difícil» no se incluye por tiempo.
