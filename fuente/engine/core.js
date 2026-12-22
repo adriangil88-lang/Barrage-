@@ -619,7 +619,7 @@ function prodCandidates(S, p, excludePh) {
         for (const c of Object.values(S.map.cond)) if (c.to === basin && c.owner !== null) {
           for (const d of damsOf(S, c.from)) {
             if ((d.owner === p.i || d.owner === -1) && d.water > 0) res.push({ dam: d.id, chain: [c.id] });
-            if (d.owner === p.i && depth < 6) for (const up of Object.values(S.map.phs)) if (up.owner === p.i && up.basin === d.basin) {
+            if (d.owner === p.i && depth < 6 && Object.values(S.map.phs).some(up => up.owner === p.i && up.basin === d.basin)) { const up = { basin: d.basin }; // con varias centrales propias en la misma cuenca la cadena es la misma: se cuenta una sola vez
               const blocked = damsOf(S, up.basin).some(z => z.owner !== null && z.owner !== p.i && z.idx < d.idx /* cualquier otra presa (de jugador o neutral) en el espacio superior recoge el agua e impide la conexión */);
               if (blocked) continue;
               for (const s2 of sys(up.basin, depth + 1)) if (!s2.chain.includes(c.id)) res.push({ dam: s2.dam, chain: s2.chain.concat([c.id]) });
@@ -901,6 +901,6 @@ TASK.final = (S) => {
 /* Excamixers (Elon Audia): comodines de maquinaria */
 const canMach = (p, E, M) => Math.max(0, E - p.exc) + Math.max(0, M - p.mix) <= (p.xm || 0);
 function payMach(p, E, M) { const xe = Math.max(0, E - p.exc), xm = Math.max(0, M - p.mix); p.exc -= E - xe; p.mix -= M - xm; p.xm = (p.xm || 0) - xe - xm; return { xe, xm }; }
-const API = { bzIdx, bzFree, bzCanPay, bzPayReserve, brazilExtra, canMach, payMach, needOf, freeBuildOptions, basinArea, startBuild, getLoc, limitOf, prodCandidates, prodEnergy, mgmtOptions, turnOptions, phBonus, energyPos, damsOf, newGame, choose, clone, run, RULES, DATA, TASK, HANDLE, ask, inform, flowDrop, rotateWheel, placePiece, addEnergy, hasOff, damCap, contractById, advById, objValue, rankPoints, hsOpts, plans, canProduce, log, rnd, shuffle, effOff, constructOptions };
+const API = { xc, maxDrops, bzIdx, bzFree, bzCanPay, bzPayReserve, brazilExtra, canMach, payMach, needOf, freeBuildOptions, basinArea, startBuild, getLoc, limitOf, prodCandidates, prodEnergy, mgmtOptions, turnOptions, phBonus, energyPos, damsOf, newGame, choose, clone, run, RULES, DATA, TASK, HANDLE, ask, inform, flowDrop, rotateWheel, placePiece, addEnergy, hasOff, damCap, contractById, advById, objValue, rankPoints, hsOpts, plans, canProduce, log, rnd, shuffle, effOff, constructOptions };
 if (typeof module !== 'undefined') module.exports = API; else root.Barrage = API;
 })(typeof window !== 'undefined' ? window : globalThis);
