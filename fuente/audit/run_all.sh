@@ -37,6 +37,7 @@ run "oráculo 34: tablero de gestión, Taller/rueda, Tienda, Banco y patentes"  
 run "oráculo 35: Oficina de contratos y límite de 3"   node ../audit/oracle35.js
 run "oráculo 36: preparación de la partida"   node ../audit/oracle36.js
 run "oráculo 37: recompensas de las 71 losetas de contrato"   node ../audit/oracle37.js
+run "oráculo 38: ingresos (al construir y fase de ingresos)"   node ../audit/oracle38.js
 run "defensivas"                          node ../audit/defensive_test.js
 run "IA"                                  node ../audit/ai_test.js
 run "costes: 979 200 combinaciones"       node ../audit/cost_enum.js
