@@ -724,18 +724,20 @@ TASK.ctr = (S, t) => {
   const p = S.P[t.pl]; const opts = [];
   for (const c of p.contracts) if (!c.done) { const cc = contractById(c.id); if (needOf(S, p, cc) <= t.E && (!t.color || cc.tier === t.color)) opts.push({ id: c.id, nat: false, txt: 'Cumplir contrato (' + cc.need + '): ' + cc.raw }); }
   if (!t.noNat) for (const id of S.nat) { const cc = contractById(id); if (needOf(S, p, cc) <= t.E) opts.push({ id, nat: true, txt: 'Contrato nacional (' + cc.need + '): ' + cc.raw }); }
+  if (RULES.ctrDisp && (t.fromProd || t.prod)) for (const o of RULES.ctrDisp(S, p, t)) opts.push(o);   // Brasil (Far Companies): Negociación = contrato de la exhibición en lugar de uno propio/nacional
   if (!opts.length) return;
   opts.push({ skip: true, txt: 'No cumplir contrato' });
-  ask(S, t.pl, 'ctr', opts, { E: t.E, fromProd: t.fromProd, eBefore: t.eBefore });
+  ask(S, t.pl, 'ctr', opts, { E: t.E, fromProd: t.fromProd, prod: t.fromProd || t.prod, neg: t.neg, eBefore: t.eBefore });
 };
 HANDLE.ctr = (S, pd, o) => {
   if (o.skip) return; const p = S.P[pd.pl]; const cc = contractById(o.id);
-  if (o.nat) { S.nat.splice(S.nat.indexOf(o.id), 1); p.contracts.push({ id: o.id, done: true }); }
+  if (o.disp) { S.cup[o.k].splice(o.ix, 1); p.eng -= 1; p.contracts.push({ id: o.id, done: true }); }   // Negociación: 1 ingeniero a la Oficina de contratos
+  else if (o.nat) { S.nat.splice(S.nat.indexOf(o.id), 1); p.contracts.push({ id: o.id, done: true }); }
   else p.contracts.find(c => c.id === o.id && !c.done).done = true;
   log(S, p.co + ' cumple contrato ' + cc.need);
   if (pd.fromProd && hasOff(S, p, 'franz') && pd.eBefore !== undefined) p.energy = pd.eBefore + Math.max(0, p.energy - pd.eBefore - cc.need);
   if (RULES.contractDone) RULES.contractDone(S, p, o.id);
-  if (p.off === 'luciani' && pd.E - needOf(S, p, cc) >= 1) S.q.push({ t: 'ctr', pl: p.i, E: pd.E - needOf(S, p, cc) });
+  if (p.off === 'luciani' && pd.E - needOf(S, p, cc) >= 1) S.q.push({ t: 'ctr', pl: p.i, E: pd.E - needOf(S, p, cc), prod: pd.prod, neg: pd.neg || !!o.disp });
   S.q.push({ t: 'fx', pl: p.i, list: cc.fx.map(f => Object.assign({}, f)), i: 0 });
 };
 
@@ -1163,22 +1165,13 @@ B.DATA.companies.Brazil = { color: 'brown', boardGuid: 'f1cfa0',
   elev: { 0: { e: 1 }, 1: { pay: 2, rot: 1 }, 2: { c: 2 }, 3: { exc: 1 }, 4: { vp: 4 } },
   cond: { 0: { pay: 2, mach: 1 }, 1: { hs: 1 }, 2: { vp: 2 }, 3: { e: 2 }, 4: { c: 1, rot: 1 } } };
 const prev = RULES.afterProd;
-RULES.afterProd = (S, p, x, o, after) => {
-  if (prev) prev(S, p, x, o, after);
-  if (p.co === 'Brazil' && p.built.ph >= 3) after.unshift({ t: 'negot', pl: p.i, E: o.e });
-};
-TASK.negot = (S, t) => {
-  const p = S.P[t.pl]; if (p.eng < 1) return;
+// Negociación (3.ª central): tras una producción, 1 ingeniero en la Oficina de contratos para cumplir un contrato de la exhibición EN LUGAR de uno propio o nacional
+// (reglamento Far Companies); con Luciani puede incluirse como uno de los contratos de la misma producción (apéndice). Se ofrece como opción más de la decisión de contrato (kind 'ctr').
+RULES.ctrDisp = (S, p, t) => {
+  if (p.co !== 'Brazil' || p.built.ph < 3 || p.eng < 1 || t.neg) return [];
   const opts = [];
-  for (const k of ['green', 'yellow', 'red']) S.cup[k].forEach((id, ix) => { const cc = B.contractById(id); if (cc.need <= t.E) opts.push({ k, ix, id, txt: 'Negociación: contrato ' + k + ' (' + cc.need + '): ' + cc.raw }); });
-  if (!opts.length) return;
-  opts.push({ skip: true, txt: 'No negociar' });
-  ask(S, t.pl, 'negot', opts);
-};
-HANDLE.negot = (S, pd, o) => {
-  if (o.skip) return; const p = S.P[pd.pl]; p.eng -= 1;
-  S.cup[o.k].splice(o.ix, 1); p.contracts.push({ id: o.id, done: true }); if (RULES.contractDone) RULES.contractDone(S, p, o.id);
-  S.q.push({ t: 'fx', pl: p.i, list: B.contractById(o.id).fx.map(f => Object.assign({}, f)), i: 0 });
+  for (const k of ['green', 'yellow', 'red']) S.cup[k].forEach((id, ix) => { const cc = B.contractById(id); if (B.needOf(S, p, cc) <= t.E) opts.push({ disp: true, k, ix, id, txt: 'Negociación (1 ingeniero): contrato ' + k + ' de la exhibición (' + cc.need + '): ' + cc.raw }); });
+  return opts;
 };
 })(typeof window !== 'undefined' ? window : globalThis);
 

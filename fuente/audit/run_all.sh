@@ -24,6 +24,7 @@ run "oráculo 20: Wu Fang (promo)"   node ../audit/oracle20.js
 run "oráculo 19: ingresos de los 5 tableros estándar"   node ../audit/oracle19.js
 run "oráculo 23: Brasil — columnas libres, pérdida permanente de maquinaria, construcción gratuita y Colorado"   node ../audit/oracle23.js
 run "oráculo 24: Japón — sistemas conectados y producción encadenada"   node ../audit/oracle24.js
+run "oráculo 25: Brasil — Negociación (contrato de la exhibición)"   node ../audit/oracle25.js
 run "defensivas"                          node ../audit/defensive_test.js
 run "IA"                                  node ../audit/ai_test.js
 run "costes: 979 200 combinaciones"       node ../audit/cost_enum.js

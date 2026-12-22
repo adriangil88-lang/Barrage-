@@ -719,18 +719,20 @@ TASK.ctr = (S, t) => {
   const p = S.P[t.pl]; const opts = [];
   for (const c of p.contracts) if (!c.done) { const cc = contractById(c.id); if (needOf(S, p, cc) <= t.E && (!t.color || cc.tier === t.color)) opts.push({ id: c.id, nat: false, txt: 'Cumplir contrato (' + cc.need + '): ' + cc.raw }); }
   if (!t.noNat) for (const id of S.nat) { const cc = contractById(id); if (needOf(S, p, cc) <= t.E) opts.push({ id, nat: true, txt: 'Contrato nacional (' + cc.need + '): ' + cc.raw }); }
+  if (RULES.ctrDisp && (t.fromProd || t.prod)) for (const o of RULES.ctrDisp(S, p, t)) opts.push(o);   // Brasil (Far Companies): Negociación = contrato de la exhibición en lugar de uno propio/nacional
   if (!opts.length) return;
   opts.push({ skip: true, txt: 'No cumplir contrato' });
-  ask(S, t.pl, 'ctr', opts, { E: t.E, fromProd: t.fromProd, eBefore: t.eBefore });
+  ask(S, t.pl, 'ctr', opts, { E: t.E, fromProd: t.fromProd, prod: t.fromProd || t.prod, neg: t.neg, eBefore: t.eBefore });
 };
 HANDLE.ctr = (S, pd, o) => {
   if (o.skip) return; const p = S.P[pd.pl]; const cc = contractById(o.id);
-  if (o.nat) { S.nat.splice(S.nat.indexOf(o.id), 1); p.contracts.push({ id: o.id, done: true }); }
+  if (o.disp) { S.cup[o.k].splice(o.ix, 1); p.eng -= 1; p.contracts.push({ id: o.id, done: true }); }   // Negociación: 1 ingeniero a la Oficina de contratos
+  else if (o.nat) { S.nat.splice(S.nat.indexOf(o.id), 1); p.contracts.push({ id: o.id, done: true }); }
   else p.contracts.find(c => c.id === o.id && !c.done).done = true;
   log(S, p.co + ' cumple contrato ' + cc.need);
   if (pd.fromProd && hasOff(S, p, 'franz') && pd.eBefore !== undefined) p.energy = pd.eBefore + Math.max(0, p.energy - pd.eBefore - cc.need);
   if (RULES.contractDone) RULES.contractDone(S, p, o.id);
-  if (p.off === 'luciani' && pd.E - needOf(S, p, cc) >= 1) S.q.push({ t: 'ctr', pl: p.i, E: pd.E - needOf(S, p, cc) });
+  if (p.off === 'luciani' && pd.E - needOf(S, p, cc) >= 1) S.q.push({ t: 'ctr', pl: p.i, E: pd.E - needOf(S, p, cc), prod: pd.prod, neg: pd.neg || !!o.disp });
   S.q.push({ t: 'fx', pl: p.i, list: cc.fx.map(f => Object.assign({}, f)), i: 0 });
 };
 
