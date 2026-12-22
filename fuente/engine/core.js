@@ -304,10 +304,11 @@ TASK.turn = (S, t) => {
   ask(S, pl, 'turn', opts);
 };
 TASK.endturn = (S, t) => {
-  const p = S.P[t.pl]; p.copied = null; p.cur = null;
+  const p = S.P[t.pl]; const lucCopy = p.copied === 'luciani' && p.off !== 'luciani'; p.copied = null; p.cur = null; p.turbine = false;
+  if (lucCopy && p.contracts.filter(c => !c.done).length >= 4) p.lucTemp = true;   // Sekibo copia a Luciani en la Oficina de contratos: límite temporal de 4 hasta cumplir uno
   // reponer contratos
   for (const k of ['green', 'yellow', 'red']) while (S.cup[k].length < 2 && S.cdeck[k].length) S.cup[k].push(S.cdeck[k].pop());
-  const lim = hasOff(S, { off: p.off, copied: null }, 'luciani') ? 4 : 3;
+  const lim = (hasOff(S, { off: p.off, copied: null }, 'luciani') || p.lucTemp) ? 4 : 3;
   const open = p.contracts.filter(c => !c.done);
   if (open.length > lim) { S.q.push({ t: 'endturn', pl: t.pl }); ask(S, t.pl, 'discard', open.map(c => ({ id: c.id, txt: 'Descartar contrato ' + contractById(c.id).need })), {}); return; }
   if (S.extra === t.pl) { S.extra = null; S.q.push({ t: 'turn' }); return; }
@@ -326,7 +327,7 @@ function turnOptions(S, p) {
   for (const a of constructOptions(S, p)) o.push(a);
   for (const a of mgmtOptions(S, p)) o.push(a);
   if (RULES.turnExtra) RULES.turnExtra(S, p, o);
-  if (p.off === 'tommaso' && !p.archUsed) { const n = o.length; for (let i = 0; i < n; i++) { const x = o[i]; if (x.eng1) o.push(Object.assign({}, x, { arch: true, txt: x.txt + ' [Arquitecto: turno extra]' })); } }
+  if ((p.off === 'tommaso' && !p.archUsed) || (p.copied === 'tommaso' && p.off !== 'tommaso')) { const n = o.length; for (let i = 0; i < n; i++) { const x = o[i]; if (x.eng1) o.push(Object.assign({}, x, { arch: true, txt: x.txt + ' [Arquitecto: turno extra]' })); } }
   return o;
 }
 
@@ -733,7 +734,8 @@ HANDLE.ctr = (S, pd, o) => {
   log(S, p.co + ' cumple contrato ' + cc.need);
   if (pd.fromProd && hasOff(S, p, 'franz') && pd.eBefore !== undefined) p.energy = pd.eBefore + Math.max(0, p.energy - pd.eBefore - cc.need);
   if (RULES.contractDone) RULES.contractDone(S, p, o.id);
-  if (p.off === 'luciani' && pd.E - needOf(S, p, cc) >= 1) S.q.push({ t: 'ctr', pl: p.i, E: pd.E - needOf(S, p, cc), prod: pd.prod, neg: pd.neg || !!o.disp });
+  if (p.lucTemp) p.lucTemp = false;   // tras cumplir uno, el límite vuelve a 3
+  if ((p.off === 'luciani' || (p.copied === 'luciani' && p.turbine)) && pd.E - needOf(S, p, cc) >= 1) S.q.push({ t: 'ctr', pl: p.i, E: pd.E - needOf(S, p, cc), prod: pd.prod, neg: pd.neg || !!o.disp });
   S.q.push({ t: 'fx', pl: p.i, list: cc.fx.map(f => Object.assign({}, f)), i: 0 });
 };
 
@@ -777,7 +779,7 @@ function startMg(S, p, o) {
   p.credits -= (sp.fee || 0) + (a.cost || 0);
   S.q.push({ t: 'endturn', pl: p.i });
   switch (a.type) {
-    case 'produce': S.q.push({ t: 'prod', pl: p.i, bonus: a.bonus }); break;
+    case 'produce': p.turbine = true; S.q.push({ t: 'prod', pl: p.i, bonus: a.bonus }); break;
     case 'water': S.q.push({ t: 'wm', pl: p.i, left: a.drops, now: a.immediate, first: true }); break;
     case 'rotate': rotateWheel(S, p, a.n); break;
     case 'buy': p.exc += a.exc; p.mix += a.mix; break;

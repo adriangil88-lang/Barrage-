@@ -28,6 +28,7 @@ run "oráculo 25: Brasil — Negociación (contrato de la exhibición)"   node .
 run "oráculo 26: USA — gota que fluye por la central (presa antes que central)"   node ../audit/oracle26.js
 run "oráculo 27: Alemania — segunda producción"   node ../audit/oracle27.js
 run "oráculo 28: efectos de Tecnologías Avanzadas"   node ../audit/oracle28.js
+run "oráculo 29: oficiales de Leeghwater y copia de Sekibo"   node ../audit/oracle29.js
 run "defensivas"                          node ../audit/defensive_test.js
 run "IA"                                  node ../audit/ai_test.js
 run "costes: 979 200 combinaciones"       node ../audit/cost_enum.js

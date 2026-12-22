@@ -116,6 +116,10 @@ RULES.turnExtra = (S, p, o) => {
     if (eng <= p.eng && fee + d.cost <= p.credits && pbFeasible(S, p, d, fee + d.cost)) o.push({ a: 'pb', ix, side, eng1: eng === 1, txt: d.name + (side === 'L' ? ' (izq)' : ' (dcha +' + fee + ')') });
   });
   // Margot Fouché
+  // Sekibo copiando a Margot: acción especial de un Edificio privado activado colocando 1 ingeniero en el Banco, sin recibir créditos del Banco (apéndice 4 de Leeghwater)
+  if (p.copied === 'margot' && p.off !== 'margot' && p.eng >= 1) p.pbs.forEach(ix => { const d = PB[S.pb[ix].id]; if (d.cost <= p.credits && pbFeasible(S, p, d, d.cost)) o.push({ a: 'margot', copy: true, ix, eng1: true, txt: 'Banco (Margot copiada): acción de ' + d.name }); });
+  // Sekibo copiando a Leslie: Obra externa sin la loseta especial: la maquinaria va al segmento abierto de la rueda y se gira 1 segmento
+  if (p.copied === 'leslie' && p.off !== 'leslie') S.ext.up.forEach((id, ix) => { if (!id || S.ext.taken && S.ext.taken[ix]) return; const e = extById(id); if (p.eng >= 2 && !p.wheel[0].tech && B.canMach(p, e.exc, e.mix)) o.push({ a: 'ew', ix, id, leslie: true, lcopy: true, txt: 'Obra externa (Leslie copiada: maquinaria a la rueda)' }); });
   if (p.off === 'margot' && !p.margotUsed && p.eng >= 1) p.pbs.forEach(ix => { const d = PB[S.pb[ix].id]; if (d.cost <= p.credits && pbFeasible(S, p, d, d.cost)) o.push({ a: 'margot', ix, eng1: true, txt: 'Margot: acción de ' + d.name }); });
 };
 function pbFeasible(S, p, d, cost) {
@@ -138,7 +142,7 @@ RULES.turnHandle = (S, p, o) => {
     if (o.side === 'L') { t.L = p.i; p.eng -= d.L; } else { t.R.push(p.i); p.eng -= d.R; p.credits -= d.fee; }
     p.pbUsed[o.ix] = S.round; S.q.push({ t: 'endturn', pl: p.i }); S.q.push({ t: 'pbact', pl: p.i, ix: o.ix }); return true;
   }
-  if (o.a === 'margot') { p.eng -= 1; p.margotUsed = true; S.q.push({ t: 'endturn', pl: p.i }); S.q.push({ t: 'pbact', pl: p.i, ix: o.ix }); return true; }
+  if (o.a === 'margot') { p.eng -= 1; if (!o.copy) p.margotUsed = true; S.q.push({ t: 'endturn', pl: p.i }); S.q.push({ t: 'pbact', pl: p.i, ix: o.ix }); return true; }
   return false;
 };
 function doExt(S, p, o) {
@@ -146,7 +150,7 @@ function doExt(S, p, o) {
   S.ext.up[o.ix] = null;
   p.extDone++; p.extMach = (p.extMach || 0) + e.exc + e.mix;
   if (o.leslie) {
-    const i = p.techs.findIndex(t => t.id === 'leslie'); const tech = p.techs.splice(i, 1)[0];
+    const i = p.techs.findIndex(t => t.id === 'leslie'); const tech = o.lcopy ? null : p.techs.splice(i, 1)[0];
     p.wheel[0].tech = tech; { const r = B.payMach(p, e.exc, e.mix); p.wheel[0].exc += e.exc - r.xe; p.wheel[0].mix += e.mix - r.xm; p.wheel[0].xm = (p.wheel[0].xm || 0) + r.xe + r.xm; } B.rotateWheel(S, p, 1);
   } else { B.payMach(p, e.exc, e.mix); }
   S.q.push({ t: 'endturn', pl: p.i });

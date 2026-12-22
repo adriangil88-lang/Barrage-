@@ -309,10 +309,11 @@ TASK.turn = (S, t) => {
   ask(S, pl, 'turn', opts);
 };
 TASK.endturn = (S, t) => {
-  const p = S.P[t.pl]; p.copied = null; p.cur = null;
+  const p = S.P[t.pl]; const lucCopy = p.copied === 'luciani' && p.off !== 'luciani'; p.copied = null; p.cur = null; p.turbine = false;
+  if (lucCopy && p.contracts.filter(c => !c.done).length >= 4) p.lucTemp = true;   // Sekibo copia a Luciani en la Oficina de contratos: límite temporal de 4 hasta cumplir uno
   // reponer contratos
   for (const k of ['green', 'yellow', 'red']) while (S.cup[k].length < 2 && S.cdeck[k].length) S.cup[k].push(S.cdeck[k].pop());
-  const lim = hasOff(S, { off: p.off, copied: null }, 'luciani') ? 4 : 3;
+  const lim = (hasOff(S, { off: p.off, copied: null }, 'luciani') || p.lucTemp) ? 4 : 3;
   const open = p.contracts.filter(c => !c.done);
   if (open.length > lim) { S.q.push({ t: 'endturn', pl: t.pl }); ask(S, t.pl, 'discard', open.map(c => ({ id: c.id, txt: 'Descartar contrato ' + contractById(c.id).need })), {}); return; }
   if (S.extra === t.pl) { S.extra = null; S.q.push({ t: 'turn' }); return; }
@@ -331,7 +332,7 @@ function turnOptions(S, p) {
   for (const a of constructOptions(S, p)) o.push(a);
   for (const a of mgmtOptions(S, p)) o.push(a);
   if (RULES.turnExtra) RULES.turnExtra(S, p, o);
-  if (p.off === 'tommaso' && !p.archUsed) { const n = o.length; for (let i = 0; i < n; i++) { const x = o[i]; if (x.eng1) o.push(Object.assign({}, x, { arch: true, txt: x.txt + ' [Arquitecto: turno extra]' })); } }
+  if ((p.off === 'tommaso' && !p.archUsed) || (p.copied === 'tommaso' && p.off !== 'tommaso')) { const n = o.length; for (let i = 0; i < n; i++) { const x = o[i]; if (x.eng1) o.push(Object.assign({}, x, { arch: true, txt: x.txt + ' [Arquitecto: turno extra]' })); } }
   return o;
 }
 
@@ -738,7 +739,8 @@ HANDLE.ctr = (S, pd, o) => {
   log(S, p.co + ' cumple contrato ' + cc.need);
   if (pd.fromProd && hasOff(S, p, 'franz') && pd.eBefore !== undefined) p.energy = pd.eBefore + Math.max(0, p.energy - pd.eBefore - cc.need);
   if (RULES.contractDone) RULES.contractDone(S, p, o.id);
-  if (p.off === 'luciani' && pd.E - needOf(S, p, cc) >= 1) S.q.push({ t: 'ctr', pl: p.i, E: pd.E - needOf(S, p, cc), prod: pd.prod, neg: pd.neg || !!o.disp });
+  if (p.lucTemp) p.lucTemp = false;   // tras cumplir uno, el límite vuelve a 3
+  if ((p.off === 'luciani' || (p.copied === 'luciani' && p.turbine)) && pd.E - needOf(S, p, cc) >= 1) S.q.push({ t: 'ctr', pl: p.i, E: pd.E - needOf(S, p, cc), prod: pd.prod, neg: pd.neg || !!o.disp });
   S.q.push({ t: 'fx', pl: p.i, list: cc.fx.map(f => Object.assign({}, f)), i: 0 });
 };
 
@@ -782,7 +784,7 @@ function startMg(S, p, o) {
   p.credits -= (sp.fee || 0) + (a.cost || 0);
   S.q.push({ t: 'endturn', pl: p.i });
   switch (a.type) {
-    case 'produce': S.q.push({ t: 'prod', pl: p.i, bonus: a.bonus }); break;
+    case 'produce': p.turbine = true; S.q.push({ t: 'prod', pl: p.i, bonus: a.bonus }); break;
     case 'water': S.q.push({ t: 'wm', pl: p.i, left: a.drops, now: a.immediate, first: true }); break;
     case 'rotate': rotateWheel(S, p, a.n); break;
     case 'buy': p.exc += a.exc; p.mix += a.mix; break;
@@ -1032,6 +1034,10 @@ RULES.turnExtra = (S, p, o) => {
     if (eng <= p.eng && fee + d.cost <= p.credits && pbFeasible(S, p, d, fee + d.cost)) o.push({ a: 'pb', ix, side, eng1: eng === 1, txt: d.name + (side === 'L' ? ' (izq)' : ' (dcha +' + fee + ')') });
   });
   // Margot Fouché
+  // Sekibo copiando a Margot: acción especial de un Edificio privado activado colocando 1 ingeniero en el Banco, sin recibir créditos del Banco (apéndice 4 de Leeghwater)
+  if (p.copied === 'margot' && p.off !== 'margot' && p.eng >= 1) p.pbs.forEach(ix => { const d = PB[S.pb[ix].id]; if (d.cost <= p.credits && pbFeasible(S, p, d, d.cost)) o.push({ a: 'margot', copy: true, ix, eng1: true, txt: 'Banco (Margot copiada): acción de ' + d.name }); });
+  // Sekibo copiando a Leslie: Obra externa sin la loseta especial: la maquinaria va al segmento abierto de la rueda y se gira 1 segmento
+  if (p.copied === 'leslie' && p.off !== 'leslie') S.ext.up.forEach((id, ix) => { if (!id || S.ext.taken && S.ext.taken[ix]) return; const e = extById(id); if (p.eng >= 2 && !p.wheel[0].tech && B.canMach(p, e.exc, e.mix)) o.push({ a: 'ew', ix, id, leslie: true, lcopy: true, txt: 'Obra externa (Leslie copiada: maquinaria a la rueda)' }); });
   if (p.off === 'margot' && !p.margotUsed && p.eng >= 1) p.pbs.forEach(ix => { const d = PB[S.pb[ix].id]; if (d.cost <= p.credits && pbFeasible(S, p, d, d.cost)) o.push({ a: 'margot', ix, eng1: true, txt: 'Margot: acción de ' + d.name }); });
 };
 function pbFeasible(S, p, d, cost) {
@@ -1054,7 +1060,7 @@ RULES.turnHandle = (S, p, o) => {
     if (o.side === 'L') { t.L = p.i; p.eng -= d.L; } else { t.R.push(p.i); p.eng -= d.R; p.credits -= d.fee; }
     p.pbUsed[o.ix] = S.round; S.q.push({ t: 'endturn', pl: p.i }); S.q.push({ t: 'pbact', pl: p.i, ix: o.ix }); return true;
   }
-  if (o.a === 'margot') { p.eng -= 1; p.margotUsed = true; S.q.push({ t: 'endturn', pl: p.i }); S.q.push({ t: 'pbact', pl: p.i, ix: o.ix }); return true; }
+  if (o.a === 'margot') { p.eng -= 1; if (!o.copy) p.margotUsed = true; S.q.push({ t: 'endturn', pl: p.i }); S.q.push({ t: 'pbact', pl: p.i, ix: o.ix }); return true; }
   return false;
 };
 function doExt(S, p, o) {
@@ -1062,7 +1068,7 @@ function doExt(S, p, o) {
   S.ext.up[o.ix] = null;
   p.extDone++; p.extMach = (p.extMach || 0) + e.exc + e.mix;
   if (o.leslie) {
-    const i = p.techs.findIndex(t => t.id === 'leslie'); const tech = p.techs.splice(i, 1)[0];
+    const i = p.techs.findIndex(t => t.id === 'leslie'); const tech = o.lcopy ? null : p.techs.splice(i, 1)[0];
     p.wheel[0].tech = tech; { const r = B.payMach(p, e.exc, e.mix); p.wheel[0].exc += e.exc - r.xe; p.wheel[0].mix += e.mix - r.xm; p.wheel[0].xm = (p.wheel[0].xm || 0) + r.xe + r.xm; } B.rotateWheel(S, p, 1);
   } else { B.payMach(p, e.exc, e.mix); }
   S.q.push({ t: 'endturn', pl: p.i });
