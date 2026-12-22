@@ -409,3 +409,9 @@ Independiente del motor (recalcula desde el texto: «Scoring», «End of Round»
 - **Fallo real corregido (`core.js`, `TASK.final`)**: los comodines de maquinaria de la reserva personal (`p.xm`, p. ej. las 8 piezas «a elegir» de Elon Audia) no contaban como recursos en el 1 PV por cada 5. Ahora cuentan; la rueda sigue excluida.
 - Se ajustó el modelo del oráculo 1 (ABL1/USA): la presa retiene la gota antes de que llegue a la central, como en el ejemplo del reglamento (misma lectura que el oráculo 26).
 - Límites que quedan: la interpretación de «la rueda no cuenta» (solo la maquinaria colocada en la rueda de construcción) y el reparto del objetivo cuando nadie cumple (0 PV para todos) se toman del texto, sin FAQ que los contradiga.
+
+## (33) Oráculo 34 — tablero de gestión, Taller (rueda), Tienda de maquinaria, Banco y Patentes
+Independiente del motor (transcripción propia del tablero + simulación propia de la rueda). 2900 escenarios, 53 100 comprobaciones, 0 violaciones; mutaciones 11/11 (`mutate_o34.py`). Sin cambios en el motor.
+- MG0 la tabla impresa del motor coincide con la transcripción (ingenieros, tasa roja +3, coste, mínimo de jugadores). MG1 conjunto exacto de opciones del Taller/Tienda (ingenieros, créditos, ocupación, nº de jugadores), Banco 1..ing y patentes (2 ing + 5 créditos); el resto de filas nunca más permisivas.
+- MG2 ingenieros y créditos gastados; MG3 giro segmento a segmento con devolución de maquinaria y fichas de tecnología al segmento abierto; MG4 compra; MG5 Banco (1 crédito por ingeniero); MG6 patente a la reserva (cuenta como avanzada); MG7 ocupación del espacio.
+- Límite: las filas de producción, agua y contratos solo se verifican como «no más permisivas» aquí (su exactitud la cubren los oráculos 7, 25–28 y 32).
