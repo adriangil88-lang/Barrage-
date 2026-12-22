@@ -315,9 +315,9 @@ wrap('water', (S) => ({ hs: { ...S.map.hs }, dams: JSON.parse(JSON.stringify(S.m
   for (const [h, n] of Object.entries(c.hs)) for (let k = 0; k < n; k++) {
     let b = HS[h];
     drop: while (b) {
-      for (const ph of Object.values(S.map.phs)) if (ph.basin === b && ph.owner !== null && S.P[ph.owner].co === 'USA' && S.P[ph.owner].built.ph >= 3) usaX[ph.owner] = (usaX[ph.owner] || 0) + 1;
       const ds = Object.values(sim).filter(d => d.basin === b && d.owner !== null).sort((a, z) => a.idx - z.idx);
-      for (const d of ds) { if (d.water < B.damCap(S, d)) { d.water++; break drop; } }
+      for (const d of ds) { if (d.water < B.damCap(S, d)) { d.water++; break drop; } }   // la presa retiene la gota antes de que llegue a la central (ejemplo del reglamento)
+      for (const ph of Object.values(S.map.phs)) if (ph.basin === b && ph.owner !== null && S.P[ph.owner].co === 'USA' && S.P[ph.owner].built.ph >= 3) usaX[ph.owner] = (usaX[ph.owner] || 0) + 1;
       b = RIVER[b];
     }
   }

@@ -899,7 +899,7 @@ TASK.final = (S) => {
   S.phase = 'final';
   const pts = DATA.energy.objectiveVP;
   const r = rankPoints(S.P.map(p => ({ i: p.i, v: objValue(S, p, S.objective) })), pts);
-  for (const p of S.P) { p.vp += r[p.i] || 0; p.vp += Math.floor((p.credits + p.exc + p.mix) / 5); }
+  for (const p of S.P) { p.vp += r[p.i] || 0; p.vp += Math.floor((p.credits + p.exc + p.mix + (p.xm || 0)) / 5); /* los comodines de maquinaria (Excamixers de Audia) de la reserva personal cuentan como recursos */ }
   for (const d of Object.values(S.map.dams)) if (d.owner !== null && d.owner >= 0) S.P[d.owner].vp += d.water;
   if (RULES.final) RULES.final(S);
   S.over = true;

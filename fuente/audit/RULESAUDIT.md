@@ -400,3 +400,12 @@ Objetivo: que ninguna cifra del reglamento (leído por OCR) esté mal leída sin
 - Comprueba WF1 reparto de agua en presas tras la fase de flujo (recorrido de ríos del mapa base transcrito aquí, con las cabeceras procesadas en ORDEN ALEATORIO: el resultado no depende del orden), cabeceras a 0 y energía de USA; WF2 W1 (todas las cabeceras posibles, la gota fluye ya); WF3 W2 (conjunto exacto de resultados de todas las secuencias de decisiones: una gota o dos, una o dos cabeceras, sin flujo inmediato); WF4 gotas por ronda y por ficha de cabecera, ronda 5 sin gotas.
 - Resultado: 920 escenarios, 0 violaciones, 7/8 mutantes detectados (el otro, «ronda ≤5», es equivalente: las fichas solo tienen 4 valores); sin cambios en el motor.
 - Límite: la correspondencia cabecera → cuenca y los mapas distintos del base se toman de DATA (verificados por los oráculos 17 y 18).
+
+## (32) Oráculo 33 — puntuación de fin de ronda, fin de ronda y puntuación final
+Independiente del motor (recalcula desde el texto: «Scoring», «End of Round», «End of Game», Apéndice 5). 3500 escenarios aleatorios (2–4 jugadores, 5 rondas, empates por el 1.º/2.º, fichas de Bonus de las 6 clases) y 25 600 comprobaciones; mutaciones 12/12 detectadas (`audit/mutate_o33.py`).
+- SC1 PV del Energy Track (6/2; empate por el 1.º: 8 repartidos redondeando arriba; empate por el 2.º: 1 PV; solo con ≥1 energía). SC2 créditos por casilla alcanzada y −3 PV en la casilla 0. SC3 ficha de Bonus completa/reducida (−4 PV por sección de retraso, nunca negativa) y nada con energía <6; valores 5/4/4/4/4/2.
+- OR1 orden de turno ascendente por energía con empates invertidos respecto a la ronda anterior. OR2 marcadores a 0 y mercado de patentes con 3 fichas.
+- FN1–FN4 objetivo 15/10/5 (quien no cumple, 0), 1 PV por 5 recursos, 1 PV por gota en presas propias, ganador y desempate por energía de la última ronda.
+- **Fallo real corregido (`core.js`, `TASK.final`)**: los comodines de maquinaria de la reserva personal (`p.xm`, p. ej. las 8 piezas «a elegir» de Elon Audia) no contaban como recursos en el 1 PV por cada 5. Ahora cuentan; la rueda sigue excluida.
+- Se ajustó el modelo del oráculo 1 (ABL1/USA): la presa retiene la gota antes de que llegue a la central, como en el ejemplo del reglamento (misma lectura que el oráculo 26).
+- Límites que quedan: la interpretación de «la rueda no cuenta» (solo la maquinaria colocada en la rueda de construcción) y el reparto del objetivo cuando nadie cumple (0 PV para todos) se toman del texto, sin FAQ que los contradiga.
