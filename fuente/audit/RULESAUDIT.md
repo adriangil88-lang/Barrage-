@@ -366,3 +366,8 @@ Objetivo: que ninguna cifra del reglamento (leído por OCR) esté mal leída sin
 - **Fallo real del motor corregido:** la USA cobraba +1 por la central de una cuenca ANTES de que la presa de esa cuenca retuviera la gota (cobraba aunque la gota quedara almacenada). Ahora la presa con hueco retiene primero; solo si todas las presas de la cuenca están llenas (o no hay) la gota pasa por las centrales.
 - El oráculo recalcula el recorrido de ríos del mapa impreso por su cuenta en 4000 gotas aleatorias (presas con propietario/nivel/agua, centrales de varios dueños, con y sin «skipPh» tras producir): US1 energía de todos, US2 agua de presas, US3 solo USA con ≥3 centrales cobra. 0 violaciones; 7/7 mutantes detectados (`mutate_o26.py`); el motor anterior falla US1.
 - Lectura de la regla (a confirmar si se tiene otra fuente): la central queda aguas abajo de las presas de su cuenca, según el ejemplo del reglamento.
+
+## (26) Oráculo 27 — Alemania: segunda producción
+- Fuente: tablero Alemania (Apéndice 2): segunda producción con OTRA central tras la primera, sin bonus de símbolo de acción ni de tu tablero (solo gotas × valor del conducto), producciones separadas para contratos; activa con la 3.ª central; ejemplo 7 + 6.
+- Comprueba GE1 solo Alemania con ≥3 centrales, GE2 opcional, GE3 otra central, GE4 sin bonus, GE5 la primera sí lleva bonus, GE6 sin tercera producción, GE7 cada decisión de contrato usa la energía de su producción. 600 escenarios, 0 violaciones, 8/8 mutantes detectados (`mutate_o27.py`; un mutante exigió afinar el oráculo para usar menos gotas en la primera). Sin cambios en el motor.
+- Sin verificar: interacción de la segunda producción con oficiales (Fiesler fija mínimo 4 también en la segunda, por texto del oficial); sin fuente adicional.
