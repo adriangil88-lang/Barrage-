@@ -51,6 +51,7 @@ body.lefty #hud{left:auto;right:6px}body.lefty #top{right:auto;left:6px;justify-
 #uxcover .sub{margin-top:6px;font-size:clamp(13px,3.4vw,18px);color:#f3d9a8;opacity:.92;text-shadow:0 2px 8px #000}
 #setup.cozy{align-items:flex-end;background:linear-gradient(to bottom,#1a110800 0%,#1a1108d9 38%,#1a1108f4 100%)}
 #setup.cozy .box{background:#2a1c10f2;border:2px solid #c98f3c;border-radius:20px;color:#f6e7c8;max-height:64vh;overflow:auto;margin-bottom:10px;box-shadow:0 10px 40px #000a}
+body.uxcov #hud,body.uxcov #top,body.uxcov #aibar,body.uxcov #actbar,body.uxcov #stepbar,body.uxcov #uxchips,body.uxcov #uxsum,body.uxcov #uxtip,body.uxcov #log,body.uxcov #info{display:none!important}
 #setup.cozy .box h2{display:none}
 #setup.cozy select,#setup.cozy input{background:#1a110a;color:#f6e7c8;border:1px solid #8a6a3a;border-radius:8px}
 #setup.cozy button{background:#6b4a22;border-radius:10px}#setup.cozy button:active{background:#8b6232}
@@ -204,7 +205,7 @@ function uxCoverBuild(){
   const w=new THREE.Mesh(new THREE.TorusGeometry(3.6,.05,8,80),new THREE.MeshBasicMaterial({color:0x39a8ff,transparent:true,opacity:.5}));w.rotation.x=Math.PI/2;w.position.y=.05;uxCoverG.add(w);
 }
 function uxCoverOn(on){
-  uxCoverFlag=on;uxCoverG.visible=on;const cov=document.getElementById('uxcover');if(cov)cov.style.display=on?'block':'none';
+  uxCoverFlag=on;document.body.classList.toggle('uxcov',!!on);uxCoverG.visible=on;const cov=document.getElementById('uxcover');if(cov)cov.style.display=on?'block':'none';
   if(on){if(!uxCoverG.children.length)uxCoverBuild();ctl.autoRotate=true;ctl.autoRotateSpeed=1.1;cam.position.set(0,3.4,8.2);ctl.target.set(0,.5,0);cam.setViewOffset(innerWidth,innerHeight,0,innerHeight*.17,innerWidth,innerHeight);dyn.visible=false;}
   else{ctl.autoRotate=false;cam.clearViewOffset();dyn.visible=true;}
 }
