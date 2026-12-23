@@ -11,6 +11,9 @@ Cada punto es algo que el motor hace por interpretación, por la filosofía del 
 6. **Oficiales promo (RulesPal)**: Wu Fang sin bonos; Octavius con ficha alemana solo en la 1.ª producción; Audia con Sekibo cuenta como excamixers solo ese turno; Gennaro con Sekibo = 2 ingenieros al banco sin créditos.
 7. **Negociación (Brasil)**: es una opción más dentro de la decisión de contrato de la producción (no una decisión previa).
 
+8. **Duel, fichas de preparación**: bloquean el espacio (regla impresa definitiva de la caja y RulesPal); el PDF descargable dice «aumenta el coste». Si prefieres el PDF, basta cambiar `blocked` por un coste de 3 créditos.
+9. **Elevación sin Base**: solo Japón. Corregido en el motor (antes también se ofrecía a Adler); la ficha de Adler solo fija el coste de la Base.
+
 ## B. Fuentes no oficiales o no legibles
 8. **Costes K3 del Taller y S1–S3 de la Tienda de maquinaria** (ilegibles en la imagen): tomados del mod.
 9. **Tablero extra del 5.º jugador**: el texto impreso exacto no es público; leído de la textura del mod (X5 y T0b). **El reglamento de 5 jugadores no tiene OCR**, por lo que no entra en la trazabilidad frase a frase.
