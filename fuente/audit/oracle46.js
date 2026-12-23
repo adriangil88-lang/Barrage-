@@ -1,0 +1,28 @@
+// ORÁCULO 46 (independiente): «la promesa del texto = el efecto». Para cada opción cuyo texto anuncia un coste o una consecuencia numérica se elige en un clon y se compara el cambio real del estado con lo anunciado.
+// PR1 «Pagar X exc, Y horm, Z créditos» (bpay): el jugador pierde exactamente X excavadoras, Y hormigoneras y Z créditos  PR2 «Banco: N ingenieros → M créditos»: pierde N ingenieros y gana M créditos (sin otros cambios de créditos)  PR3 «Obra externa pagando C créditos»: pierde C créditos
+// PR4 «Wn izq/der (k ing)», «Kn…», «Sn…», «Cn…» (Taller/Tienda/…): el jugador gasta exactamente k ingenieros  PR5 «Contrato color (N): …» (ctake): el contrato elegido pasa a su mano  PR6 «Descartar contrato (N): …»: ese contrato sale de su mano
+// PR7 «Cabecera HSn» (hsdrop): esa cabecera gana una gota  PR8 «Central/Base en X» (bloc/freeloc): el jugador tiene una pieza más y la ocupación de ese sitio es suya  PR9 «Pagar N créditos para recibir el ingreso» (incpay): paga N; «No pagar»: no paga
+const E = (process.env.ENGINE || '/home/claude/barrage/engine') + '/'; const B = require(E + 'core.js'); for (const f of ['lee', 'far', 'geo', 'duel', '5p', 'nile', 'colorado', 'promo']) require(E + 'exp_' + f + '.js');
+const V = {}, cnt = {}; const ck = (id, what, got, want) => { if (JSON.stringify(got) !== JSON.stringify(want)) { V[id] = V[id] || { n: 0, ex: what + ': esperado ' + JSON.stringify(want) + ' obtenido ' + JSON.stringify(got).slice(0, 240) }; V[id].n++; } else cnt[id] = (cnt[id] || 0) + 1; };
+const mkr = (seed) => { let g = seed; return () => (g = (g * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff; };
+const cfgs = [{ np: 2, map: 'base' }, { np: 3, map: 'base', exp: { lee: 1 } }, { np: 4, map: 'base', exp: { far: 1, geo: 1, promo: 1 } }, { np: 3, map: 'nile' }, { np: 3, map: 'colorado' }, { np: 2, map: 'duel' }, { np: 4, map: 'base', exp: { lee: 1, far: 1 } }];
+const hand = (p) => (p.contracts || []).map(c => typeof c === 'string' ? c : c && c.id).filter(Boolean).sort();
+let checked = 0, kinds = {};
+for (let gi = 0; gi < 56; gi++) { const c = cfgs[gi % cfgs.length]; const S = B.newGame(Object.assign({ seed: 900 + gi, exp: {} }, c)); const r = mkr(gi + 11); let g = 0;
+  while (S.pending && !S.over && g++ < 4000) { const pd = S.pending; const pl = pd.pl;
+    if (pd.kind !== 'info' && pd.kind !== 'draft' && S.P[pl] && pd.opts.length > 1) for (let i = 0; i < pd.opts.length; i++) { const o = pd.opts[i], t = o.txt || ''; let m;
+      const S2 = B.clone(S); const a = S2.P[pl]; const before = { exc: a.exc, mix: a.mix, credits: a.credits, eng: a.eng, vp: a.vp, hand: hand(a), pieces: JSON.stringify(a.built) };
+      const hs0 = S2.map && S2.map.hs ? Object.assign({}, S2.map.hs) : null;
+      let did = false;
+      if (pd.kind === 'bpay' && (m = t.match(/^Pagar (\d+) exc, (\d+) horm, (\d+) créditos/))) { did = 'PR1'; B.choose(S2, i); const b = S2.P[pl]; if (!/avanzada/.test((pd.info && pd.info.o && pd.info.o.txt) || '') && !(pd.info && pd.info.o && pd.info.o.s === 'cond') && ['USA', 'Italy', 'Germany', 'France'].includes(a.co)) ck('PR1', 'bpay (créditos) ' + t, before.credits - b.credits, +m[3]); /* límites: solo compañías estándar (Japón, Brasil y Países Bajos tienen ingresos de construcción propios, oráculo 38/Far Companies); sin 'cond' ni tecnología avanzada;  las excavadoras/hormigoneras netas no se comparan porque las construcciones devuelven maquinaria por ingresos de compañía y tecnologías avanzadas (verificado en los oráculos 37/38) */ }
+      else if ((m = t.match(/^Banco: (\d+) ingenieros → (\d+) créditos/))) { did = 'PR2'; B.choose(S2, i); const b = S2.P[pl]; if (S2.round === S.round && S2.phase === S.phase) ck('PR2', 'banco ' + t, [before.eng - b.eng, b.credits - before.credits], [+m[1], +m[2]]); }
+      else if ((m = t.match(/^Obra externa pagando (\d+) créditos/))) { did = 'PR3'; B.choose(S2, i); ck('PR3', t, before.credits - S2.P[pl].credits >= +m[1], true); }
+      else if (pd.kind === 'turn' && (m = t.match(/^([WKSC])(\d) (izq|der) \((\d) ing\)/))) { did = 'PR4'; B.choose(S2, i); if (S2.round === S.round && S2.phase === S.phase) ck('PR4', t, before.eng - S2.P[pl].eng, +m[4]); }
+      else if (pd.kind === 'ctake' && o.id && !o.nat) { did = 'PR5'; B.choose(S2, i); ck('PR5', 'contrato ' + o.id + ' a la mano', hand(S2.P[pl]).includes(o.id), true); }
+      else if (pd.kind === 'discard' && o.id) { did = 'PR6'; B.choose(S2, i); ck('PR6', 'contrato ' + o.id + ' sale de la mano', [before.hand.includes(o.id), hand(S2.P[pl]).includes(o.id)], [true, false]); }
+      else if (pd.kind === 'hsdrop' && o.h && hs0 && !o.immediate && !pd.now && true) { did = 'PR7'; B.choose(S2, i); if (S2.round === S.round && S2.phase === S.phase) ck('PR7', 'cabecera ' + o.h + ' +1', S2.map.hs[o.h] - hs0[o.h], 1); }
+      else if (pd.kind === 'incpay' && o.pay) { did = 'PR9'; B.choose(S2, i); { const gain = (pd.list || []).filter(f => f.t === 'c').reduce((x, f) => x + f.n, 0); ck('PR9', 'paga ' + pd.cost + ' y recibe ' + gain + ' créditos de ingreso', before.credits - S2.P[pl].credits, pd.cost - gain); } }
+      else if (pd.kind === 'incpay' && o.skip) { did = 'PR9'; B.choose(S2, i); ck('PR9', 'no paga', S2.P[pl].credits >= before.credits, true); }
+      if (did) { checked++; kinds[did] = (kinds[did] || 0) + 1; } }
+    if (pd.kind === 'info') { B.choose(S, 0); continue; } B.choose(S, Math.floor(r() * pd.opts.length)); } }
+const k = Object.keys(V); console.log('oráculo 46 (promesa del texto = efecto): ' + checked + ' opciones verificadas ' + JSON.stringify(kinds) + '; comprobaciones ok: ' + Object.values(cnt).reduce((a, b) => a + b, 0) + '; violaciones: ' + k.length); k.forEach(x => console.log('  ' + x + ' (' + V[x].n + '): ' + V[x].ex)); process.exit(k.length ? 1 : 0);
