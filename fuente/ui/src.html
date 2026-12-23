@@ -81,6 +81,11 @@ body[data-dev=pc] #top button{padding:8px 13px}
 </div></div>
 <script src="bundle.js"></script>
 <script src="meshes.js"></script>
+<script>(function(){var E=[];function show(){var b=document.getElementById('bwdiag');if(!b){b=document.createElement('div');b.id='bwdiag';b.style.cssText='position:fixed;left:8px;right:8px;top:8px;z-index:99999;background:#7a1f1f;color:#fff;padding:10px 12px;border-radius:12px;font:13px/1.35 system-ui;white-space:pre-wrap;word-break:break-word;max-height:55vh;overflow:auto';document.body&&document.body.appendChild(b);}
+b.textContent='Error al arrancar la interfaz (envíame esta captura):\n'+E.join('\n')+'\n'+navigator.userAgent;}
+window.addEventListener('error',function(e){var s=e.target&&e.target.src?'No se pudo cargar '+e.target.src:(e.message||'error')+' @'+String(e.filename||'').split('/').pop()+':'+e.lineno+':'+e.colno+(e.error&&e.error.stack?'\n'+String(e.error.stack).split('\n').slice(0,3).join('\n'):'');E.push(s);show();},true);
+window.addEventListener('unhandledrejection',function(e){E.push('promesa: '+(e.reason&&(e.reason.stack||e.reason.message)||e.reason));show();});
+setTimeout(function(){if(!window.__bwReady){E.push('La interfaz no llegó a iniciar (¿módulo bloqueado?)');show();}},6000);})();</script>
 <script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/"}}</script>
 <script type="module">
 import * as THREE from 'three';
@@ -493,4 +498,5 @@ window.addEventListener('keydown',e=>{if(el('doc').style.display==='none'||e.tar
 })();
 /*UX*/
 addEventListener('resize',applyLayout);applyLayout();renderSaves();addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='z'){e.preventDefault();document.getElementById('bund').click();}});
+window.__bwReady=1;
 </script></body></html>
