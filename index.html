@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <title>Barrage 3D</title>
 <meta name="claude:search" content="Barrage digital: juego de mesa de presas hidroeléctricas en vista 3D contra una IA de tres niveles. Se juega por turnos colocando ingenieros, construyendo presas, conductos y centrales y produciendo energía. Incluye el reglamento en PDF con buscador. Parecido a un juego de mesa estratégico de gestión de recursos y colocación de trabajadores.">
 <style>
@@ -558,7 +558,22 @@ body.uxcov #hud,body.uxcov #top,body.uxcov #aibar,body.uxcov #actbar,body.uxcov 
 #setup.cozy #go{background:#d98a1f;color:#2a1608;font-weight:800;font-size:20px;padding:14px;border-radius:14px;box-shadow:0 4px 0 #8a560f}
 #setup.cozy details{margin:8px 0;border:1px solid #8a6a3a;border-radius:10px;padding:4px 10px;background:#1a110a66}
 #setup.cozy summary{cursor:pointer;padding:6px 0;font-weight:600;color:#ffd990}
-@media (orientation:landscape) and (max-height:520px){#setup.cozy .box{max-height:80vh;width:min(560px,60vw)}#uxcover{top:2vh;text-align:left;left:4vw;right:auto}}
+/* ---- adaptación a pantallas: móvil pequeño/grande, tableta, escritorio, vertical y horizontal ---- */
+#setup.cozy{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);box-sizing:border-box;height:100vh;height:100dvh}
+#setup.cozy .box{width:min(560px,94vw);max-height:calc(100dvh - 30vmin - env(safe-area-inset-top) - env(safe-area-inset-bottom));max-height:calc(100vh - 30vmin);max-height:calc(100dvh - 30vmin - env(safe-area-inset-top) - env(safe-area-inset-bottom));padding-bottom:0;font-size:clamp(14px,2.2vmin + 8px,19px);-webkit-overflow-scrolling:touch}
+#setup.cozy #go{position:sticky;bottom:0;z-index:2;margin-bottom:8px}
+#uxcover{top:calc(2vh + env(safe-area-inset-top))}
+#uxcover .ttl{font-size:clamp(30px,min(9vw,8vh),84px)}
+#uxcover .sub{font-size:clamp(12px,min(3.4vw,2.6vh),22px)}
+@media (min-width:700px) and (min-height:600px){#setup.cozy .box{width:min(680px,80vw);max-height:calc(100dvh - 34vmin)}#setup.cozy{align-items:center}}
+@media (min-width:1100px){#setup.cozy{justify-content:flex-end;padding-right:6vw}#setup.cozy .box{width:min(560px,40vw);max-height:88dvh}#uxcover{text-align:left;left:6vw;right:auto;top:30vh}#uxcover .ttl{font-size:clamp(60px,8vw,130px)}}
+@media (orientation:landscape) and (max-height:520px){#setup.cozy{align-items:center;justify-content:flex-end;padding-right:max(3vw,env(safe-area-inset-right))}#setup.cozy .box{max-height:calc(100dvh - 12px);width:min(560px,56vw);font-size:14px}#uxcover{top:12vh;text-align:left;left:max(4vw,env(safe-area-inset-left));right:auto}#uxcover .ttl{font-size:clamp(28px,9vh,60px)}}
+@media (max-width:380px){#setup.cozy .box{padding:10px}#setup.cozy label,#setup.cozy select{font-size:14px}}
+/* barra de botones del juego más compacta en móvil y reparto según el ancho */
+body[data-dev=phone] #top button{padding:4px 8px;font-size:12px;min-height:30px}
+body[data-dev=phone] #top{gap:4px;max-width:calc(100vw - 12px)}
+@media (max-width:420px){#top button{padding:4px 7px;font-size:11.5px}}
+@media (min-width:1000px){#top button{font-size:14px;padding:6px 12px}#hud{max-width:26vw}}
 `;document.head.appendChild(st);})();
 /* ---------- barra de pasos ---------- */
 var uxBar=document.createElement('div');uxBar.id='stepbar';uxBar.innerHTML='<span class="dot"></span><span class="tx"></span><span class="rd"></span><button id="uxund" title="Deshacer">↶</button><button id="uxopt" title="Ver opciones en el mapa">🎯</button><button id="uxhelp" title="Ayuda de este paso">❓</button>';
