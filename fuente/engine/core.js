@@ -449,7 +449,7 @@ function locsFor0(S, p, s, tk, feeSpace, onlyFree) {
     }
   } else if (s === 'elev') {
     for (const d of Object.values(S.map.dams)) if (d.owner === p.i && !d.jonly && !d.bridge && d.elev < (p.co === 'Japan' ? 1 : 2) && plans(S, p, s, d, eff, feeSpace).length) out.push(d); /* Japón: máx. 1 Elevación sobre una Base (altura máx. 2) */
-    if (hasOff(S, p, 'adler') || p.co === 'Japan') {
+    if (p.co === 'Japan') { /* Elevación directa en un hueco vacío: solo Japón (apéndice Far Companies); el texto de Adler solo fija el coste de la Base */
       const mine = new Set(Object.values(S.map.dams).filter(d => d.owner === p.i).map(d => d.basin));
       for (const d of Object.values(S.map.dams)) if (d.owner === null && !mine.has(d.basin) && plans(S, p, s, d, eff, feeSpace).length) out.push(d);
     }

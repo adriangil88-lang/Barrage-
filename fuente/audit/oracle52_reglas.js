@@ -66,5 +66,5 @@ module.exports = [
  R('G30', 'fases: simultánea de ingresos y segunda base (puntuación inmediata)', /simultaneously|builds the second base|bonus tile for each round|3 value contract|marker of 2 more steps/i, ['oracle33.js', 'SC1'], ['oracle38.js', 'IN1']),
  R('G31', 'libertad de elección de maquinaria y tipos de tablero', /freely choose|ireely choose|in 2-5 players|choose a number of boards/i, ['oracle37.js', 'CF2'], ['oracle36.js', 'SU1']),
  R('G32', 'Geological: ingenieros adicionales a tu tablero', /additional engineers|place them on your company board/i, ['oracle12.js', 'G3']),
- R('G33', 'elevación directa cuenta como elevación (Far)', /even if placing an elevation|underlying base|level 1 \(base only\)|base only\) to 3/i, ['oracle49.js', 'MP1']),
+ R('G33', 'elevación directa cuenta como elevación (Far)', /even if placing an elevation|underlying base|level 1 \(base only\)|base only\) to 3/i, ['oracle49.js', 'MP1'], ['oracle53.js', 'AD1']),
 ];
