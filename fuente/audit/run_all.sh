@@ -52,6 +52,7 @@ run "oráculo 49: coherencia mapa ↔ reservas de los jugadores"   node ../audit
 run "oráculo 50: monotonía y estructura temporal"   node ../audit/oracle50.js
 run "oráculo 52: tabla frase a frase (reglamento → comprobación concreta)"   node ../audit/oracle52.js
 run "oráculo 53: elevación sin base solo Japón"   node ../audit/oracle53.js
+run "oráculo 54: Colorado B7 energía para contratos"   node ../audit/oracle54.js
 run "oráculo 51: trazabilidad reglamento → oráculos"   node ../audit/oracle51.js
 run "defensivas"                          node ../audit/defensive_test.js
 run "IA"                                  node ../audit/ai_test.js

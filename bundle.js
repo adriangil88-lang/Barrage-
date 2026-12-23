@@ -1655,7 +1655,7 @@ M["exp_colorado.js"]={exports:{}};(function(module,exports,require,window){/* Ba
 (function (root) {
 'use strict';
 const B = (typeof require !== 'undefined') ? require('./core.js') : root.Barrage;
-const { RULES, TASK, HANDLE, DATA } = B; const ask = B.ask;
+const { RULES, TASK, HANDLE, DATA } = B; const ask = B.ask; const addEnergy = B.addEnergy || ((S, p, n) => { p.energy += n; });
 /* ---------- mapa (leído de la imagen eb1af2dd; ph de H/P/B y conductos trazados sobre el tablero) ---------- */
 const bs = (...r) => r.map(x => ({ red: !!x }));
 const M = { areas: DATA.map.areas, basins: {}, headstreams: { HS1: 'M1', HS2: 'M2', HS3: 'M3', HS4: 'M4' }, river: {}, conduits: {} };
@@ -1797,7 +1797,7 @@ function setFx(S, p, L, k) {
     case 4: fx(S, p, [{ t: 'c', n: 2 * Object.values(S.map.dams).filter(d => d.owner === p.i).reduce((n, d) => n + d.water, 0) }]); break;
     case 5: p.vp += p.contracts.filter(c => c.done).length; break;
     case 6: priv(S, p, 'yellow'); break;
-    case 7: fx(S, p, [{ t: 'e', n: 3 * (p.built.ph || 0) }]); break;
+    case 7: { const n = 3 * (p.built.ph || 0); if (n > 0) { /* «Puedes usar esta cantidad de Energía para cumplir Contratos» (Colorado, tipo B) */ S.q.push({ t: 'ctr', pl: p.i, E: n }); addEnergy(S, p, n, true); } break; }
   } else switch (k) {
     case 0: p.vp += Math.floor(p.credits / 2); break;
     case 1: fx(S, p, [{ t: 'mach', n: 3 }]); break;

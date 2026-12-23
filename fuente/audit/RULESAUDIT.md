@@ -532,3 +532,10 @@ Lectura secuencial de todos los reglamentos y comparación con el motor: Leeghwa
 - Nile: +2 gotas en el nacimiento, riego solo con presa propia (nunca neutral), losetas de puntuación con malus −1/−1/−2/−2, reparto (3 PV + visibles; mitad redondeada abajo; −2 al último; empates) comprobados por el oráculo 12 (N0–N11).
 - Hallazgo de esta ronda: ver sección (52) (Elevación sin Base solo Japón). Nada más.
 - Límites incluidos: Colorado (r6) no se releyó frase a frase en esta pasada (lo cubren el oráculo 11 y la tabla `COBERTURA_FRASES.md`); el reglamento de 5 jugadores no tiene OCR; la prueba visual en el iPhone y la comparación con partidas reales de mesa siguen pendientes.
+
+## (54) Pasada frase a frase nº 8 — Colorado (r6.txt), lectura completa
+Leído entero el reglamento Colorado contra `exp_colorado.js`: acción Puente (1 ingeniero, espacio no exclusivo, coste 1 + 2 por Puente ya construido, solo presa propia sin Puente, un Puente por cuenca, sin Elevación sobre Puente), Asentamientos (coste por cuenca cruzada: 3 a la reserva / 0 propio / n al dueño + 1 PV), las 10 fichas de Puente, las 24 losetas de Asentamiento (A/B/C), contratos, obras externas, bonus (5 PV por Puente), objetivo (Bases y Elevaciones de presas con Puente) y el Heliport.
+- **Fallo real corregido**: loseta de Asentamiento tipo B nº 8 («Mueve tu marcador 3 pasos por cada Central… PUEDES usar esa cantidad de Energía para cumplir Contratos», con el ejemplo del contrato de 5 cumplido con 6). El motor movía la energía pero no ofrecía cumplir contratos. Ahora se ofrece (exp_colorado.js, setFx B7). Oráculo nuevo 54 (CB1–CB5) con 192 escenarios y 5 mutantes (5/5); con el motor antiguo falla.
+- Contraste comprobado (CB5): la ficha de Puente «Mover 5 de energía» y las demás losetas de energía sin esa frase NO permiten contratos.
+- Regresión completa `run_all.sh`: 0 fallos.
+- Límites (siguen en AMBIGUEDADES.md, sección B): posición exacta de los espacios de Asentamiento e ingenieros (leídos de la imagen del mapa), reglamento de 5 jugadores sin OCR.
