@@ -46,6 +46,7 @@ run "oráculo 43: exploración exhaustiva de decisiones"   node ../audit/oracle4
 run "oráculo 44: cordura estadística del juego completo"   node ../audit/oracle44.js
 run "oráculo 45: textos que ve el jugador"   node ../audit/oracle45.js
 run "oráculo 46: la promesa del texto = el efecto"   node ../audit/oracle46.js
+run "oráculo 47: avisos antes del efecto"   node ../audit/oracle47.js
 run "defensivas"                          node ../audit/defensive_test.js
 run "IA"                                  node ../audit/ai_test.js
 run "costes: 979 200 combinaciones"       node ../audit/cost_enum.js
