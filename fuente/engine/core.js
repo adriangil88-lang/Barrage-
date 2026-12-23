@@ -166,7 +166,7 @@ TASK.draft = (S, t) => {
   }
   const pl = S.draftOrder[t.i];
   const opts = [];
-  t.avail.pairs.forEach((pr, a) => t.avail.sc.forEach((sc, b) => opts.push({ a, b, pair: pr, sc, txt: pr.co + ' + ' + pr.off + ' + contrato ' + contractById(sc).need })));
+  t.avail.pairs.forEach((pr, a) => t.avail.sc.forEach((sc, b) => opts.push({ a, b, pair: pr, sc, txt: pr.co + ' + ' + pr.off + ' + contrato inicial (' + contractById(sc).need + '): ' + contractById(sc).raw })));
   S.q.push(t);
   ask(S, pl, 'draft', opts, { t });
 };
@@ -222,7 +222,7 @@ TASK.hsdrops = (S, t) => {
 const FXN = { vp: 'PV', c: 'créditos', exc: 'excavadoras', mix: 'hormigoneras', rot: 'giros de rueda', e: 'energía', mach: 'maquinaria a elegir', hs: 'gotas en cabecera', now: 'gotas inmediatas', build: 'construcción gratis' };
 TASK.fx = (S, t) => {
   const p = S.P[t.pl];
-  if (!t.ok && t.list.some(f => f.n !== 0) && inform(S, t, t.pl, 'Efecto automático: ' + t.list.filter(f => f.n !== 0).map(f => (f.t === 'build' ? FXN.build + ' (' + f.s + ')' : f.n + ' ' + (FXN[f.t] || f.t))).join(', ') + '.')) return;
+  if (!t.ok && t.list.some(f => f.n !== 0) && inform(S, t, t.pl, 'Efecto automático: ' + t.list.filter(f => f.n !== 0).map(f => (f.t === 'build' ? FXN.build + ' (' + f.s + ')' : f.t === 'fulfill' ? 'cumplir contratos' + (f.max && f.max < 99 ? ' (hasta ' + f.max + ')' : '') : f.t === 'adv' ? 'tecnología avanzada gratis' : f.t === 'colFreeBridge' ? 'puente gratis' : f.t === 'colRepeat2' ? 'repetir hasta 2 veces la acción de un puente' : f.t === 'prodE' ? 'producir energía con hasta ' + f.n + ' gotas' : (f.n !== undefined ? f.n + ' ' : '') + (FXN[f.t] || f.t))).join(', ') + '.')) return;
   while (t.i < t.list.length) {
     const f = t.list[t.i];
     if (f.n === 0) { t.i++; continue; }
@@ -310,7 +310,7 @@ TASK.endturn = (S, t) => {
   for (const k of ['green', 'yellow', 'red']) while (S.cup[k].length < 2 && S.cdeck[k].length) S.cup[k].push(S.cdeck[k].pop());
   const lim = (hasOff(S, { off: p.off, copied: null }, 'luciani') || p.lucTemp) ? 4 : 3;
   const open = p.contracts.filter(c => !c.done);
-  if (open.length > lim) { S.q.push({ t: 'endturn', pl: t.pl }); ask(S, t.pl, 'discard', open.map(c => ({ id: c.id, txt: 'Descartar contrato ' + contractById(c.id).need })), {}); return; }
+  if (open.length > lim) { S.q.push({ t: 'endturn', pl: t.pl }); ask(S, t.pl, 'discard', open.map(c => ({ id: c.id, txt: 'Descartar contrato (' + contractById(c.id).need + '): ' + contractById(c.id).raw })), {}); return; }
   if (S.extra === t.pl) { S.extra = null; S.q.push({ t: 'turn' }); return; }
   if (!nextPlayer(S)) return; S.q.push({ t: 'turn' });
 };

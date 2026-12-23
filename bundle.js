@@ -171,7 +171,7 @@ TASK.draft = (S, t) => {
   }
   const pl = S.draftOrder[t.i];
   const opts = [];
-  t.avail.pairs.forEach((pr, a) => t.avail.sc.forEach((sc, b) => opts.push({ a, b, pair: pr, sc, txt: pr.co + ' + ' + pr.off + ' + contrato ' + contractById(sc).need })));
+  t.avail.pairs.forEach((pr, a) => t.avail.sc.forEach((sc, b) => opts.push({ a, b, pair: pr, sc, txt: pr.co + ' + ' + pr.off + ' + contrato inicial (' + contractById(sc).need + '): ' + contractById(sc).raw })));
   S.q.push(t);
   ask(S, pl, 'draft', opts, { t });
 };
@@ -227,7 +227,7 @@ TASK.hsdrops = (S, t) => {
 const FXN = { vp: 'PV', c: 'créditos', exc: 'excavadoras', mix: 'hormigoneras', rot: 'giros de rueda', e: 'energía', mach: 'maquinaria a elegir', hs: 'gotas en cabecera', now: 'gotas inmediatas', build: 'construcción gratis' };
 TASK.fx = (S, t) => {
   const p = S.P[t.pl];
-  if (!t.ok && t.list.some(f => f.n !== 0) && inform(S, t, t.pl, 'Efecto automático: ' + t.list.filter(f => f.n !== 0).map(f => (f.t === 'build' ? FXN.build + ' (' + f.s + ')' : f.n + ' ' + (FXN[f.t] || f.t))).join(', ') + '.')) return;
+  if (!t.ok && t.list.some(f => f.n !== 0) && inform(S, t, t.pl, 'Efecto automático: ' + t.list.filter(f => f.n !== 0).map(f => (f.t === 'build' ? FXN.build + ' (' + f.s + ')' : f.t === 'fulfill' ? 'cumplir contratos' + (f.max && f.max < 99 ? ' (hasta ' + f.max + ')' : '') : f.t === 'adv' ? 'tecnología avanzada gratis' : f.t === 'colFreeBridge' ? 'puente gratis' : f.t === 'colRepeat2' ? 'repetir hasta 2 veces la acción de un puente' : f.t === 'prodE' ? 'producir energía con hasta ' + f.n + ' gotas' : (f.n !== undefined ? f.n + ' ' : '') + (FXN[f.t] || f.t))).join(', ') + '.')) return;
   while (t.i < t.list.length) {
     const f = t.list[t.i];
     if (f.n === 0) { t.i++; continue; }
@@ -315,7 +315,7 @@ TASK.endturn = (S, t) => {
   for (const k of ['green', 'yellow', 'red']) while (S.cup[k].length < 2 && S.cdeck[k].length) S.cup[k].push(S.cdeck[k].pop());
   const lim = (hasOff(S, { off: p.off, copied: null }, 'luciani') || p.lucTemp) ? 4 : 3;
   const open = p.contracts.filter(c => !c.done);
-  if (open.length > lim) { S.q.push({ t: 'endturn', pl: t.pl }); ask(S, t.pl, 'discard', open.map(c => ({ id: c.id, txt: 'Descartar contrato ' + contractById(c.id).need })), {}); return; }
+  if (open.length > lim) { S.q.push({ t: 'endturn', pl: t.pl }); ask(S, t.pl, 'discard', open.map(c => ({ id: c.id, txt: 'Descartar contrato (' + contractById(c.id).need + '): ' + contractById(c.id).raw })), {}); return; }
   if (S.extra === t.pl) { S.extra = null; S.q.push({ t: 'turn' }); return; }
   if (!nextPlayer(S)) return; S.q.push({ t: 'turn' });
 };
@@ -978,6 +978,8 @@ function refillExt(S, init) {
   while (S.ext.up.length < 3) { const k = ['A', 'B', 'C'].find(x => S.ext[x].length); if (!k) break; S.ext.up.push(S.ext[k].pop()); }
 }
 const extById = (id) => EXT.find(e => e.id === id);
+const EXTN = { vp: 'PV', c: 'créditos', exc: 'exc', mix: 'horm', now: 'gotas inmediatas', hs: 'gotas', rot: 'giros', e: 'energía', mach: 'maquinaria' };
+function extRew(e) { return (e.fx || []).map(f => f.t === 'fulfill' ? 'cumplir contratos' : f.t === 'adv' ? 'tec. avanzada' : f.t === 'prodE' ? 'producir energía' : (f.n !== undefined ? f.n + ' ' : '') + (EXTN[f.t] || f.t)).join(' + '); }
 RULES.newround = (S) => { if (!hasOpt(S)) return; for (const t of S.pb) { t.L = null; t.R = []; } };
 RULES.endround = (S) => { if (hasOpt(S)) refillExt(S); };
 RULES.makePlayer = (S, p) => {
@@ -1022,8 +1024,8 @@ RULES.turnExtra = (S, p, o) => {
   S.ext.up.forEach((id, ix) => {
     if (!id || S.ext.taken && S.ext.taken[ix]) return;
     const e = extById(id);
-    if (p.eng >= 2 && B.canMach(p, e.exc, e.mix)) o.push({ a: 'ew', ix, id, txt: 'Obra externa (' + e.exc + ' exc, ' + e.mix + ' horm)' });
-    if (p.eng >= 2 && p.techs.some(t => t.id === 'leslie') && B.canMach(p, e.exc, e.mix)) o.push({ a: 'ew', ix, id, leslie: true, txt: 'Obra externa con la ficha de Leslie (maquinaria a la rueda)' });
+    if (p.eng >= 2 && B.canMach(p, e.exc, e.mix)) o.push({ a: 'ew', ix, id, txt: 'Obra externa (' + e.exc + ' exc, ' + e.mix + ' horm → ' + extRew(e) + ')' });
+    if (p.eng >= 2 && p.techs.some(t => t.id === 'leslie') && B.canMach(p, e.exc, e.mix)) o.push({ a: 'ew', ix, id, leslie: true, txt: 'Obra externa con la ficha de Leslie (maquinaria a la rueda): ' + e.exc + ' exc, ' + e.mix + ' horm → ' + extRew(e) });
   });
   // Edificios privados
   S.pb.forEach((t, ix) => {
@@ -1037,7 +1039,7 @@ RULES.turnExtra = (S, p, o) => {
   // Sekibo copiando a Margot: acción especial de un Edificio privado activado colocando 1 ingeniero en el Banco, sin recibir créditos del Banco (apéndice 4 de Leeghwater)
   if (p.copied === 'margot' && p.off !== 'margot' && p.eng >= 1) p.pbs.forEach(ix => { const d = PB[S.pb[ix].id]; if (d.cost <= p.credits && pbFeasible(S, p, d, d.cost)) o.push({ a: 'margot', copy: true, ix, eng1: true, txt: 'Banco (Margot copiada): acción de ' + d.name }); });
   // Sekibo copiando a Leslie: Obra externa sin la loseta especial: la maquinaria va al segmento abierto de la rueda y se gira 1 segmento
-  if (p.copied === 'leslie' && p.off !== 'leslie') S.ext.up.forEach((id, ix) => { if (!id || S.ext.taken && S.ext.taken[ix]) return; const e = extById(id); if (p.eng >= 2 && !p.wheel[0].tech && B.canMach(p, e.exc, e.mix)) o.push({ a: 'ew', ix, id, leslie: true, lcopy: true, txt: 'Obra externa (Leslie copiada: maquinaria a la rueda)' }); });
+  if (p.copied === 'leslie' && p.off !== 'leslie') S.ext.up.forEach((id, ix) => { if (!id || S.ext.taken && S.ext.taken[ix]) return; const e = extById(id); if (p.eng >= 2 && !p.wheel[0].tech && B.canMach(p, e.exc, e.mix)) o.push({ a: 'ew', ix, id, leslie: true, lcopy: true, txt: 'Obra externa (Leslie copiada: maquinaria a la rueda): ' + e.exc + ' exc, ' + e.mix + ' horm → ' + extRew(e) }); });
   if (p.off === 'margot' && !p.margotUsed && p.eng >= 1) p.pbs.forEach(ix => { const d = PB[S.pb[ix].id]; if (d.cost <= p.credits && pbFeasible(S, p, d, d.cost)) o.push({ a: 'margot', ix, eng1: true, txt: 'Margot: acción de ' + d.name }); });
 };
 function pbFeasible(S, p, d, cost) {
@@ -1115,7 +1117,7 @@ TASK.labtake = (S, t) => {
 HANDLE.labm = (S, pd, o) => { const p = S.P[pd.pl]; p.wheel[pd.seg][o.m]--; p[o.m]++; };
 TASK.loan = (S, t) => {
   const p = S.P[t.pl]; const opts = [];
-  S.ext.up.forEach((id, ix) => { if (!id) return; const e = extById(id); const c = 2 * (e.exc + e.mix); if (p.credits >= c) opts.push({ ix, id, c, txt: 'Obra externa pagando ' + c + ' créditos' }); });
+  S.ext.up.forEach((id, ix) => { if (!id) return; const e = extById(id); const c = 2 * (e.exc + e.mix); if (p.credits >= c) opts.push({ ix, id, c, txt: 'Obra externa pagando ' + c + ' créditos (' + e.exc + ' exc, ' + e.mix + ' horm → ' + extRew(e) + ')' }); });
   if (opts.length) ask(S, t.pl, 'loan', opts);
 };
 HANDLE.loan = (S, pd, o) => { const p = S.P[pd.pl]; p.credits -= o.c; S.ext.up[o.ix] = null; p.extDone++; S.q.push({ t: 'fx', pl: p.i, list: extById(o.id).fx.map(f => Object.assign({}, f)), i: 0 }); };

@@ -1,5 +1,5 @@
 /* Service worker de Barrage 3D. La versión V es un hash del contenido: cambia en cada subida. */
-const V='barrage-cf3fd37531';
+const V='barrage-8269edf83b';
 const FILES=["./", "./apple-touch-icon.png", "./bundle.js", "./docs/base.pdf", "./docs/colorado.pdf", "./docs/duel.pdf", "./docs/far.pdf", "./docs/geo.pdf", "./docs/index.json", "./docs/leeghwater.pdf", "./docs/nile.pdf", "./icon-192.png", "./icon-512.png", "./index.html", "./lib/OrbitControls.js", "./lib/pdf.min.js", "./lib/pdf.worker.min.js", "./lib/three.module.js", "./manifest.webmanifest", "./map.jpg", "./map_5p.jpg", "./map_colorado.jpg", "./map_duel.jpg", "./map_nile.jpg", "./meshes.js"];
 self.addEventListener('install',e=>{
   e.waitUntil((async()=>{

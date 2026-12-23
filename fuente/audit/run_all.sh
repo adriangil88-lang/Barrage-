@@ -44,6 +44,7 @@ run "oráculo 41: IA de 3 niveles y autoaprendizaje"   node ../audit/oracle41.js
 run "oráculo 42: integridad del estado, guardado y determinismo"   node ../audit/oracle42.js
 run "oráculo 43: exploración exhaustiva de decisiones"   node ../audit/oracle43.js
 run "oráculo 44: cordura estadística del juego completo"   node ../audit/oracle44.js
+run "oráculo 45: textos que ve el jugador"   node ../audit/oracle45.js
 run "defensivas"                          node ../audit/defensive_test.js
 run "IA"                                  node ../audit/ai_test.js
 run "costes: 979 200 combinaciones"       node ../audit/cost_enum.js
