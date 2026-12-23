@@ -50,6 +50,7 @@ run "oráculo 47: avisos antes del efecto"   node ../audit/oracle47.js
 run "oráculo 48: ninguna opción ilegal por recursos"   node ../audit/oracle48.js
 run "oráculo 49: coherencia mapa ↔ reservas de los jugadores"   node ../audit/oracle49.js
 run "oráculo 50: monotonía y estructura temporal"   node ../audit/oracle50.js
+run "oráculo 52: tabla frase a frase (reglamento → comprobación concreta)"   node ../audit/oracle52.js
 run "oráculo 51: trazabilidad reglamento → oráculos"   node ../audit/oracle51.js
 run "defensivas"                          node ../audit/defensive_test.js
 run "IA"                                  node ../audit/ai_test.js
