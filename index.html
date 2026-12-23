@@ -88,7 +88,7 @@ b.textContent='Error al arrancar la interfaz (envíame esta captura):\n'+E.join(
 window.addEventListener('error',function(e){var s=e.target&&e.target.src?'No se pudo cargar '+e.target.src:(e.message||'error')+' @'+String(e.filename||'').split('/').pop()+':'+e.lineno+':'+e.colno+(e.error&&e.error.stack?'\n'+String(e.error.stack).split('\n').slice(0,3).join('\n'):'');E.push(s);show();},true);
 window.addEventListener('unhandledrejection',function(e){E.push('promesa: '+(e.reason&&(e.reason.stack||e.reason.message)||e.reason));show();});
 setTimeout(function(){if(!window.__bwReady){E.push('La interfaz no llegó a iniciar (¿módulo bloqueado?)');show();}},6000);})();</script>
-<script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/"}}</script>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/","three/addons/controls/OrbitControls.js":"./lib/OrbitControls.js"}}</script>
 <script type="module">
 import * as THREE from 'three';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
