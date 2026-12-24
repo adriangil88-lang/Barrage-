@@ -839,12 +839,16 @@ window.__bwReady=1;
   b.innerHTML='';var t=document.createElement('span');t.style.flex='1';t.textContent=msg;b.appendChild(t);
   if(btn){var u=document.createElement('button');u.textContent=btn;u.style.cssText='background:#ffd35a;color:#222;font-weight:700;border:0;border-radius:10px;padding:8px 14px';u.onclick=fn;b.appendChild(u);}
   var x=document.createElement('button');x.textContent='✕';x.style.cssText='background:none;color:#fff;border:0;font-size:18px';x.onclick=function(){b.remove();};b.appendChild(x);return b;}
- navigator.serviceWorker.addEventListener('controllerchange',function(){if(!hadCtl){hadCtl=true;return;}if(shown)return;shown=true;bar('Hay una versión nueva','Actualizar',function(){location.reload();});});
+ navigator.serviceWorker.addEventListener('controllerchange',function(){if(!hadCtl){hadCtl=true;return;}if(shown)return;shown=true;
+  var inMenu=function(){var s=document.getElementById('setup');return !s||getComputedStyle(s).display!=='none';};
+  if(inMenu()){bar('Actualizando a la versión nueva…');setTimeout(function(){location.reload();},700);return;}
+  bar('Hay una versión nueva: se aplicará sola al volver al menú','Actualizar ya',function(){location.reload();});
+  var iv=setInterval(function(){if(inMenu()){clearInterval(iv);location.reload();}},2000);});
  navigator.serviceWorker.addEventListener('message',function(e){if(e.data&&e.data.t==='ready'){var b=bar('✔ Instalación completa: ya puedes jugar sin conexión');setTimeout(function(){if(b.isConnected)b.remove();},4000);}else if(e.data&&e.data.t==='progress'){bar('Descargando para jugar sin conexión… no cierres la app');}});
  navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(function(reg){
   var chk=function(){try{reg.update();}catch(e){}};
   document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')chk();});
-  addEventListener('pageshow',chk);setInterval(chk,30*60*1000);chk();
+  addEventListener('pageshow',chk);addEventListener('focus',chk);addEventListener('online',chk);setInterval(chk,10*60*1000);chk();
  }).catch(function(){});
 })();
 </script></body></html>
